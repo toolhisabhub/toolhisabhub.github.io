@@ -1,0 +1,120 @@
+
+/* ==========================================
+   TOOLHISABHUB - HOME CONSTRUCTION PLANNER
+========================================== */
+
+.construction-section {
+    min-height: 85vh;
+    padding: 65px 15px;
+    background-color: #f5f8fc;
+}
+
+.construction-box {
+    max-width: 780px;
+    background: #ffffff;
+    padding: 35px;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.construction-box h1 {
+    color: #123c6a;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.intro-text {
+    color: #64748b;
+    margin-bottom: 28px;
+    line-height: 1.7;
+}
+
+.construction-box .section-heading {
+    color: #123c6a;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.construction-box .form-label {
+    color: #334155;
+    font-weight: 600;
+}
+
+.construction-box .form-control {
+    padding: 12px;
+    border-radius: 9px;
+}
+
+.construction-box button {
+    padding: 13px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+/* RESULT */
+
+.construction-result {
+    margin-top: 28px;
+    padding: 25px;
+    background: #eaf2ff;
+    border-radius: 12px;
+}
+
+.construction-result h2 {
+    color: #123c6a;
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.construction-result .result-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #d8e4f4;
+}
+
+.construction-result .result-row strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.construction-result .total-row {
+    color: #08785a;
+    font-size: 19px;
+    font-weight: 700;
+    border-top: 2px solid #b6ccdf;
+}
+
+.construction-note {
+    margin-top: 22px;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 576px) {
+
+    .construction-box {
+        padding: 20px;
+    }
+
+    .construction-box h1 {
+        font-size: 25px;
+    }
+
+    .construction-result {
+        padding: 16px;
+    }
+
+    .construction-result .result-row {
+        font-size: 14px;
+    }
+
+}

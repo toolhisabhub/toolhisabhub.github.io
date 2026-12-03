@@ -1,0 +1,258 @@
+
+/* ==========================================
+   TOOLHISABHUB - HINDI TYPING TOOLS
+========================================== */
+
+.hindi-section {
+    min-height: 85vh;
+    padding: 60px 15px;
+    background: #f5f8fc;
+}
+
+.hindi-box {
+    max-width: 1150px;
+    margin: auto;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.hindi-box h1 {
+    color: #123c6a;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.intro-text {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* INSTRUCTIONS */
+
+.info-box {
+    background: #eaf2ff;
+    border: 1px solid #dbeafe;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 28px;
+    color: #334155;
+}
+
+.info-box strong {
+    display: block;
+    color: #123c6a;
+    margin-bottom: 10px;
+}
+
+.info-box p {
+    margin-bottom: 6px;
+    line-height: 1.6;
+}
+
+/* TYPING PANELS */
+
+.typing-panel {
+    padding: 22px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    height: 100%;
+}
+
+.typing-panel h2,
+.keyboard-section h2,
+.examples-section h2 {
+    color: #123c6a;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #334155;
+}
+
+.typing-panel textarea {
+    width: 100%;
+    min-height: 265px;
+    padding: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    resize: vertical;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.typing-panel textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+}
+
+.hindi-output {
+    font-family:
+        "Nirmala UI",
+        "Mangal",
+        "Noto Sans Devanagari",
+        sans-serif;
+    font-size: 20px !important;
+    line-height: 2 !important;
+}
+
+/* KEYBOARD */
+
+.keyboard-section {
+    margin-top: 30px;
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.keyboard-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.hindi-key {
+    min-width: 43px;
+    min-height: 43px;
+    padding: 7px 11px;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    color: #123c6a;
+    font-size: 21px;
+    font-family:
+        "Nirmala UI",
+        "Mangal",
+        sans-serif;
+    cursor: pointer;
+}
+
+.hindi-key:hover {
+    background: #dbeafe;
+    border-color: #60a5fa;
+}
+
+.hindi-key:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 2px;
+}
+
+/* WORD AND CHARACTER COUNT */
+
+.counter-section {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.counter-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    padding: 20px;
+    background: #eff6ff;
+    border-radius: 10px;
+}
+
+.counter-card strong {
+    color: #123c6a;
+    font-size: 28px;
+}
+
+.counter-card span {
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* ACTION BUTTONS */
+
+.actions-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.actions-section .btn {
+    padding: 12px 20px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+.status-message {
+    color: #2563eb;
+    margin-top: 15px;
+}
+
+/* EXAMPLES */
+
+.examples-section {
+    margin-top: 35px;
+    padding: 25px;
+    background: #f8fafc;
+    border-radius: 12px;
+}
+
+.examples-section th {
+    color: #123c6a;
+}
+
+.examples-section td:nth-child(2) {
+    font-size: 18px;
+    font-family:
+        "Nirmala UI",
+        "Mangal",
+        sans-serif;
+}
+
+/* PRIVACY */
+
+.privacy-note {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #64748b;
+    line-height: 1.7;
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .hindi-box {
+        padding: 18px;
+    }
+
+    .hindi-box h1 {
+        font-size: 25px;
+    }
+
+    .typing-panel,
+    .keyboard-section,
+    .examples-section {
+        padding: 16px;
+    }
+
+    .hindi-key {
+        min-width: 40px;
+        min-height: 40px;
+    }
+
+    .actions-section {
+        flex-direction: column;
+    }
+
+    .actions-section .btn {
+        width: 100%;
+    }
+
+}

@@ -1,0 +1,164 @@
+
+/* ==========================================
+   TOOLHISABHUB - PDF WATERMARK TOOL
+========================================== */
+
+.watermark-section {
+    min-height: 85vh;
+    padding: 65px 15px;
+    background: #f5f8fc;
+}
+
+.watermark-box {
+    max-width: 800px;
+    margin: auto;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.watermark-box h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #123c6a;
+    margin-bottom: 12px;
+}
+
+.intro-text {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+/* FORMS */
+
+.watermark-box .form-label {
+    color: #334155;
+    font-weight: 600;
+}
+
+.watermark-box .form-control,
+.watermark-box .form-select {
+    padding: 12px;
+    border-radius: 9px;
+}
+
+.watermark-box button {
+    padding: 13px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+/* FILE DETAILS */
+
+.file-info {
+    padding: 18px;
+    background: #eaf2ff;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+
+.file-info p {
+    margin-bottom: 8px;
+    color: #334155;
+    overflow-wrap: anywhere;
+}
+
+/* SETTINGS */
+
+.settings-box {
+    background: #f8fafc;
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.settings-box h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #123c6a;
+    margin-bottom: 24px;
+}
+
+.settings-box .form-range {
+    cursor: pointer;
+}
+
+/* PROCESSING */
+
+.processing-status {
+    text-align: center;
+    margin-top: 18px;
+    color: #2563eb;
+}
+
+/* RESULT */
+
+.result-box {
+    margin-top: 28px;
+    padding: 25px;
+    background: #eaf2ff;
+    border-radius: 12px;
+}
+
+.result-box h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #123c6a;
+    margin-bottom: 20px;
+}
+
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #d8e4f4;
+}
+
+.result-row strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.result-box iframe {
+    width: 100%;
+    height: 430px;
+    display: block;
+    background: #ffffff;
+    border: 1px solid #dbe4f0;
+    border-radius: 9px;
+    margin-top: 20px;
+}
+
+.privacy-note {
+    margin-top: 20px;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .watermark-box {
+        padding: 20px;
+    }
+
+    .watermark-box h1 {
+        font-size: 25px;
+    }
+
+    .settings-box,
+    .result-box {
+        padding: 16px;
+    }
+
+    .result-box iframe {
+        height: 300px;
+    }
+
+}

@@ -1,0 +1,159 @@
+
+/* =======================================
+   PDF INVOICE TO E-INVOICE DRAFT
+======================================= */
+
+.pdf-invoice-section {
+    min-height: 85vh;
+    padding: 60px 15px;
+    background: #f5f8fc;
+}
+
+.tool-box {
+    max-width: 920px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 35px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.tool-box h1 {
+    color: #123c6a;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.intro-text {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 26px;
+}
+
+.tool-section {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.tool-section h2 {
+    color: #123c6a;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.tool-section h3 {
+    color: #334155;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 25px 0 16px;
+}
+
+.form-label {
+    color: #334155;
+    font-weight: 600;
+}
+
+.tool-box .form-control {
+    padding: 11px;
+    border-radius: 9px;
+}
+
+.tool-box .btn {
+    padding: 11px 15px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+.text-preview {
+    font-size: 13px;
+    line-height: 1.6;
+    font-family: Consolas, monospace;
+    white-space: pre-wrap;
+}
+
+.invoice-item {
+    padding: 18px;
+    margin-bottom: 15px;
+    background: #ffffff;
+    border: 1px solid #dbe4f0;
+    border-radius: 10px;
+}
+
+.invoice-item h4 {
+    color: #123c6a;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.item-total {
+    display: block;
+    text-align: right;
+    font-weight: 700;
+    color: #123c6a;
+}
+
+.total-panel {
+    max-width: 470px;
+    margin-left: auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #dbe4f0;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.total-row strong {
+    text-align: right;
+}
+
+.final-total {
+    font-size: 20px;
+    color: #123c6a;
+    font-weight: 700;
+    border-bottom: none;
+    border-top: 2px solid #cbd5e1;
+}
+
+.json-output {
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.privacy-note {
+    font-size: 13px;
+    color: #64748b;
+    line-height: 1.7;
+    margin-top: 20px;
+}
+
+@media (max-width: 576px) {
+
+    .tool-box {
+        padding: 18px;
+    }
+
+    .tool-box h1 {
+        font-size: 25px;
+    }
+
+    .tool-section {
+        padding: 16px;
+    }
+
+    .final-total {
+        font-size: 18px;
+    }
+}

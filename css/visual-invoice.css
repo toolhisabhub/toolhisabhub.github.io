@@ -1,0 +1,374 @@
+
+/* ======================================
+   TOOLHISABHUB - VISUAL INVOICE CREATOR
+====================================== */
+
+.visual-section {
+    background: #f5f8fc;
+    padding: 45px 15px;
+    min-height: 90vh;
+}
+
+.visual-container {
+    max-width: 1500px;
+}
+
+.visual-section h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #123c6a;
+}
+
+/* EDITOR */
+
+.editor-panel {
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+}
+
+.editor-panel h2 {
+    color: #123c6a;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.editor-section {
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 22px;
+    margin-bottom: 22px;
+}
+
+.editor-section h3 {
+    color: #334155;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.editor-panel .form-label {
+    font-weight: 600;
+    color: #475569;
+}
+
+.editor-panel .form-control,
+.editor-panel .form-select {
+    border-radius: 8px;
+    padding: 11px;
+}
+
+/* DYNAMIC ITEMS */
+
+.editor-item {
+    margin-bottom: 14px;
+    padding: 16px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.editor-item h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #123c6a;
+    margin-bottom: 14px;
+}
+
+.editor-item .btn {
+    margin-top: 12px;
+}
+
+/* PREVIEW HEADING */
+
+.preview-heading {
+    margin-bottom: 18px;
+}
+
+.preview-heading h2 {
+    color: #123c6a;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.preview-heading p {
+    color: #64748b;
+}
+
+/* THEME VARIABLES */
+
+.invoice-paper {
+    --invoice-accent: #1d4ed8;
+    --invoice-soft: #eff6ff;
+
+    background: #ffffff;
+    padding: 42px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+    color: #1e293b;
+}
+
+.invoice-paper.theme-green {
+    --invoice-accent: #15803d;
+    --invoice-soft: #f0fdf4;
+}
+
+.invoice-paper.theme-slate {
+    --invoice-accent: #334155;
+    --invoice-soft: #f1f5f9;
+}
+
+/* HEADER */
+
+.paper-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    padding-bottom: 25px;
+    border-bottom: 3px solid var(--invoice-accent);
+}
+
+.brand-area {
+    flex: 1;
+    min-width: 0;
+}
+
+.invoice-logo {
+    display: block;
+    width: auto;
+    max-width: 140px;
+    height: auto;
+    max-height: 75px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.brand-area h2 {
+    font-size: 24px;
+    font-weight: 800;
+    color: #1e293b;
+    overflow-wrap: anywhere;
+}
+
+.brand-area p,
+.customer-area p,
+.paper-notes p {
+    color: #64748b;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    margin-bottom: 5px;
+}
+
+.invoice-title-area {
+    min-width: 145px;
+    text-align: right;
+}
+
+.invoice-title-area h2 {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--invoice-accent);
+}
+
+.invoice-title-area p {
+    font-size: 13px;
+    color: #475569;
+    margin-bottom: 5px;
+}
+
+/* CUSTOMER */
+
+.customer-area {
+    margin: 30px 0;
+}
+
+.customer-area h3,
+.paper-notes h3 {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--invoice-accent);
+    margin-bottom: 12px;
+}
+
+.customer-area strong {
+    display: block;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+/* INVOICE ITEMS */
+
+.invoice-table {
+    margin-top: 25px;
+    min-width: 380px;
+}
+
+.invoice-table thead th {
+    background: var(--invoice-accent);
+    color: #ffffff;
+    padding: 12px;
+}
+
+.invoice-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    overflow-wrap: anywhere;
+}
+
+.invoice-table th:not(:first-child),
+.invoice-table td:not(:first-child) {
+    text-align: right;
+}
+
+/* TOTALS */
+
+.paper-total-box {
+    width: 100%;
+    max-width: 380px;
+    margin: 30px 0 0 auto;
+    background: var(--invoice-soft);
+    border-radius: 10px;
+    padding: 18px;
+}
+
+.total-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 10px 0;
+    border-bottom: 1px solid #dbe4f0;
+}
+
+.total-line strong {
+    text-align: right;
+}
+
+.final-total {
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--invoice-accent);
+    border-bottom: none;
+    border-top: 2px solid #cbd5e1;
+}
+
+/* NOTES & FOOTER */
+
+.paper-notes {
+    margin-top: 35px;
+    padding-top: 22px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.paper-footer {
+    margin-top: 45px;
+    text-align: center;
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .visual-section {
+        padding: 25px 10px;
+    }
+
+    .editor-panel,
+    .invoice-paper {
+        padding: 20px;
+    }
+
+    .paper-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .invoice-title-area {
+        text-align: left;
+    }
+
+    .invoice-table {
+        font-size: 12px;
+    }
+
+    .paper-total-box {
+        max-width: 100%;
+    }
+}
+
+/* PRINT / SAVE AS PDF */
+
+@media print {
+
+    @page {
+        size: A4;
+        margin: 13mm;
+    }
+
+    body,
+    .visual-section,
+    .visual-container {
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+
+    .row {
+        display: block !important;
+    }
+
+    .col-lg-7 {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .invoice-paper {
+        display: block !important;
+        width: 100%;
+        padding: 0;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .paper-header {
+        flex-direction: row;
+    }
+
+    .invoice-title-area {
+        text-align: right;
+    }
+
+    .invoice-table thead {
+        display: table-header-group;
+    }
+
+    .invoice-table tr,
+    .paper-total-box,
+    .paper-notes {
+        break-inside: avoid;
+    }
+
+    .invoice-table thead th {
+        color: #ffffff !important;
+        background: var(--invoice-accent) !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .paper-total-box {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+}

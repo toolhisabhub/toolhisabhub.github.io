@@ -1,0 +1,81 @@
+
+/* ==========================
+   GST CALCULATOR PAGE
+========================== */
+
+.gst-section {
+    min-height: 80vh;
+    padding: 70px 15px;
+    background-color: #f5f8fc;
+}
+
+.gst-box {
+    max-width: 600px;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.gst-box h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #123c6a;
+}
+
+.gst-box > p {
+    color: #64748b;
+}
+
+.gst-box .form-label {
+    font-weight: 600;
+    color: #334155;
+}
+
+.gst-box .form-control,
+.gst-box .form-select {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.gst-box button {
+    padding: 12px;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.gst-result {
+    margin-top: 25px;
+    padding: 25px;
+    background-color: #eaf2ff;
+    border-radius: 12px;
+}
+
+.gst-result h2 {
+    font-size: 21px;
+    color: #123c6a;
+}
+
+.gst-result p {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: #334155;
+}
+
+.gst-result p:last-child {
+    border-top: 1px solid #cbd5e1;
+    padding-top: 12px;
+    font-weight: 700;
+}
+
+@media (max-width: 576px) {
+    .gst-box {
+        padding: 22px;
+    }
+
+    .gst-box h1 {
+        font-size: 25px;
+    }
+}

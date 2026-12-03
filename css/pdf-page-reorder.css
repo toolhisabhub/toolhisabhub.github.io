@@ -1,0 +1,232 @@
+
+/* ==========================================
+   TOOLHISABHUB - PDF PAGE REORDER
+========================================== */
+
+.reorder-section {
+    min-height: 85vh;
+    padding: 65px 15px;
+    background: #f5f8fc;
+}
+
+.reorder-box {
+    max-width: 1050px;
+    margin: auto;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.reorder-box h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #123c6a;
+    margin-bottom: 12px;
+}
+
+.intro-text {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.reorder-box .form-label {
+    color: #334155;
+    font-weight: 600;
+}
+
+.reorder-box .form-control {
+    padding: 12px;
+    border-radius: 9px;
+}
+
+.reorder-box .btn {
+    padding: 10px 15px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+/* FILE INFO */
+
+.file-info {
+    background: #eaf2ff;
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+
+.file-info p {
+    margin-bottom: 7px;
+    overflow-wrap: anywhere;
+}
+
+/* PAGES */
+
+.pages-box {
+    margin-top: 25px;
+}
+
+.pages-box h2,
+.settings-box h2,
+.result-box h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #123c6a;
+}
+
+.pages-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fill, minmax(170px, 1fr));
+    gap: 16px;
+    margin-top: 22px;
+}
+
+.page-card {
+    min-width: 0;
+    padding: 14px;
+    background: #f8fafc;
+    border: 1px solid #dbe4f0;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.page-thumbnail {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 190px;
+    margin-bottom: 12px;
+    background: #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.page-thumbnail img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.page-card h3 {
+    color: #123c6a;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.page-card p {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.page-actions {
+    display: flex;
+    gap: 7px;
+    justify-content: center;
+    margin-top: 14px;
+}
+
+.page-actions .btn {
+    padding: 7px 12px;
+    font-size: 13px;
+}
+
+/* SETTINGS */
+
+.settings-box {
+    margin-top: 28px;
+    padding: 24px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.settings-box h2 {
+    margin-bottom: 20px;
+}
+
+/* STATUS */
+
+.status-message {
+    margin-top: 20px;
+    text-align: center;
+    color: #2563eb;
+}
+
+/* RESULT */
+
+.result-box {
+    margin-top: 28px;
+    padding: 25px;
+    background: #eaf2ff;
+    border-radius: 12px;
+}
+
+.result-box h2 {
+    margin-bottom: 20px;
+}
+
+.result-box p {
+    overflow-wrap: anywhere;
+}
+
+.result-box iframe {
+    display: block;
+    width: 100%;
+    height: 430px;
+    margin-top: 20px;
+    background: #ffffff;
+    border: 1px solid #dbe4f0;
+    border-radius: 9px;
+}
+
+.privacy-note {
+    color: #64748b;
+    margin-top: 20px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .reorder-box {
+        padding: 20px;
+    }
+
+    .reorder-box h1 {
+        font-size: 25px;
+    }
+
+    .pages-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .page-card {
+        padding: 9px;
+    }
+
+    .page-thumbnail {
+        height: 140px;
+    }
+
+    .page-actions .btn {
+        padding: 6px 9px;
+    }
+
+    .settings-box,
+    .result-box {
+        padding: 16px;
+    }
+
+    .result-box iframe {
+        height: 300px;
+    }
+
+}

@@ -1,0 +1,189 @@
+
+/* ==========================================
+   TOOLHISABHUB - JOB OFFER COMPARISON
+========================================== */
+
+.job-section {
+    min-height: 85vh;
+    padding: 65px 15px;
+    background: #f5f8fc;
+}
+
+.job-box {
+    max-width: 1050px;
+    background: #ffffff;
+    padding: 35px;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.job-box h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #123c6a;
+    margin-bottom: 12px;
+}
+
+.intro-text {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+/* TWO OFFER CARDS */
+
+.offer-card {
+    height: 100%;
+    padding: 24px;
+    background: #f8fafc;
+    border: 1px solid #dbe4f0;
+    border-radius: 12px;
+}
+
+.offer-card h2 {
+    color: #123c6a;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.job-box .form-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #334155;
+}
+
+.job-box .form-control {
+    padding: 12px;
+    border-radius: 9px;
+}
+
+.job-box button {
+    padding: 13px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+/* RESULT */
+
+.job-result {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 12px;
+    background: #eaf2ff;
+}
+
+.job-result h2 {
+    font-size: 23px;
+    font-weight: 700;
+    color: #123c6a;
+    margin-bottom: 22px;
+}
+
+.job-result table {
+    font-size: 14px;
+}
+
+.job-result td,
+.job-result th {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.job-result td:not(:first-child),
+.job-result th:not(:first-child) {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.comparison-summary {
+    margin-top: 24px;
+    text-align: center;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #d8e4f4;
+    border-radius: 12px;
+}
+
+.comparison-summary h3 {
+    color: #08785a;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.comparison-summary p {
+    color: #475569;
+}
+
+.result-note,
+.disclaimer {
+    margin-top: 22px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #64748b;
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .job-box {
+        padding: 20px;
+    }
+
+    .job-box h1 {
+        font-size: 25px;
+    }
+
+    .offer-card {
+        padding: 16px;
+    }
+
+    .job-result {
+        padding: 14px;
+    }
+
+    .job-result table {
+        font-size: 12px;
+    }
+}
+
+/* PRINT */
+
+@media print {
+
+    @page {
+        size: A4;
+        margin: 15mm;
+    }
+
+    body,
+    .job-section {
+        background: white !important;
+        padding: 0;
+        margin: 0;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+
+    .job-box {
+        max-width: 100%;
+        padding: 0;
+        border: none;
+        box-shadow: none;
+    }
+
+    .job-result {
+        margin: 0;
+        padding: 0;
+        background: white !important;
+    }
+
+    .comparison-summary {
+        break-inside: avoid;
+    }
+
+}

@@ -1,0 +1,193 @@
+
+/* ==========================================
+   TOOLHISABHUB - LEGAL PAGES
+   Privacy Policy, Terms & Disclaimer
+========================================== */
+
+
+/* MAIN */
+
+main.legal-main {
+    padding: 0;
+    margin: 0;
+    text-align: left;
+    background: #f5f8fc;
+    min-height: 80vh;
+}
+
+
+/* HERO */
+
+.legal-hero {
+    padding: 65px 20px;
+    text-align: center;
+    color: #ffffff;
+
+    background: linear-gradient(
+        135deg,
+        #123c6a,
+        #2563eb
+    );
+}
+
+.legal-hero-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 60px;
+    height: 60px;
+    margin-bottom: 18px;
+
+    border-radius: 16px;
+    background: rgba(255,255,255,0.15);
+
+    color: #ffffff;
+    font-size: 25px;
+}
+
+.legal-hero h1 {
+    color: #ffffff;
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.legal-hero p {
+    max-width: 750px;
+    margin: 0 auto 18px;
+    color: #e0eaff;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.legal-date {
+    display: inline-block;
+    color: #e0eaff;
+    font-size: 13px;
+}
+
+
+/* CONTENT SECTION */
+
+.legal-content-section {
+    padding: 65px 15px;
+}
+
+.legal-card {
+    max-width: 1000px;
+    margin: 0 auto;
+
+    padding: 45px;
+
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+
+    box-shadow: 0 8px 28px rgba(0,0,0,0.05);
+}
+
+
+/* HEADINGS */
+
+.legal-card h2 {
+    margin: 34px 0 15px;
+    padding-bottom: 12px;
+
+    color: #123c6a;
+    font-size: 21px;
+    font-weight: 700;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.legal-card h2:first-child {
+    margin-top: 0;
+}
+
+
+/* TEXT */
+
+.legal-card p {
+    margin: 0 0 17px;
+
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.9;
+
+    text-align: left;
+}
+
+.legal-card a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+
+.legal-card a:hover {
+    text-decoration: underline;
+}
+
+
+/* FOOTER */
+
+.legal-main + .th-footer {
+    margin-top: 0;
+}
+
+
+/* TABLET */
+
+@media (max-width: 991.98px) {
+
+    .legal-hero {
+        padding: 55px 20px;
+    }
+
+    .legal-hero h1 {
+        font-size: 34px;
+    }
+
+    .legal-card {
+        padding: 30px;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 767.98px) {
+
+    .legal-hero {
+        padding: 45px 15px;
+    }
+
+    .legal-hero h1 {
+        font-size: 29px;
+    }
+
+    .legal-hero p {
+        font-size: 14px;
+    }
+
+    .legal-content-section {
+        padding: 35px 10px;
+    }
+
+    .legal-card {
+        padding: 22px 18px;
+        border-radius: 12px;
+    }
+
+    .legal-card h2 {
+        font-size: 18px;
+    }
+
+    .legal-card p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+}

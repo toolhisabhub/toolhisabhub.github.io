@@ -1,0 +1,878 @@
+
+/* ==========================================
+   TOOLHISABHUB - COMPLETE WEBSITE CSS
+   Professional Homepage + Mega Menu
+========================================== */
+
+
+/* ==========================================
+   1. GLOBAL CSS
+========================================== */
+
+:root {
+    --primary: #123c6a;
+    --secondary: #2563eb;
+    --dark: #1e293b;
+    --muted: #64748b;
+    --light: #f8fafc;
+    --border: #e2e8f0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    margin: 0;
+}
+
+a {
+    transition: color 0.2s ease;
+}
+
+#tools,
+#about {
+    scroll-margin-top: 100px;
+}
+
+
+/* ==========================================
+   2. PROFESSIONAL HEADER
+========================================== */
+
+.th-site-header {
+    position: relative;
+    z-index: 1050;
+    background: #ffffff;
+}
+
+.th-navbar {
+    min-height: 84px;
+    padding: 12px 0;
+    background: #ffffff !important;
+    border-bottom: 1px solid #e2e8f0;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+}
+
+.th-navbar > .container {
+    position: relative;
+}
+
+
+/* Website Logo */
+
+.th-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    color: #2563eb !important;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.th-brand:hover {
+    color: #123c6a !important;
+}
+
+
+/* Logo Icon */
+
+.th-brand-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    background: #153d63;
+    border-radius: 11px;
+    color: #ffffff;
+    font-size: 18px;
+}
+
+
+/* Navigation */
+
+.th-navbar .navbar-nav {
+    gap: 5px;
+}
+
+.th-navbar .nav-link {
+    padding: 11px 15px !important;
+    color: #334155 !important;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 9px;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.th-navbar .nav-link:hover,
+.th-navbar .nav-link:focus,
+.th-navbar .nav-link.active {
+    background: #eff6ff;
+    color: #2563eb !important;
+}
+
+
+/* Mobile Menu Button */
+
+.th-navbar .navbar-toggler {
+    border: 1px solid #dbe4f0;
+    padding: 8px 11px;
+    border-radius: 9px;
+}
+
+.th-navbar .navbar-toggler:focus {
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+
+/* ==========================================
+   3. CATEGORIES MEGA MENU
+========================================== */
+
+.th-mega-dropdown {
+    position: static;
+}
+
+.th-mega-menu {
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow:
+        0 18px 45px rgba(0, 0, 0, 0.12);
+    max-height: 75vh;
+    overflow-y: auto;
+}
+
+
+/* Mega Menu Heading */
+
+.th-mega-heading {
+    padding-bottom: 17px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.th-mega-heading h3 {
+    color: #153d63;
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.th-mega-heading p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* Category Cards */
+
+.th-category-card {
+    height: 100%;
+    padding: 17px;
+    background: #f8fafc;
+    border: 1px solid #edf1f6;
+    border-radius: 12px;
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.th-category-card:hover {
+    background: #f0f6ff;
+    border-color: #bfdbfe;
+}
+
+.th-category-card h4 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 12px;
+    color: #153d63;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.th-category-card h4 i {
+    color: #2563eb;
+    width: 20px;
+    text-align: center;
+}
+
+
+/* Tools Links */
+
+.th-category-card a {
+    display: block;
+    padding: 6px 8px;
+    border-radius: 6px;
+    color: #475569;
+    font-size: 13px;
+    line-height: 1.5;
+    text-decoration: none;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.th-category-card a:hover,
+.th-category-card a:focus {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+
+/* Mega Menu Footer */
+
+.th-mega-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.th-mega-footer span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.th-mega-footer a {
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.th-mega-footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* ==========================================
+   4. HERO SECTION
+========================================== */
+
+.hero-section {
+    background: linear-gradient(
+        135deg,
+        #123c6a,
+        #2563eb
+    );
+
+    color: #ffffff;
+    padding: 85px 20px;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.hero-section p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+
+/* Search Box */
+
+.search-box {
+    max-width: 650px;
+    margin: 30px auto 20px;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+    padding: 16px 20px;
+    font-family: inherit;
+    font-size: 16px;
+    box-shadow:
+        0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.search-box input:focus {
+    border-color: #93c5fd;
+    box-shadow:
+        0 0 0 4px rgba(255, 255, 255, 0.18);
+}
+
+.hero-small {
+    font-size: 14px !important;
+    color: #dbeafe;
+}
+
+
+/* ==========================================
+   5. TOOLS SECTION
+========================================== */
+
+.tools-section {
+    padding: 65px 0;
+    background-color: #f5f8fc;
+}
+
+.section-intro {
+    text-align: center;
+}
+
+.section-intro h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #123c6a;
+}
+
+.section-intro p {
+    font-size: 16px;
+    color: #64748b;
+    margin-top: 15px;
+}
+
+
+/* Category Sections */
+
+.tool-category {
+    margin-top: 45px;
+}
+
+.category-title {
+    font-size: 25px;
+    font-weight: 700;
+    color: #123c6a;
+    margin-bottom: 22px;
+}
+
+
+/* Tool Card */
+
+.tool-card {
+    display: block;
+    height: 100%;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    text-decoration: none;
+    color: #1e293b;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.tool-card:hover {
+    transform: translateY(-5px);
+    border-color: #2563eb;
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Tool Icons */
+
+.tool-icon {
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+
+/* Tool Title */
+
+.tool-card h4 {
+    font-size: 17px;
+    font-weight: 600;
+    color: #123c6a;
+    margin-bottom: 10px;
+}
+
+
+/* Tool Description */
+
+.tool-card p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #64748b;
+    margin-bottom: 0;
+}
+
+
+/* Search Empty Result */
+
+#noResults {
+    margin-top: 30px;
+    padding: 20px;
+    color: #64748b;
+    font-size: 16px;
+}
+
+
+/* ==========================================
+   6. PROFESSIONAL ABOUT SECTION
+========================================== */
+
+.th-about-section {
+    padding: 75px 0;
+    background: #ffffff;
+}
+
+.th-about-section h2 {
+    color: #153d63;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.th-about-intro {
+    max-width: 760px;
+    margin: 0 auto 35px;
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+
+/* Feature Cards */
+
+.th-feature-card {
+    height: 100%;
+    padding: 26px 20px;
+    text-align: left;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.th-feature-card:hover {
+    transform: translateY(-3px);
+    border-color: #bfdbfe;
+    box-shadow:
+        0 8px 22px rgba(0, 0, 0, 0.05);
+}
+
+
+/* Feature Icons */
+
+.th-feature-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 46px;
+    height: 46px;
+    margin-bottom: 17px;
+
+    background: #eaf2ff;
+    border-radius: 11px;
+    color: #2563eb;
+    font-size: 19px;
+}
+
+
+/* Feature Heading */
+
+.th-feature-card h3 {
+    color: #153d63;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+
+/* Feature Description */
+
+.th-feature-card p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* ==========================================
+   7. PROFESSIONAL FOOTER
+========================================== */
+
+.th-footer {
+    background: #153d63;
+    color: #ffffff;
+    padding: 55px 0 22px;
+}
+
+.th-footer h3 {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+
+/* Footer Brand */
+
+.th-footer .th-footer-brand {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+
+/* Footer Description */
+
+.th-footer p {
+    color: #d3dfeb;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* Footer Links */
+
+.th-footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.th-footer li {
+    margin-bottom: 12px;
+}
+
+.th-footer a {
+    color: #d3dfeb;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.th-footer a:hover,
+.th-footer a:focus {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+
+/* Footer Bottom */
+
+.th-footer-bottom {
+    margin-top: 36px;
+    padding-top: 20px;
+    border-top:
+        1px solid rgba(255, 255, 255, 0.16);
+    text-align: center;
+}
+
+.th-footer-bottom p {
+    margin-bottom: 0;
+}
+
+
+/* ==========================================
+   8. DESKTOP MEGA MENU
+========================================== */
+
+@media (min-width: 992px) {
+
+    .th-mega-menu {
+        position: absolute;
+        top: calc(100% - 2px);
+        left: 50%;
+        transform: translateX(-50%);
+
+        width: min(
+            1160px,
+            calc(100vw - 40px)
+        );
+
+        max-height: calc(100vh - 110px);
+    }
+
+}
+
+
+/* ==========================================
+   9. TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 991.98px) {
+
+    .th-navbar {
+        min-height: 72px;
+        padding: 10px 0;
+    }
+
+    .th-brand {
+        font-size: 22px;
+    }
+
+    .th-brand-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 15px;
+    }
+
+    .th-navbar .navbar-collapse {
+        margin-top: 14px;
+        padding: 12px 0;
+        border-top: 1px solid #e2e8f0;
+    }
+
+    .th-navbar .nav-link {
+        padding: 12px !important;
+    }
+
+    .th-mega-menu {
+        position: static !important;
+        width: 100%;
+        max-height: 65vh;
+        overflow-y: auto;
+        transform: none !important;
+        padding: 15px;
+        box-shadow: none;
+    }
+
+    .th-mega-heading h3 {
+        font-size: 19px;
+    }
+
+    .th-category-card {
+        padding: 14px;
+        height: auto;
+    }
+
+    .th-mega-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .th-about-section {
+        padding: 55px 0;
+    }
+
+    .th-about-section h2 {
+        font-size: 29px;
+    }
+
+}
+
+
+/* ==========================================
+   10. MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 767.98px) {
+
+    .hero-section {
+        padding: 60px 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 28px;
+    }
+
+    .hero-section p {
+        font-size: 15px;
+    }
+
+    .search-box input {
+        padding: 14px 16px;
+    }
+
+    .tools-section {
+        padding: 45px 0;
+    }
+
+    .section-intro h2 {
+        font-size: 25px;
+    }
+
+    .category-title {
+        font-size: 21px;
+    }
+
+    .tool-card {
+        padding: 16px;
+    }
+
+    .tool-card h4 {
+        font-size: 15px;
+    }
+
+    .th-about-section h2 {
+        font-size: 27px;
+    }
+
+    .th-about-intro {
+        font-size: 14px;
+    }
+
+    .th-feature-card {
+        padding: 20px 16px;
+    }
+
+    .th-footer {
+        padding: 40px 0 20px;
+    }
+
+}
+
+
+/* ==========================================
+   11. SMALL MOBILE
+========================================== */
+
+@media (max-width: 400px) {
+
+    .th-brand {
+        font-size: 19px;
+        letter-spacing: -0.4px;
+    }
+
+    .th-brand-icon {
+        width: 32px;
+        height: 32px;
+        font-size: 15px;
+    }
+
+    .th-mega-menu {
+        padding: 11px;
+    }
+
+    .hero-section h1 {
+        font-size: 25px;
+    }
+
+}
+
+
+/* ==========================================
+   12. ACCESSIBILITY / FOCUS
+========================================== */
+
+.th-category-card a:focus-visible,
+.th-footer a:focus-visible,
+.tool-card:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .tool-card,
+    .th-feature-card {
+        transition: none;
+    }
+
+}
+/* =====================================
+   FIX: CENTER CATEGORIES MEGA MENU
+===================================== */
+
+/* Header full width positioning */
+.th-site-header {
+    position: relative;
+    z-index: 1050;
+}
+
+.th-navbar {
+    position: relative;
+}
+
+.th-navbar > .container {
+    position: static;
+}
+
+.th-mega-dropdown {
+    position: static !important;
+}
+
+/* DESKTOP */
+@media (min-width: 992px) {
+
+    .th-mega-menu {
+        position: absolute !important;
+
+        top: 100% !important;
+
+        left: 50% !important;
+        right: auto !important;
+
+        transform: translateX(-50%) !important;
+
+        width: min(1160px, calc(100vw - 40px)) !important;
+
+        max-width: calc(100vw - 40px) !important;
+
+        max-height: calc(100vh - 110px);
+        overflow-y: auto;
+
+        margin: 0 !important;
+
+        padding: 25px;
+
+        border-radius: 14px;
+
+        z-index: 1100;
+    }
+
+}
+
+/* MOBILE */
+@media (max-width: 991.98px) {
+
+    .th-navbar > .container {
+        position: relative;
+    }
+
+    .th-mega-menu {
+        position: static !important;
+
+        left: auto !important;
+        top: auto !important;
+
+        transform: none !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        max-height: 65vh;
+        overflow-y: auto;
+
+        margin-top: 8px !important;
+    }
+
+}
+

@@ -1,0 +1,109 @@
+
+/* =====================================
+   TOOLHISABHUB FREELANCER CALCULATOR
+===================================== */
+
+.pricing-section {
+    min-height: 85vh;
+    padding: 65px 15px;
+    background-color: #f5f8fc;
+}
+
+.pricing-box {
+    max-width: 750px;
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.pricing-box h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #123c6a;
+    margin-bottom: 12px;
+}
+
+.intro-text {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.pricing-box .form-label {
+    font-weight: 600;
+    color: #334155;
+}
+
+.pricing-box .form-control {
+    padding: 12px;
+    border-radius: 9px;
+}
+
+.pricing-box button {
+    padding: 13px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+.pricing-result {
+    margin-top: 28px;
+    padding: 25px;
+    background-color: #eaf2ff;
+    border-radius: 12px;
+}
+
+.pricing-result h2 {
+    font-size: 23px;
+    font-weight: 700;
+    color: #123c6a;
+    margin-bottom: 20px;
+}
+
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 12px 0;
+    border-bottom: 1px solid #d8e4f4;
+}
+
+.result-row strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.total-row {
+    font-size: 19px;
+    font-weight: 700;
+    color: #08785a;
+    border-top: 2px solid #b6ccdf;
+}
+
+.pricing-note {
+    font-size: 13px;
+    color: #64748b;
+    line-height: 1.7;
+    margin-top: 22px;
+}
+
+@media (max-width: 576px) {
+
+    .pricing-box {
+        padding: 20px;
+    }
+
+    .pricing-box h1 {
+        font-size: 25px;
+    }
+
+    .pricing-result {
+        padding: 16px;
+    }
+
+    .result-row {
+        font-size: 14px;
+    }
+
+}

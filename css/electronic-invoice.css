@@ -1,0 +1,173 @@
+
+/* ==========================================
+   TOOLHISABHUB - ELECTRONIC INVOICE
+========================================== */
+
+.einvoice-section {
+    background: #f5f8fc;
+    padding: 60px 15px;
+    min-height: 85vh;
+}
+
+.einvoice-box {
+    max-width: 900px;
+    margin: auto;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.einvoice-box h1 {
+    color: #123c6a;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.intro-text {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.form-section {
+    padding: 25px;
+    margin-bottom: 25px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.form-section h2 {
+    color: #123c6a;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.einvoice-box .form-label {
+    font-weight: 600;
+    color: #334155;
+}
+
+.einvoice-box .form-control {
+    padding: 11px;
+    border-radius: 9px;
+}
+
+.einvoice-box .btn {
+    padding: 11px 15px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+/* DYNAMIC ITEMS */
+
+.invoice-item {
+    padding: 18px;
+    margin-bottom: 15px;
+    background: #ffffff;
+    border: 1px solid #dbe4f0;
+    border-radius: 10px;
+}
+
+.invoice-item h3 {
+    color: #123c6a;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.item-amount {
+    display: block;
+    text-align: right;
+    color: #123c6a;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+/* TOTALS */
+
+.invoice-totals {
+    max-width: 440px;
+    margin-left: auto;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #dbe4f0;
+    border-radius: 10px;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.total-row strong {
+    text-align: right;
+}
+
+.grand-total {
+    color: #123c6a;
+    font-size: 20px;
+    font-weight: 800;
+    border-top: 2px solid #cbd5e1;
+    border-bottom: none;
+}
+
+/* JSON RESULT */
+
+.result-box {
+    margin-top: 28px;
+    padding: 25px;
+    background: #eaf2ff;
+    border-radius: 12px;
+}
+
+.result-box h2 {
+    color: #123c6a;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.json-preview {
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    white-space: pre;
+}
+
+.privacy-note {
+    margin-top: 22px;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .einvoice-box {
+        padding: 20px;
+    }
+
+    .einvoice-box h1 {
+        font-size: 25px;
+    }
+
+    .form-section,
+    .result-box {
+        padding: 16px;
+    }
+
+    .grand-total {
+        font-size: 18px;
+    }
+
+}

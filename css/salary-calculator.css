@@ -1,0 +1,94 @@
+
+/* ==============================
+   SALARY CALCULATOR
+============================== */
+
+.salary-section {
+    min-height: 85vh;
+    background-color: #f5f8fc;
+    padding: 70px 15px;
+}
+
+.salary-box {
+    max-width: 650px;
+    background: #ffffff;
+    padding: 35px;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.salary-box h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #123c6a;
+    margin-bottom: 10px;
+}
+
+.intro-text {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.salary-box .form-label {
+    font-weight: 600;
+    color: #334155;
+}
+
+.salary-box .form-control {
+    padding: 12px;
+    border-radius: 9px;
+}
+
+.salary-box button {
+    padding: 13px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+.salary-result {
+    margin-top: 28px;
+    padding: 24px;
+    background: #eaf2ff;
+    border-radius: 12px;
+}
+
+.salary-result h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #123c6a;
+    margin-bottom: 20px;
+}
+
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #d8e4f4;
+}
+
+.result-row strong {
+    text-align: right;
+}
+
+.result-row.total {
+    font-weight: 700;
+    font-size: 19px;
+    color: #08785a;
+    border-top: 2px solid #b6ccdf;
+}
+
+@media (max-width: 576px) {
+    .salary-box {
+        padding: 22px;
+    }
+
+    .salary-box h1 {
+        font-size: 25px;
+    }
+
+    .result-row {
+        font-size: 14px;
+    }
+}

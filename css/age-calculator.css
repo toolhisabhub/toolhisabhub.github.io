@@ -1,0 +1,79 @@
+
+/* Age Calculator Page */
+
+.calculator-section {
+    min-height: 80vh;
+    padding: 70px 15px;
+    background-color: #f5f8fc;
+}
+
+.calculator-box {
+    max-width: 600px;
+    padding: 35px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+.calculator-box h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #123c6a;
+    margin-bottom: 10px;
+}
+
+.calculator-box > p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.calculator-box .form-label {
+    font-weight: 600;
+    color: #334155;
+}
+
+.calculator-box .form-control {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.calculator-box button {
+    padding: 12px;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.result-box {
+    margin-top: 25px;
+    padding: 25px;
+    text-align: center;
+    background-color: #eaf2ff;
+    border-radius: 12px;
+}
+
+.result-box h2 {
+    font-size: 20px;
+    color: #123c6a;
+}
+
+.result-box p {
+    font-size: 24px;
+    font-weight: 700;
+    color: #2563eb;
+    margin-bottom: 0;
+}
+
+@media (max-width: 576px) {
+    .calculator-box {
+        padding: 22px;
+    }
+
+    .calculator-box h1 {
+        font-size: 25px;
+    }
+
+    .result-box p {
+        font-size: 20px;
+    }
+}

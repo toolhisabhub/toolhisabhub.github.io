@@ -1,0 +1,204 @@
+
+/* ==========================================
+   TOOLHISABHUB - XML INVOICE TO PDF
+========================================== */
+
+.xml-section {
+    min-height: 85vh;
+    padding: 65px 15px;
+    background: #f5f8fc;
+}
+
+.xml-box {
+    max-width: 950px;
+    margin: auto;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.xml-box h1 {
+    color: #123c6a;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.intro-text {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.form-section {
+    padding: 25px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.form-section h2 {
+    color: #123c6a;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #334155;
+}
+
+.xml-box .form-control {
+    padding: 12px;
+    border-radius: 9px;
+}
+
+.xml-box .btn {
+    padding: 12px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+/* INVOICE PREVIEW */
+
+.invoice-preview {
+    padding: 32px;
+    background: #ffffff;
+    border: 1px solid #dbe4f0;
+    border-radius: 12px;
+}
+
+.invoice-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    padding-bottom: 22px;
+    border-bottom: 3px solid #123c6a;
+}
+
+.invoice-header h2 {
+    font-size: 24px;
+    font-weight: 800;
+    color: #123c6a;
+}
+
+.invoice-header p,
+.buyer-box p,
+.notes-box p {
+    color: #64748b;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.invoice-heading {
+    text-align: right;
+}
+
+.buyer-box {
+    margin: 30px 0;
+}
+
+.buyer-box h3,
+.notes-box h3 {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.buyer-box strong {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.invoice-table {
+    min-width: 560px;
+}
+
+.invoice-table thead th {
+    background: #123c6a;
+    color: #ffffff;
+    padding: 13px;
+}
+
+.invoice-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    overflow-wrap: anywhere;
+}
+
+.invoice-table th:not(:first-child),
+.invoice-table td:not(:first-child) {
+    text-align: right;
+}
+
+.totals-box {
+    max-width: 400px;
+    margin: 25px 0 0 auto;
+    padding: 18px;
+    background: #eff6ff;
+    border-radius: 10px;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 11px 0;
+    border-bottom: 1px solid #dbe4f0;
+}
+
+.total-row strong {
+    text-align: right;
+}
+
+.grand-total {
+    font-size: 20px;
+    color: #123c6a;
+    font-weight: 800;
+    border-top: 2px solid #cbd5e1;
+    border-bottom: none;
+}
+
+.notes-box {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.privacy-note {
+    margin-top: 22px;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .xml-box {
+        padding: 18px;
+    }
+
+    .xml-box h1 {
+        font-size: 25px;
+    }
+
+    .form-section,
+    .invoice-preview {
+        padding: 16px;
+    }
+
+    .invoice-header {
+        flex-direction: column;
+    }
+
+    .invoice-heading {
+        text-align: left;
+    }
+}

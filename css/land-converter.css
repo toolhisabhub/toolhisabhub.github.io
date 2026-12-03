@@ -1,0 +1,108 @@
+
+/* =================================
+   LAND AREA CONVERTER
+================================= */
+
+.land-section {
+    min-height: 85vh;
+    padding: 70px 15px;
+    background-color: #f5f8fc;
+}
+
+.land-box {
+    max-width: 650px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.land-box h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #123c6a;
+    margin-bottom: 12px;
+}
+
+.intro-text {
+    color: #64748b;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.land-box .form-label {
+    font-weight: 600;
+    color: #334155;
+}
+
+.land-box .form-control,
+.land-box .form-select {
+    padding: 12px;
+    border-radius: 9px;
+}
+
+.land-box button {
+    padding: 13px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+.regional-settings {
+    background-color: #f1f5f9;
+    border: 1px solid #dbe4f0;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 22px;
+}
+
+.regional-settings h2 {
+    font-size: 19px;
+    color: #123c6a;
+}
+
+.regional-settings p {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.land-result {
+    margin-top: 25px;
+    padding: 25px;
+    background-color: #eaf2ff;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.land-result h2 {
+    font-size: 20px;
+    color: #123c6a;
+}
+
+.land-result p {
+    color: #2563eb;
+    font-size: 28px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+    margin: 12px 0;
+}
+
+.land-result small {
+    color: #64748b;
+}
+
+@media (max-width: 576px) {
+
+    .land-box {
+        padding: 22px;
+    }
+
+    .land-box h1 {
+        font-size: 25px;
+    }
+
+    .land-result p {
+        font-size: 23px;
+    }
+}

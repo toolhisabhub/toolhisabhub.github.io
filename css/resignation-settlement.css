@@ -1,0 +1,164 @@
+
+/* ======================================
+   TOOLHISABHUB RESIGNATION SETTLEMENT
+====================================== */
+
+.settlement-section {
+    min-height: 85vh;
+    padding: 65px 15px;
+    background-color: #f5f8fc;
+}
+
+.settlement-box {
+    max-width: 800px;
+    background: #ffffff;
+    padding: 35px;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.settlement-box h1 {
+    color: #123c6a;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.intro-text {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.settlement-box .section-heading {
+    color: #123c6a;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 22px 0 18px;
+}
+
+.settlement-box .form-label {
+    color: #334155;
+    font-weight: 600;
+}
+
+.settlement-box .form-control {
+    padding: 12px;
+    border-radius: 9px;
+}
+
+.settlement-box button {
+    padding: 13px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+.settlement-result {
+    margin-top: 28px;
+    background: #eaf2ff;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.settlement-result h2 {
+    color: #123c6a;
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.settlement-result .result-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #d8e4f4;
+}
+
+.settlement-result .result-row strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.settlement-result .total-row {
+    font-size: 19px;
+    font-weight: 700;
+    border-top: 2px solid #b6ccdf;
+}
+
+.settlement-result .positive {
+    color: #08785a;
+}
+
+.settlement-result .negative {
+    color: #b91c1c;
+}
+
+.settlement-note,
+.result-note {
+    margin-top: 20px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #64748b;
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .settlement-box {
+        padding: 20px;
+    }
+
+    .settlement-box h1 {
+        font-size: 25px;
+    }
+
+    .settlement-result {
+        padding: 16px;
+    }
+
+    .settlement-result .result-row {
+        font-size: 14px;
+    }
+}
+
+/* PRINT / SAVE PDF */
+
+@media print {
+
+    @page {
+        size: A4;
+        margin: 18mm;
+    }
+
+    body,
+    .settlement-section {
+        background: #ffffff !important;
+        padding: 0;
+        margin: 0;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+
+    .settlement-box {
+        max-width: 100%;
+        padding: 0;
+        border: none;
+        box-shadow: none;
+    }
+
+    .settlement-result {
+        margin: 0;
+        padding: 0;
+        background: #ffffff !important;
+    }
+
+    .settlement-result .result-row {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+}

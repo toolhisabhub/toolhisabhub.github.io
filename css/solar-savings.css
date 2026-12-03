@@ -1,0 +1,111 @@
+
+/* ======================================
+   TOOLHISABHUB SOLAR SAVINGS CALCULATOR
+====================================== */
+
+.solar-section {
+    min-height: 85vh;
+    padding: 65px 15px;
+    background: #f5f8fc;
+}
+
+.solar-box {
+    max-width: 750px;
+    background: #ffffff;
+    padding: 35px;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.solar-box h1 {
+    color: #123c6a;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.intro-text {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.solar-box .form-label {
+    font-weight: 600;
+    color: #334155;
+}
+
+.solar-box .form-control {
+    padding: 12px;
+    border-radius: 9px;
+}
+
+.solar-box button {
+    padding: 13px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+.solar-result {
+    margin-top: 28px;
+    padding: 25px;
+    background: #eaf2ff;
+    border-radius: 12px;
+}
+
+.solar-result h2 {
+    font-size: 23px;
+    font-weight: 700;
+    color: #123c6a;
+    margin-bottom: 20px;
+}
+
+.solar-result .result-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 12px 0;
+    border-bottom: 1px solid #d8e4f4;
+}
+
+.solar-result .result-row strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.solar-result .total-row {
+    font-size: 19px;
+    font-weight: 700;
+    color: #08785a;
+    border-top: 2px solid #b6ccdf;
+}
+
+.solar-note {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 22px;
+    color: #64748b;
+}
+
+/* MOBILE VIEW */
+
+@media (max-width: 576px) {
+
+    .solar-box {
+        padding: 20px;
+    }
+
+    .solar-box h1 {
+        font-size: 25px;
+    }
+
+    .solar-result {
+        padding: 16px;
+    }
+
+    .solar-result .result-row {
+        font-size: 14px;
+    }
+
+}
