@@ -1,0 +1,566 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Create Invoice Online - ToolHisabHub</title>
+
+    <meta name="description"
+          content="Create a professional invoice with
+          items, quantity, price, discount and tax.
+          Print or save your invoice as PDF.">
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+
+    <!-- Website CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Invoice CSS -->
+    <link rel="stylesheet" href="../css/create-invoice.css">
+
+<link rel="canonical" href="https://toolhisabhub.github.io/tools/create-invoice.html">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-711713FMJL');
+</script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="no-print">
+
+        <nav class="navbar bg-white shadow-sm">
+
+            <div class="container">
+
+                <a href="../index.html"
+                   class="navbar-brand fw-bold">
+                    ToolHisabHub
+                </a>
+
+                <a href="../index.html"
+                   class="btn btn-outline-primary">
+                    Back to Home
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main class="invoice-section">
+
+        <div class="container">
+
+            <div class="invoice-box mx-auto">
+
+                <div class="no-print">
+
+                    <h1>Create Invoice Online</h1>
+
+                    <p class="intro-text">
+                        Enter business and customer details,
+                        add invoice items and generate a
+                        professional printable invoice.
+                    </p>
+
+                </div>
+
+
+                <!-- INVOICE EDITOR -->
+                <form id="invoiceForm" class="no-print">
+
+                    <!-- SELLER -->
+                    <section class="form-section">
+
+                        <h2>1. Business Details</h2>
+
+                        <div class="row">
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="sellerName"
+                                       class="form-label">
+                                    Business Name *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="sellerName"
+                                    class="form-control"
+                                    placeholder="Your business name"
+                                    maxlength="120"
+                                    required>
+
+                            </div>
+
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="sellerPhone"
+                                       class="form-label">
+                                    Business Phone
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="sellerPhone"
+                                    class="form-control"
+                                    placeholder="Phone number"
+                                    maxlength="30">
+
+                            </div>
+
+
+                            <div class="col-12 mb-3">
+
+                                <label for="sellerAddress"
+                                       class="form-label">
+                                    Business Address
+                                </label>
+
+                                <textarea
+                                    id="sellerAddress"
+                                    class="form-control"
+                                    rows="2"
+                                    maxlength="500"
+                                    placeholder="Business address"></textarea>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- BUYER -->
+                    <section class="form-section">
+
+                        <h2>2. Customer Details</h2>
+
+                        <div class="row">
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="buyerName"
+                                       class="form-label">
+                                    Customer Name *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="buyerName"
+                                    class="form-control"
+                                    placeholder="Customer name"
+                                    maxlength="120"
+                                    required>
+
+                            </div>
+
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="buyerPhone"
+                                       class="form-label">
+                                    Customer Phone
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="buyerPhone"
+                                    class="form-control"
+                                    maxlength="30"
+                                    placeholder="Customer phone">
+
+                            </div>
+
+
+                            <div class="col-12 mb-3">
+
+                                <label for="buyerAddress"
+                                       class="form-label">
+                                    Customer Address
+                                </label>
+
+                                <textarea
+                                    id="buyerAddress"
+                                    class="form-control"
+                                    rows="2"
+                                    maxlength="500"
+                                    placeholder="Customer address"></textarea>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- INVOICE INFORMATION -->
+                    <section class="form-section">
+
+                        <h2>3. Invoice Information</h2>
+
+                        <div class="row">
+
+                            <div class="col-md-4 mb-3">
+
+                                <label for="invoiceNumber"
+                                       class="form-label">
+                                    Invoice Number *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="invoiceNumber"
+                                    class="form-control"
+                                    maxlength="60"
+                                    placeholder="INV-001"
+                                    required>
+
+                            </div>
+
+
+                            <div class="col-md-4 mb-3">
+
+                                <label for="invoiceDate"
+                                       class="form-label">
+                                    Invoice Date *
+                                </label>
+
+                                <input
+                                    type="date"
+                                    id="invoiceDate"
+                                    class="form-control"
+                                    required>
+
+                            </div>
+
+
+                            <div class="col-md-4 mb-3">
+
+                                <label for="dueDate"
+                                       class="form-label">
+                                    Due Date
+                                </label>
+
+                                <input
+                                    type="date"
+                                    id="dueDate"
+                                    class="form-control">
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- ITEM LIST -->
+                    <section class="form-section">
+
+                        <h2>4. Invoice Items</h2>
+
+                        <div class="table-responsive">
+
+                            <table class="table table-bordered
+                                          align-middle item-table">
+
+                                <thead>
+
+                                    <tr>
+                                        <th>Item / Service</th>
+                                        <th>Qty</th>
+                                        <th>Rate (₹)</th>
+                                        <th>Amount (₹)</th>
+                                        <th>Action</th>
+                                    </tr>
+
+                                </thead>
+
+                                <tbody id="itemsBody">
+                                    <!-- Rows added by JavaScript -->
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            id="addItemBtn"
+                            class="btn btn-outline-primary">
+
+                            + Add Item
+
+                        </button>
+
+                    </section>
+
+
+                    <!-- DISCOUNT AND TAX -->
+                    <section class="form-section">
+
+                        <h2>5. Discount & Tax</h2>
+
+                        <div class="row">
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="discountRate"
+                                       class="form-label">
+                                    Discount (%)
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="discountRate"
+                                    class="form-control"
+                                    min="0"
+                                    max="100"
+                                    step="any"
+                                    value="0">
+
+                            </div>
+
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="taxRate"
+                                       class="form-label">
+                                    Tax (%)
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="taxRate"
+                                    class="form-control"
+                                    min="0"
+                                    max="100"
+                                    step="any"
+                                    value="0">
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- LIVE TOTAL -->
+                        <div class="live-total">
+
+                            <div class="total-row">
+                                <span>Subtotal</span>
+                                <strong id="liveSubtotal">
+                                    ₹0.00
+                                </strong>
+                            </div>
+
+                            <div class="total-row">
+                                <span>Discount</span>
+                                <strong id="liveDiscount">
+                                    ₹0.00
+                                </strong>
+                            </div>
+
+                            <div class="total-row">
+                                <span>Tax</span>
+                                <strong id="liveTax">
+                                    ₹0.00
+                                </strong>
+                            </div>
+
+                            <div class="total-row grand-total">
+                                <span>Grand Total</span>
+                                <strong id="liveGrandTotal">
+                                    ₹0.00
+                                </strong>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- NOTES -->
+                    <section class="form-section">
+
+                        <h2>6. Additional Notes</h2>
+
+                        <textarea
+                            id="invoiceNotes"
+                            class="form-control"
+                            rows="3"
+                            maxlength="1000"
+                            placeholder="Payment terms, bank details or notes"></textarea>
+
+                    </section>
+
+
+                    <!-- GENERATE -->
+                    <button
+                        type="submit"
+                        id="generateBtn"
+                        class="btn btn-primary w-100">
+
+                        Generate Invoice
+
+                    </button>
+
+                </form>
+
+
+                <!-- ERROR -->
+                <p id="invoiceError"
+                   class="text-danger mt-3 no-print"
+                   role="alert"></p>
+
+
+                <!-- PRINTABLE INVOICE -->
+                <section id="invoicePreview"
+                         class="invoice-preview d-none">
+
+                    <div class="print-header">
+
+                        <div>
+                            <h2>INVOICE</h2>
+                            <p id="printInvoiceNumber"></p>
+                        </div>
+
+                        <div class="invoice-dates">
+                            <p id="printInvoiceDate"></p>
+                            <p id="printDueDate"></p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="invoice-parties">
+
+                        <div>
+                            <h3>FROM</h3>
+                            <strong id="printSellerName"></strong>
+                            <p id="printSellerPhone"></p>
+                            <p id="printSellerAddress"></p>
+                        </div>
+
+                        <div>
+                            <h3>BILL TO</h3>
+                            <strong id="printBuyerName"></strong>
+                            <p id="printBuyerPhone"></p>
+                            <p id="printBuyerAddress"></p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="table-responsive">
+
+                        <table class="table invoice-print-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Item / Service</th>
+                                    <th>Qty</th>
+                                    <th>Rate</th>
+                                    <th>Amount</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="printItemsBody">
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+
+                    <div class="print-totals">
+
+                        <div class="total-row">
+                            <span>Subtotal</span>
+                            <strong id="printSubtotal"></strong>
+                        </div>
+
+                        <div class="total-row">
+                            <span>Discount</span>
+                            <strong id="printDiscount"></strong>
+                        </div>
+
+                        <div class="total-row">
+                            <span>Tax</span>
+                            <strong id="printTax"></strong>
+                        </div>
+
+                        <div class="total-row grand-total">
+                            <span>Grand Total</span>
+                            <strong id="printGrandTotal"></strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="print-notes">
+
+                        <h3>Notes</h3>
+
+                        <p id="printNotes"></p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- PRINT ACTION -->
+                <div id="printActions"
+                     class="no-print d-none mt-4">
+
+                    <button
+                        type="button"
+                        id="printInvoiceBtn"
+                        class="btn btn-success w-100">
+
+                        Print / Save Invoice as PDF
+
+                    </button>
+
+                </div>
+
+
+                <p class="invoice-disclaimer no-print">
+                    This is a general-purpose invoice
+                    template. Verify applicable tax
+                    requirements before issuing it
+                    as an official tax invoice.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Invoice JS -->
+    <script src="../js/create-invoice.js"></script>
+
+</body>
+</html>

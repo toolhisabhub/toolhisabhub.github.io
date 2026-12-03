@@ -1,0 +1,471 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Resignation Settlement Calculator - ToolHisabHub</title>
+
+    <meta name="description"
+          content="Estimate full and final employee settlement,
+          pending salary, leave encashment and deductions.">
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Calculator CSS -->
+    <link rel="stylesheet"
+          href="../css/resignation-settlement.css">
+
+<link rel="canonical" href="https://toolhisabhub.github.io/tools/resignation-settlement.html">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-711713FMJL');
+</script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="no-print">
+
+        <nav class="navbar bg-white shadow-sm">
+            <div class="container">
+
+                <a href="../index.html"
+                   class="navbar-brand fw-bold">
+                    ToolHisabHub
+                </a>
+
+                <a href="../index.html"
+                   class="btn btn-outline-primary">
+                    Back to Home
+                </a>
+
+            </div>
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="settlement-section">
+
+        <div class="container">
+
+            <div class="settlement-box mx-auto">
+
+                <div class="no-print">
+
+                    <h1>Resignation Settlement Calculator</h1>
+
+                    <p class="intro-text">
+                        Estimate your full and final
+                        settlement after resignation.
+                    </p>
+
+                </div>
+
+
+                <!-- FORM -->
+                <form id="settlementForm" class="no-print">
+
+                    <h2 class="section-heading">
+                        Salary Details
+                    </h2>
+
+                    <div class="row">
+
+                        <!-- MONTHLY SALARY -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="monthlySalary"
+                                   class="form-label">
+                                Monthly Salary (₹)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="monthlySalary"
+                                class="form-control"
+                                value="45000"
+                                min="0"
+                                step="any"
+                                required>
+
+                        </div>
+
+
+                        <!-- PENDING SALARY DAYS -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="pendingDays"
+                                   class="form-label">
+                                Pending Salary Days
+                            </label>
+
+                            <input
+                                type="number"
+                                id="pendingDays"
+                                class="form-control"
+                                value="15"
+                                min="0"
+                                step="any"
+                                required>
+
+                        </div>
+
+
+                        <!-- PAYROLL DIVISOR -->
+                        <div class="col-12 mb-3">
+
+                            <label for="payrollDivisor"
+                                   class="form-label">
+                                Payroll Days Divisor
+                            </label>
+
+                            <input
+                                type="number"
+                                id="payrollDivisor"
+                                class="form-control"
+                                value="30"
+                                min="1"
+                                step="any"
+                                required>
+
+                            <small class="text-muted">
+                                Example: 30 days.
+                                Enter your employer's
+                                applicable proration basis.
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <h2 class="section-heading">
+                        Leave Encashment
+                    </h2>
+
+                    <div class="row">
+
+                        <!-- UNUSED LEAVES -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="unusedLeaves"
+                                   class="form-label">
+                                Eligible Unused Leave Days
+                            </label>
+
+                            <input
+                                type="number"
+                                id="unusedLeaves"
+                                class="form-control"
+                                value="8"
+                                min="0"
+                                max="365"
+                                step="any"
+                                required>
+
+                        </div>
+
+
+                        <!-- LEAVE SALARY BASIS -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="leaveSalaryBasis"
+                                   class="form-label">
+                                Monthly Leave Salary Basis (₹)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="leaveSalaryBasis"
+                                class="form-control"
+                                value="25000"
+                                min="0"
+                                step="any"
+                                required>
+
+                            <small class="text-muted">
+                                Enter the salary base used
+                                for leave encashment.
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <h2 class="section-heading">
+                        Other Earnings
+                    </h2>
+
+                    <div class="row">
+
+                        <!-- BONUS -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="bonusAmount"
+                                   class="form-label">
+                                Payable Bonus / Incentive (₹)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="bonusAmount"
+                                class="form-control"
+                                value="5000"
+                                min="0"
+                                step="any"
+                                required>
+
+                        </div>
+
+
+                        <!-- REIMBURSEMENT -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="reimbursement"
+                                   class="form-label">
+                                Pending Reimbursement (₹)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="reimbursement"
+                                class="form-control"
+                                value="2000"
+                                min="0"
+                                step="any"
+                                required>
+
+                        </div>
+
+
+                        <!-- GRATUITY -->
+                        <div class="col-12 mb-3">
+
+                            <label for="gratuity"
+                                   class="form-label">
+                                Gratuity, If Payable (₹)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="gratuity"
+                                class="form-control"
+                                value="0"
+                                min="0"
+                                step="any"
+                                required>
+
+                            <small class="text-muted">
+                                Enter only an amount
+                                independently confirmed
+                                as payable.
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <h2 class="section-heading">
+                        Deductions & Recoveries
+                    </h2>
+
+                    <div class="row">
+
+                        <!-- NOTICE RECOVERY -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="noticeRecovery"
+                                   class="form-label">
+                                Notice Period Recovery (₹)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="noticeRecovery"
+                                class="form-control"
+                                value="5000"
+                                min="0"
+                                step="any"
+                                required>
+
+                        </div>
+
+
+                        <!-- ADVANCE RECOVERY -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="advanceRecovery"
+                                   class="form-label">
+                                Advance / Loan Recovery (₹)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="advanceRecovery"
+                                class="form-control"
+                                value="3000"
+                                min="0"
+                                step="any"
+                                required>
+
+                        </div>
+
+
+                        <!-- TAX / OTHER -->
+                        <div class="col-12 mb-4">
+
+                            <label for="taxDeductions"
+                                   class="form-label">
+                                TDS / Other Deductions (₹)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="taxDeductions"
+                                class="form-control"
+                                value="2000"
+                                min="0"
+                                step="any"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CALCULATE BUTTON -->
+                    <button type="submit"
+                            class="btn btn-primary w-100">
+                        Calculate Full & Final Settlement
+                    </button>
+
+                </form>
+
+
+                <!-- RESULT -->
+                <section id="settlementResult"
+                         class="settlement-result d-none"
+                         aria-live="polite">
+
+                    <h2>Settlement Breakdown</h2>
+
+                    <div class="result-row">
+                        <span>Pending Salary</span>
+                        <strong id="resultSalary"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Leave Encashment</span>
+                        <strong id="resultLeave"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Bonus & Reimbursement</span>
+                        <strong id="resultBonus"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Gratuity Entered</span>
+                        <strong id="resultGratuity"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Total Earnings</span>
+                        <strong id="resultEarnings"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Total Deductions</span>
+                        <strong id="resultDeductions"></strong>
+                    </div>
+
+                    <div class="result-row total-row">
+                        <span id="settlementLabel">
+                            Estimated Net Settlement
+                        </span>
+                        <strong id="resultNet"></strong>
+                    </div>
+
+
+                    <!-- ACTIONS -->
+                    <div class="row g-2 mt-3 no-print">
+
+                        <div class="col-md-6">
+                            <button type="button"
+                                    id="copySettlementBtn"
+                                    class="btn btn-outline-primary w-100">
+                                Copy Result
+                            </button>
+                        </div>
+
+                        <div class="col-md-6">
+                            <button type="button"
+                                    id="printSettlementBtn"
+                                    class="btn btn-success w-100">
+                                Print / Save as PDF
+                            </button>
+                        </div>
+
+                    </div>
+
+                    <p id="copyStatus"
+                       class="text-success mt-2 no-print"
+                       aria-live="polite"></p>
+
+                    <p class="result-note">
+                        This is a user-input-based
+                        estimate, not an official
+                        employer settlement statement.
+                    </p>
+
+                </section>
+
+
+                <!-- ERRORS -->
+                <p id="settlementError"
+                   class="text-danger mt-3 no-print"
+                   role="alert"></p>
+
+
+                <!-- DISCLAIMER -->
+                <p class="settlement-note no-print">
+                    Actual settlement depends on
+                    employer policy, service conditions,
+                    contractual terms, applicable law,
+                    payroll adjustments and taxes.
+                    Confirm the figures with HR/payroll.
+                </p>
+
+            </div>
+        </div>
+    </main>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Calculator JavaScript -->
+    <script src="../js/resignation-settlement.js"></script>
+
+</body>
+</html>

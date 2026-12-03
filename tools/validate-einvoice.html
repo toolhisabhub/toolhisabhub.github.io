@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Validate E-Invoice Draft - ToolHisabHub</title>
+
+    <meta name="description"
+          content="Check ToolHisabHub electronic invoice
+          draft JSON structure and calculations.">
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+
+    <!-- Website CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Tool CSS -->
+    <link rel="stylesheet"
+          href="../css/validate-einvoice.css">
+
+<link rel="canonical" href="https://toolhisabhub.github.io/tools/validate-einvoice.html">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-711713FMJL');
+</script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar bg-white shadow-sm">
+            <div class="container">
+
+                <a href="../index.html"
+                   class="navbar-brand fw-bold">
+                    ToolHisabHub
+                </a>
+
+                <a href="../index.html"
+                   class="btn btn-outline-primary">
+                    Back to Home
+                </a>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- MAIN -->
+    <main class="validator-section">
+
+        <div class="container">
+
+            <div class="validator-box mx-auto">
+
+                <h1>Validate E-Invoice Draft</h1>
+
+                <p class="intro-text">
+                    Check the JSON structure,
+                    required fields and calculation
+                    totals of ToolHisabHub invoices.
+                </p>
+
+
+                <div class="alert alert-warning">
+
+                    <strong>Local validation only.</strong>
+                    This tool does not verify
+                    GST registration, IRN,
+                    signed QR codes or official
+                    GST INV-01 compliance.
+
+                </div>
+
+
+                <!-- FILE UPLOAD -->
+                <section class="form-section">
+
+                    <h2>1. Upload Invoice JSON</h2>
+
+                    <label for="jsonFile"
+                           class="form-label">
+                        Select JSON File
+                    </label>
+
+                    <input
+                        type="file"
+                        id="jsonFile"
+                        class="form-control"
+                        accept=".json,application/json">
+
+                    <small class="text-muted">
+                        Supports ToolHisabHub
+                        Step 32 and Step 33 draft JSON.
+                        Maximum 1 MB.
+                    </small>
+
+                </section>
+
+
+                <!-- JSON TEXT -->
+                <section class="form-section">
+
+                    <h2>2. JSON Content</h2>
+
+                    <label for="jsonInput"
+                           class="form-label">
+                        Paste or edit JSON
+                    </label>
+
+                    <textarea
+                        id="jsonInput"
+                        class="form-control json-editor"
+                        rows="14"
+                        maxlength="1048576"
+                        placeholder='Paste your draft invoice JSON here'></textarea>
+
+                    <p class="text-muted small mt-2">
+                        You can also paste JSON
+                        without uploading a file.
+                    </p>
+
+
+                    <!-- BUTTONS -->
+                    <div class="row g-2 mt-3">
+
+                        <div class="col-md-6">
+
+                            <button
+                                type="button"
+                                id="validateBtn"
+                                class="btn btn-primary w-100">
+
+                                Validate Invoice Draft
+
+                            </button>
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <button
+                                type="button"
+                                id="clearBtn"
+                                class="btn btn-outline-secondary w-100">
+
+                                Clear All
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ERROR MESSAGE -->
+                <p id="appError"
+                   class="text-danger"
+                   role="alert"></p>
+
+
+                <!-- VALIDATION RESULTS -->
+                <section
+                    id="resultSection"
+                    class="result-section d-none"
+                    aria-live="polite">
+
+                    <h2>3. Validation Report</h2>
+
+                    <!-- SUMMARY -->
+                    <div id="summaryBox"
+                         class="summary-box">
+
+                        <h3 id="resultTitle"></h3>
+
+                        <p id="resultSubtitle"></p>
+
+                    </div>
+
+
+                    <!-- COUNTS -->
+                    <div class="row g-3 mb-4">
+
+                        <div class="col-md-4">
+                            <div class="count-card">
+                                <strong id="passedCount">0</strong>
+                                <span>Passed Checks</span>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="count-card">
+                                <strong id="errorCount">0</strong>
+                                <span>Errors</span>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="count-card">
+                                <strong id="warningCount">0</strong>
+                                <span>Advisories</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- DETAILS -->
+                    <h3>Detailed Checks</h3>
+
+                    <div id="checksContainer"
+                         class="checks-container">
+                    </div>
+
+
+                    <!-- REPORT DOWNLOAD -->
+                    <button
+                        type="button"
+                        id="downloadReportBtn"
+                        class="btn btn-success w-100 mt-4">
+
+                        Download Validation Report
+
+                    </button>
+
+                </section>
+
+
+                <p class="privacy-note">
+                    Validation runs locally inside
+                    your browser. JSON files are
+                    not uploaded to our server.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Our JS -->
+    <script src="../js/validate-einvoice.js"></script>
+
+</body>
+</html>

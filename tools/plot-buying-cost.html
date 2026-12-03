@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Plot Buying Cost Calculator - ToolHisabHub</title>
+
+    <meta name="description"
+          content="Estimate plot price, stamp duty, registration
+          charges and total property buying cost.">
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Calculator CSS -->
+    <link rel="stylesheet" href="../css/plot-buying-cost.css">
+
+<link rel="canonical" href="https://toolhisabhub.github.io/tools/plot-buying-cost.html">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-711713FMJL');
+</script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar bg-white shadow-sm">
+            <div class="container">
+
+                <a href="../index.html"
+                   class="navbar-brand fw-bold">
+                    ToolHisabHub
+                </a>
+
+                <a href="../index.html"
+                   class="btn btn-outline-primary">
+                    Back to Home
+                </a>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- MAIN -->
+    <main class="plot-section">
+
+        <div class="container">
+
+            <div class="plot-box mx-auto">
+
+                <h1>Plot Buying Cost Calculator</h1>
+
+                <p class="intro-text">
+                    Estimate your total plot purchase cost,
+                    including stamp duty, registration
+                    and additional expenses.
+                </p>
+
+
+                <!-- FORM -->
+                <form id="plotForm">
+
+                    <h2 class="section-heading">
+                        Plot Details
+                    </h2>
+
+                    <div class="row">
+
+                        <!-- PLOT AREA -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="plotArea"
+                                   class="form-label">
+                                Plot Area
+                            </label>
+
+                            <input
+                                type="number"
+                                id="plotArea"
+                                class="form-control"
+                                value="100"
+                                min="0.01"
+                                step="any"
+                                required>
+
+                        </div>
+
+
+                        <!-- AREA UNIT -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="areaUnit"
+                                   class="form-label">
+                                Area Unit
+                            </label>
+
+                            <select
+                                id="areaUnit"
+                                class="form-select">
+
+                                <option value="gaj" selected>
+                                    Gaj / Square Yard
+                                </option>
+
+                                <option value="sqft">
+                                    Square Feet
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- PRICE PER GAJ -->
+                        <div class="col-12 mb-4">
+
+                            <label for="pricePerGaj"
+                                   class="form-label">
+                                Price Per Gaj (₹)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="pricePerGaj"
+                                class="form-control"
+                                value="25000"
+                                min="0"
+                                step="any"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+                    <h2 class="section-heading">
+                        Registration & Other Charges
+                    </h2>
+
+                    <div class="row">
+
+                        <!-- STAMP DUTY -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="stampDuty"
+                                   class="form-label">
+                                Stamp Duty (%)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="stampDuty"
+                                class="form-control"
+                                value="7"
+                                min="0"
+                                max="100"
+                                step="any"
+                                required>
+
+                        </div>
+
+
+                        <!-- REGISTRATION -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="registrationRate"
+                                   class="form-label">
+                                Registration Charges (%)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="registrationRate"
+                                class="form-control"
+                                value="1"
+                                min="0"
+                                max="100"
+                                step="any"
+                                required>
+
+                        </div>
+
+
+                        <!-- LEGAL -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="legalCharges"
+                                   class="form-label">
+                                Legal Charges (₹)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="legalCharges"
+                                class="form-control"
+                                value="15000"
+                                min="0"
+                                step="any"
+                                required>
+
+                        </div>
+
+
+                        <!-- OTHERS -->
+                        <div class="col-md-6 mb-4">
+
+                            <label for="otherCharges"
+                                   class="form-label">
+                                Other Charges (₹)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="otherCharges"
+                                class="form-control"
+                                value="10000"
+                                min="0"
+                                step="any"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SUBMIT BUTTON -->
+                    <button
+                        type="submit"
+                        class="btn btn-primary w-100">
+
+                        Calculate Total Buying Cost
+
+                    </button>
+
+                </form>
+
+
+                <!-- RESULT -->
+                <div
+                    id="plotResult"
+                    class="plot-result d-none"
+                    aria-live="polite">
+
+                    <h2>Buying Cost Breakdown</h2>
+
+                    <div class="result-row">
+                        <span>Plot Area in Gaj</span>
+                        <strong id="resultArea"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Base Plot Value</span>
+                        <strong id="basePlotValue"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Stamp Duty</span>
+                        <strong id="resultStampDuty"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Registration Charges</span>
+                        <strong id="resultRegistration"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Additional Expenses</span>
+                        <strong id="resultExtra"></strong>
+                    </div>
+
+                    <div class="result-row total-row">
+                        <span>Total Buying Cost</span>
+                        <strong id="totalBuyingCost"></strong>
+                    </div>
+
+
+                    <button
+                        type="button"
+                        id="copyPlotResult"
+                        class="btn btn-outline-primary w-100 mt-3">
+
+                        Copy Calculation
+
+                    </button>
+
+                    <p
+                        id="copyStatus"
+                        class="mt-2 text-success"
+                        aria-live="polite">
+                    </p>
+
+                </div>
+
+
+                <!-- ERRORS -->
+                <p
+                    id="plotError"
+                    class="text-danger mt-3"
+                    role="alert">
+                </p>
+
+
+                <!-- DISCLAIMER -->
+                <p class="plot-note">
+                    The entered stamp duty and
+                    registration rates are examples.
+                    Actual government charges may be
+                    based on circle rate, guideline
+                    value or other applicable valuation
+                    rules. Verify local rates before
+                    making a property purchase.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Plot Calculator JavaScript -->
+    <script src="../js/plot-buying-cost.js"></script>
+
+</body>
+</html>

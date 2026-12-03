@@ -1,0 +1,442 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Job Offer Comparison - ToolHisabHub</title>
+
+    <meta name="description"
+          content="Compare two job offers based on salary,
+          bonus, benefits and work-related expenses.">
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+
+    <!-- Main Website CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Calculator CSS -->
+    <link rel="stylesheet" href="../css/job-offer.css">
+<link rel="canonical" href="https://toolhisabhub.github.io/tools/job-offer.html">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-711713FMJL');
+</script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="no-print">
+
+        <nav class="navbar bg-white shadow-sm">
+
+            <div class="container">
+
+                <a href="../index.html"
+                   class="navbar-brand fw-bold">
+                    ToolHisabHub
+                </a>
+
+                <a href="../index.html"
+                   class="btn btn-outline-primary">
+                    Back to Home
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN TOOL -->
+    <main class="job-section">
+
+        <div class="container">
+
+            <div class="job-box mx-auto">
+
+                <div class="no-print">
+
+                    <h1>Job Offer Comparison Calculator</h1>
+
+                    <p class="intro-text">
+                        Compare two job offers using
+                        salary, bonus, benefits and
+                        monthly work expenses.
+                    </p>
+
+                </div>
+
+
+                <!-- INPUT FORM -->
+                <form id="jobForm" class="no-print">
+
+                    <div class="row g-4">
+
+                        <!-- OFFER A -->
+                        <div class="col-md-6">
+
+                            <div class="offer-card">
+
+                                <h2>Job Offer A</h2>
+
+                                <div class="mb-3">
+                                    <label for="companyA"
+                                           class="form-label">
+                                        Company Name
+                                    </label>
+
+                                    <input type="text"
+                                           id="companyA"
+                                           class="form-control"
+                                           value="Company A"
+                                           maxlength="100"
+                                           required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="salaryA"
+                                           class="form-label">
+                                        Monthly Salary (₹)
+                                    </label>
+
+                                    <input type="number"
+                                           id="salaryA"
+                                           class="form-control"
+                                           value="45000"
+                                           min="0"
+                                           step="any"
+                                           required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="bonusA"
+                                           class="form-label">
+                                        Annual Bonus (₹)
+                                    </label>
+
+                                    <input type="number"
+                                           id="bonusA"
+                                           class="form-control"
+                                           value="30000"
+                                           min="0"
+                                           step="any"
+                                           required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="benefitsA"
+                                           class="form-label">
+                                        Annual Benefits Value (₹)
+                                    </label>
+
+                                    <input type="number"
+                                           id="benefitsA"
+                                           class="form-control"
+                                           value="12000"
+                                           min="0"
+                                           step="any"
+                                           required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="commuteA"
+                                           class="form-label">
+                                        Monthly Commute Cost (₹)
+                                    </label>
+
+                                    <input type="number"
+                                           id="commuteA"
+                                           class="form-control"
+                                           value="4000"
+                                           min="0"
+                                           step="any"
+                                           required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="otherA"
+                                           class="form-label">
+                                        Other Monthly Work Costs (₹)
+                                    </label>
+
+                                    <input type="number"
+                                           id="otherA"
+                                           class="form-control"
+                                           value="1000"
+                                           min="0"
+                                           step="any"
+                                           required>
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                        <!-- OFFER B -->
+                        <div class="col-md-6">
+
+                            <div class="offer-card">
+
+                                <h2>Job Offer B</h2>
+
+                                <div class="mb-3">
+                                    <label for="companyB"
+                                           class="form-label">
+                                        Company Name
+                                    </label>
+
+                                    <input type="text"
+                                           id="companyB"
+                                           class="form-control"
+                                           value="Company B"
+                                           maxlength="100"
+                                           required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="salaryB"
+                                           class="form-label">
+                                        Monthly Salary (₹)
+                                    </label>
+
+                                    <input type="number"
+                                           id="salaryB"
+                                           class="form-control"
+                                           value="55000"
+                                           min="0"
+                                           step="any"
+                                           required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="bonusB"
+                                           class="form-label">
+                                        Annual Bonus (₹)
+                                    </label>
+
+                                    <input type="number"
+                                           id="bonusB"
+                                           class="form-control"
+                                           value="20000"
+                                           min="0"
+                                           step="any"
+                                           required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="benefitsB"
+                                           class="form-label">
+                                        Annual Benefits Value (₹)
+                                    </label>
+
+                                    <input type="number"
+                                           id="benefitsB"
+                                           class="form-control"
+                                           value="18000"
+                                           min="0"
+                                           step="any"
+                                           required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="commuteB"
+                                           class="form-label">
+                                        Monthly Commute Cost (₹)
+                                    </label>
+
+                                    <input type="number"
+                                           id="commuteB"
+                                           class="form-control"
+                                           value="7000"
+                                           min="0"
+                                           step="any"
+                                           required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="otherB"
+                                           class="form-label">
+                                        Other Monthly Work Costs (₹)
+                                    </label>
+
+                                    <input type="number"
+                                           id="otherB"
+                                           class="form-control"
+                                           value="1500"
+                                           min="0"
+                                           step="any"
+                                           required>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- CALCULATE -->
+                    <button type="submit"
+                            class="btn btn-primary w-100 mt-4">
+                        Compare Job Offers
+                    </button>
+
+                </form>
+
+
+                <!-- RESULT -->
+                <section id="jobResult"
+                         class="job-result d-none"
+                         aria-live="polite">
+
+                    <h2>Annual Offer Comparison</h2>
+
+                    <div class="table-responsive">
+
+                        <table class="table table-bordered">
+
+                            <thead>
+                                <tr>
+                                    <th>Component</th>
+                                    <th id="resultCompanyA"></th>
+                                    <th id="resultCompanyB"></th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>Annual Salary</td>
+                                    <td id="annualSalaryA"></td>
+                                    <td id="annualSalaryB"></td>
+                                </tr>
+
+                                <tr>
+                                    <td>Bonus + Benefits</td>
+                                    <td id="extrasA"></td>
+                                    <td id="extrasB"></td>
+                                </tr>
+
+                                <tr>
+                                    <td>Annual Work Costs</td>
+                                    <td id="expensesA"></td>
+                                    <td id="expensesB"></td>
+                                </tr>
+
+                                <tr class="table-primary">
+                                    <td>
+                                        <strong>
+                                            Adjusted Annual Value
+                                        </strong>
+                                    </td>
+
+                                    <td id="valueA"></td>
+                                    <td id="valueB"></td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+
+                    <div class="comparison-summary">
+
+                        <p class="mb-1">
+                            Higher Estimated Financial Value
+                        </p>
+
+                        <h3 id="higherOffer"></h3>
+
+                        <p id="offerDifference"></p>
+
+                    </div>
+
+
+                    <!-- ACTION BUTTONS -->
+                    <div class="row g-2 mt-3 no-print">
+
+                        <div class="col-md-6">
+
+                            <button
+                                type="button"
+                                id="copyJobBtn"
+                                class="btn btn-outline-primary w-100">
+                                Copy Comparison
+                            </button>
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <button
+                                type="button"
+                                id="printJobBtn"
+                                class="btn btn-success w-100">
+                                Print / Save as PDF
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <p id="copyStatus"
+                       class="text-success mt-2 no-print"
+                       aria-live="polite"></p>
+
+                    <p class="result-note">
+                        This comparison uses entered
+                        amounts before taxes and treats
+                        benefits as assigned monetary values.
+                        It does not assess career growth,
+                        job security or work culture.
+                    </p>
+
+                </section>
+
+
+                <!-- ERROR -->
+                <p id="jobError"
+                   class="text-danger mt-3 no-print"
+                   role="alert"></p>
+
+
+                <!-- DISCLAIMER -->
+                <p class="disclaimer no-print">
+                    This is a simplified financial comparison.
+                    Salary and employer-provided benefits
+                    may not be directly comparable with
+                    take-home cash. Verify compensation
+                    structures and deductions before
+                    making a career decision.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Our JS -->
+    <script src="../js/job-offer.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>XML Invoice to PDF - ToolHisabHub</title>
+
+    <meta name="description"
+          content="Convert a supported XML invoice
+          into a printable PDF invoice online.">
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Tool CSS -->
+    <link rel="stylesheet"
+          href="../css/xml-invoice-to-pdf.css">
+<link rel="canonical" href="https://toolhisabhub.github.io/tools/xml-invoice-to-pdf.html">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-711713FMJL');
+</script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar bg-white shadow-sm">
+            <div class="container">
+
+                <a href="../index.html"
+                   class="navbar-brand fw-bold">
+                    ToolHisabHub
+                </a>
+
+                <a href="../index.html"
+                   class="btn btn-outline-primary">
+                    Back to Home
+                </a>
+
+            </div>
+        </nav>
+    </header>
+
+    <main class="xml-section">
+        <div class="container">
+
+            <div class="xml-box mx-auto">
+
+                <h1>XML Invoice to PDF Converter</h1>
+
+                <p class="intro-text">
+                    Upload a supported XML invoice,
+                    review its details and
+                    download a professional PDF.
+                </p>
+
+                <div class="alert alert-warning">
+                    Supports the ToolHisabHubInvoice
+                    XML format only. This converter
+                    does not authenticate government
+                    e-invoices or verify an IRN.
+                </div>
+
+
+                <!-- FILE UPLOAD -->
+                <section class="form-section">
+
+                    <h2>1. Upload XML Invoice</h2>
+
+                    <label for="xmlInput"
+                           class="form-label">
+                        Choose XML File
+                    </label>
+
+                    <input
+                        type="file"
+                        id="xmlInput"
+                        class="form-control"
+                        accept=".xml,text/xml,application/xml">
+
+                    <small class="text-muted">
+                        Maximum size: 1 MB.
+                    </small>
+
+                    <button
+                        type="button"
+                        id="convertBtn"
+                        class="btn btn-primary w-100 mt-3"
+                        disabled>
+                        Read XML & Preview Invoice
+                    </button>
+
+                    <p id="statusMessage"
+                       class="mt-3"
+                       role="status"></p>
+
+                </section>
+
+
+                <!-- XML INVOICE PREVIEW -->
+                <section
+                    id="previewSection"
+                    class="invoice-preview d-none">
+
+                    <div class="invoice-header">
+
+                        <div>
+                            <h2 id="sellerName"></h2>
+                            <p id="sellerAddress"></p>
+                        </div>
+
+                        <div class="invoice-heading">
+                            <h2>INVOICE</h2>
+                            <p id="invoiceNumber"></p>
+                            <p id="invoiceDate"></p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="buyer-box">
+
+                        <h3>BILL TO</h3>
+
+                        <strong id="buyerName"></strong>
+
+                        <p id="buyerAddress"></p>
+
+                    </div>
+
+
+                    <!-- ITEMS TABLE -->
+                    <div class="table-responsive">
+
+                        <table class="table invoice-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Item / Service</th>
+                                    <th>Quantity</th>
+                                    <th>Unit Price</th>
+                                    <th>Amount</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="invoiceItems">
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+
+                    <!-- TOTALS -->
+                    <div class="totals-box">
+
+                        <div class="total-row">
+                            <span>Subtotal</span>
+                            <strong id="subtotal"></strong>
+                        </div>
+
+                        <div class="total-row">
+                            <span id="taxLabel">
+                                Tax
+                            </span>
+                            <strong id="taxAmount"></strong>
+                        </div>
+
+                        <div class="total-row grand-total">
+                            <span>Grand Total</span>
+                            <strong id="grandTotal"></strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="notes-box">
+                        <h3>NOTES</h3>
+                        <p id="invoiceNotes"></p>
+                    </div>
+
+
+                    <!-- DOWNLOAD BUTTON -->
+                    <button
+                        type="button"
+                        id="downloadBtn"
+                        class="btn btn-success w-100 mt-4">
+
+                        Download Invoice PDF
+
+                    </button>
+
+                </section>
+
+
+                <p id="errorMessage"
+                   class="text-danger mt-3"
+                   role="alert"></p>
+
+                <p class="privacy-note">
+                    Files are processed locally
+                    inside your browser and are
+                    not uploaded to our server.
+                </p>
+
+            </div>
+
+        </div>
+    </main>
+
+
+    <!-- jsPDF Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/4.2.1/jspdf.umd.min.js"></script>
+
+    <!-- Our JavaScript -->
+    <script src="../js/xml-invoice-to-pdf.js"></script>
+
+</body>
+</html>

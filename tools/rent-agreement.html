@@ -1,0 +1,452 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Rent Agreement Planner - ToolHisabHub</title>
+
+    <meta name="description"
+          content="Plan rental agreement details including rent, deposit, duration, notice period and printable summary.">
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+
+    <!-- Main Website CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Planner CSS -->
+    <link rel="stylesheet" href="../css/rent-agreement.css">
+
+<link rel="canonical" href="https://toolhisabhub.github.io/tools/rent-agreement.html">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-711713FMJL');
+</script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="no-print">
+
+        <nav class="navbar bg-white shadow-sm">
+
+            <div class="container">
+
+                <a href="../index.html"
+                   class="navbar-brand fw-bold">
+                    ToolHisabHub
+                </a>
+
+                <a href="../index.html"
+                   class="btn btn-outline-primary">
+                    Back to Home
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="agreement-section">
+
+        <div class="container">
+
+            <div class="agreement-box mx-auto">
+
+                <div class="no-print">
+
+                    <h1>Rent Agreement Planner</h1>
+
+                    <p class="intro-text">
+                        Enter rental details and
+                        generate a printable
+                        planning summary.
+                    </p>
+
+                </div>
+
+
+                <!-- FORM -->
+                <form id="agreementForm"
+                      class="no-print">
+
+                    <h2 class="section-heading">
+                        Landlord & Tenant Details
+                    </h2>
+
+                    <div class="row">
+
+                        <!-- LANDLORD -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="landlordName"
+                                   class="form-label">
+                                Landlord Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="landlordName"
+                                class="form-control"
+                                placeholder="Enter owner name"
+                                maxlength="100"
+                                required>
+
+                        </div>
+
+
+                        <!-- TENANT -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="tenantName"
+                                   class="form-label">
+                                Tenant Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="tenantName"
+                                class="form-control"
+                                placeholder="Enter tenant name"
+                                maxlength="100"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PROPERTY ADDRESS -->
+                    <div class="mb-4">
+
+                        <label for="propertyAddress"
+                               class="form-label">
+                            Property Address
+                        </label>
+
+                        <textarea
+                            id="propertyAddress"
+                            class="form-control"
+                            rows="3"
+                            maxlength="500"
+                            placeholder="Enter property address"
+                            required></textarea>
+
+                    </div>
+
+
+                    <h2 class="section-heading">
+                        Rent & Deposit Details
+                    </h2>
+
+                    <div class="row">
+
+                        <!-- MONTHLY RENT -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="monthlyRent"
+                                   class="form-label">
+                                Monthly Rent (₹)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="monthlyRent"
+                                class="form-control"
+                                value="15000"
+                                min="0"
+                                step="any"
+                                required>
+
+                        </div>
+
+
+                        <!-- SECURITY DEPOSIT -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="securityDeposit"
+                                   class="form-label">
+                                Security Deposit (₹)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="securityDeposit"
+                                class="form-control"
+                                value="30000"
+                                min="0"
+                                step="any"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+                    <h2 class="section-heading">
+                        Agreement Period
+                    </h2>
+
+                    <div class="row">
+
+                        <!-- START DATE -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="startDate"
+                                   class="form-label">
+                                Agreement Start Date
+                            </label>
+
+                            <input
+                                type="date"
+                                id="startDate"
+                                class="form-control"
+                                value="2026-12-01"
+                                required>
+
+                        </div>
+
+
+                        <!-- DURATION -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="durationMonths"
+                                   class="form-label">
+                                Duration (Months)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="durationMonths"
+                                class="form-control"
+                                value="11"
+                                min="1"
+                                max="120"
+                                step="1"
+                                required>
+
+                        </div>
+
+
+                        <!-- RENT INCREASE -->
+                        <div class="col-md-6 mb-3">
+
+                            <label for="rentIncrease"
+                                   class="form-label">
+                                Proposed Annual
+                                Rent Increase (%)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="rentIncrease"
+                                class="form-control"
+                                value="5"
+                                min="0"
+                                max="100"
+                                step="any"
+                                required>
+
+                        </div>
+
+
+                        <!-- NOTICE PERIOD -->
+                        <div class="col-md-6 mb-4">
+
+                            <label for="noticePeriod"
+                                   class="form-label">
+                                Notice Period (Months)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="noticePeriod"
+                                class="form-control"
+                                value="1"
+                                min="0"
+                                max="120"
+                                step="1"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- GENERATE BUTTON -->
+                    <button
+                        type="submit"
+                        class="btn btn-primary w-100">
+
+                        Generate Planning Summary
+
+                    </button>
+
+                </form>
+
+
+                <!-- RESULT -->
+                <section
+                    id="agreementResult"
+                    class="agreement-result d-none"
+                    aria-live="polite">
+
+                    <h2>Rental Planning Summary</h2>
+
+                    <p class="summary-subtitle">
+                        Information for discussion
+                        between landlord and tenant
+                    </p>
+
+
+                    <div class="result-row">
+                        <span>Landlord</span>
+                        <strong id="resultLandlord"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Tenant</span>
+                        <strong id="resultTenant"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Property Address</span>
+                        <strong id="resultAddress"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Monthly Rent</span>
+                        <strong id="resultRent"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Security Deposit</span>
+                        <strong id="resultDeposit"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Agreement Start Date</span>
+                        <strong id="resultStartDate"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Agreement End Date</span>
+                        <strong id="resultEndDate"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Agreement Duration</span>
+                        <strong id="resultDuration"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Proposed Annual Increase</span>
+                        <strong id="resultIncrease"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Notice Period</span>
+                        <strong id="resultNotice"></strong>
+                    </div>
+
+                    <div class="result-row total-row">
+                        <span>Estimated Total Rent</span>
+                        <strong id="resultTotalRent"></strong>
+                    </div>
+
+
+                    <p class="summary-note">
+                        This summary assumes unchanged
+                        monthly rent for the selected
+                        duration. The annual increase
+                        is recorded only as a proposed
+                        term and is not applied
+                        to the estimate.
+                        The security deposit is not
+                        counted as rent.
+                    </p>
+
+
+                    <!-- ACTION BUTTONS -->
+                    <div class="row g-2 mt-3 no-print">
+
+                        <div class="col-md-6">
+
+                            <button
+                                type="button"
+                                id="copyAgreementBtn"
+                                class="btn btn-outline-primary w-100">
+
+                                Copy Summary
+
+                            </button>
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <button
+                                type="button"
+                                id="printAgreementBtn"
+                                class="btn btn-success w-100">
+
+                                Print / Save as PDF
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <p id="copyStatus"
+                       class="mt-2 text-success no-print"
+                       aria-live="polite"></p>
+
+                </section>
+
+
+                <!-- ERROR MESSAGE -->
+                <p id="agreementError"
+                   class="text-danger mt-3 no-print"
+                   role="alert"></p>
+
+
+                <!-- DISCLAIMER -->
+                <p class="agreement-note no-print">
+                    This tool produces a planning
+                    summary, not a legally executed
+                    rent agreement. Verify stamp
+                    duty, registration and other
+                    legal requirements locally.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Planner JavaScript -->
+    <script src="../js/rent-agreement.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Electricity Bill Calculator - ToolHisabHub</title>
+
+    <meta name="description"
+          content="Estimate electricity usage and monthly bills from appliance wattage, hours and electricity rates.">
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+
+    <!-- Main Website CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Calculator CSS -->
+    <link rel="stylesheet" href="../css/electricity-bill.css">
+
+<link rel="canonical" href="https://toolhisabhub.github.io/tools/electricity-bill.html">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-711713FMJL');
+</script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar bg-white shadow-sm">
+            <div class="container">
+
+                <a href="../index.html"
+                   class="navbar-brand fw-bold">
+                    ToolHisabHub
+                </a>
+
+                <a href="../index.html"
+                   class="btn btn-outline-primary">
+                    Back to Home
+                </a>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- MAIN CALCULATOR -->
+    <main class="electricity-section">
+
+        <div class="container">
+
+            <div class="electricity-box mx-auto">
+
+                <h1>Electricity Bill Estimator</h1>
+
+                <p class="intro-text">
+                    Calculate electricity consumption
+                    and estimate your monthly bill.
+                </p>
+
+
+                <!-- INPUT FORM -->
+                <form id="electricityForm">
+
+                    <h2 class="section-heading">
+                        Your Appliances
+                    </h2>
+
+                    <!-- JS WILL ADD APPLIANCE ROWS -->
+                    <div id="appliancesContainer"></div>
+
+
+                    <!-- ADD APPLIANCE -->
+                    <button
+                        type="button"
+                        id="addApplianceBtn"
+                        class="btn btn-outline-primary mb-4">
+
+                        + Add Another Appliance
+
+                    </button>
+
+
+                    <h2 class="section-heading">
+                        Billing Details
+                    </h2>
+
+
+                    <!-- BILLING DAYS -->
+                    <div class="mb-3">
+
+                        <label for="billingDays"
+                               class="form-label">
+                            Billing Days
+                        </label>
+
+                        <input
+                            type="number"
+                            id="billingDays"
+                            class="form-control"
+                            min="1"
+                            max="31"
+                            step="1"
+                            value="30"
+                            required>
+
+                    </div>
+
+
+                    <!-- UNIT RATE -->
+                    <div class="mb-3">
+
+                        <label for="unitRate"
+                               class="form-label">
+                            Electricity Rate (₹ / kWh)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="unitRate"
+                            class="form-control"
+                            min="0"
+                            step="any"
+                            value="8"
+                            required>
+
+                        <small class="text-muted">
+                            Example rate only.
+                            Enter your applicable rate.
+                        </small>
+
+                    </div>
+
+
+                    <!-- FIXED CHARGES -->
+                    <div class="mb-4">
+
+                        <label for="fixedCharges"
+                               class="form-label">
+                            Fixed / Other Charges (₹)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="fixedCharges"
+                            class="form-control"
+                            min="0"
+                            step="any"
+                            value="100"
+                            required>
+
+                    </div>
+
+
+                    <!-- CALCULATE BUTTON -->
+                    <button
+                        type="submit"
+                        class="btn btn-primary w-100">
+
+                        Calculate Electricity Bill
+
+                    </button>
+
+                </form>
+
+
+                <!-- RESULT -->
+                <div id="billResult"
+                     class="bill-result d-none"
+                     aria-live="polite">
+
+                    <h2>Estimated Bill</h2>
+
+                    <div class="result-row">
+                        <span>Total Units (kWh)</span>
+                        <strong id="totalUnits"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Energy Charges</span>
+                        <strong id="energyCharges"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Fixed / Other Charges</span>
+                        <strong id="displayFixedCharges"></strong>
+                    </div>
+
+                    <div class="result-row total-row">
+                        <span>Estimated Total Bill</span>
+                        <strong id="totalBill"></strong>
+                    </div>
+
+
+                    <h3>Appliance-Wise Consumption</h3>
+
+                    <div class="table-responsive">
+
+                        <table class="table table-striped">
+
+                            <thead>
+                                <tr>
+                                    <th>Appliance</th>
+                                    <th>Monthly Units</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="applianceTableBody">
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ERRORS -->
+                <p id="billError"
+                   class="text-danger mt-3"
+                   role="alert"></p>
+
+
+                <!-- DISCLAIMER -->
+                <p class="disclaimer">
+                    This is a simplified estimate.
+                    Actual electricity bills depend
+                    on tariffs, slabs, taxes,
+                    additional charges and
+                    actual energy consumption.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Our JS -->
+    <script src="../js/electricity-bill.js"></script>
+
+</body>
+</html>

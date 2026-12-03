@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>GST Calculator - ToolHisabHub</title>
+
+    <!-- GST Calculator Canonical URL -->
+<link rel="canonical"
+      href="https://toolhisabhub.github.io/tools/gst-calculator.html">
+
+    <meta name="description"
+          content="Free GST Calculator to calculate inclusive and exclusive GST amounts.">
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+
+    <!-- Website CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- GST Calculator CSS -->
+    <link rel="stylesheet" href="../css/gst-calculator.css">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-711713FMJL');
+</script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar bg-white shadow-sm">
+            <div class="container">
+
+                <a class="navbar-brand fw-bold"
+                   href="../index.html">
+                    ToolHisabHub
+                </a>
+
+                <a class="btn btn-outline-primary"
+                   href="../index.html">
+                    Back to Home
+                </a>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- Calculator -->
+    <main class="gst-section">
+        <div class="container">
+
+            <div class="gst-box mx-auto">
+
+                <h1>GST Calculator</h1>
+
+                <p>
+                    Calculate GST Inclusive and
+                    Exclusive amounts easily.
+                </p>
+
+                <form id="gstForm">
+
+                    <!-- Amount -->
+                    <div class="mb-3">
+                        <label for="amount"
+                               class="form-label">
+                            Enter Amount
+                        </label>
+
+                        <input
+                            type="number"
+                            id="amount"
+                            class="form-control"
+                            min="0"
+                            step="0.01"
+                            placeholder="Enter amount"
+                            required>
+                    </div>
+
+                    <!-- GST Rate -->
+                    <div class="mb-3">
+                        <label for="gstRate"
+                               class="form-label">
+                            GST Rate
+                        </label>
+
+                        <select id="gstRate"
+                                class="form-select">
+                            <option value="5">5%</option>
+                            <option value="12">12%</option>
+                            <option value="18" selected>18%</option>
+                            <option value="28">28%</option>
+                        </select>
+                    </div>
+
+                    <!-- Calculation Type -->
+                    <fieldset class="mb-3">
+
+                        <legend class="form-label">
+                            Calculation Type
+                        </legend>
+
+                        <div class="form-check">
+                            <input
+                                class="form-check-input"
+                                type="radio"
+                                name="gstType"
+                                id="exclusive"
+                                value="exclusive"
+                                checked>
+
+                            <label class="form-check-label"
+                                   for="exclusive">
+                                GST Exclusive (Add GST)
+                            </label>
+                        </div>
+
+                        <div class="form-check">
+                            <input
+                                class="form-check-input"
+                                type="radio"
+                                name="gstType"
+                                id="inclusive"
+                                value="inclusive">
+
+                            <label class="form-check-label"
+                                   for="inclusive">
+                                GST Inclusive (Remove GST)
+                            </label>
+                        </div>
+
+                    </fieldset>
+
+                    <!-- Button -->
+                    <button type="submit"
+                            class="btn btn-primary w-100">
+                        Calculate GST
+                    </button>
+
+                </form>
+
+                <!-- Result -->
+                <div id="gstResult"
+                     class="gst-result d-none"
+                     aria-live="polite">
+
+                    <h2>Calculation Result</h2>
+
+                    <p>
+                        Base Amount:
+                        <strong id="baseAmount"></strong>
+                    </p>
+
+                    <p>
+                        GST Amount:
+                        <strong id="gstAmount"></strong>
+                    </p>
+
+                    <p>
+                        Total Amount:
+                        <strong id="totalAmount"></strong>
+                    </p>
+
+                </div>
+
+                <p id="errorText"
+                   class="text-danger mt-3"
+                   role="alert"></p>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Our GST JavaScript -->
+    <script src="../js/gst-calculator.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Split PDF Online - ToolHisabHub</title>
+
+    <meta name="description"
+          content="Split a PDF into separate pages or
+          extract selected PDF pages online.">
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Main Website CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Tool CSS -->
+    <link rel="stylesheet" href="../css/split-pdf.css">
+
+<link rel="canonical" href="https://toolhisabhub.github.io/tools/split-pdf.html">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-711713FMJL');
+</script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar bg-white shadow-sm">
+
+            <div class="container">
+
+                <a href="../index.html"
+                   class="navbar-brand fw-bold">
+                    ToolHisabHub
+                </a>
+
+                <a href="../index.html"
+                   class="btn btn-outline-primary">
+                    Back to Home
+                </a>
+
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- MAIN TOOL -->
+    <main class="split-section">
+
+        <div class="container">
+
+            <div class="split-box mx-auto">
+
+                <h1>Split PDF Online</h1>
+
+                <p class="intro-text">
+                    Extract selected PDF pages
+                    or create a separate PDF
+                    for every page.
+                </p>
+
+
+                <!-- PDF UPLOAD -->
+                <div class="mb-4">
+
+                    <label for="pdfInput"
+                           class="form-label">
+                        Upload PDF File
+                    </label>
+
+                    <input type="file"
+                           id="pdfInput"
+                           class="form-control"
+                           accept=".pdf,application/pdf">
+
+                    <small class="text-muted">
+                        Maximum file size: 20 MB.
+                        Maximum 100 pages.
+                    </small>
+
+                </div>
+
+
+                <!-- PDF INFORMATION -->
+                <div id="fileInfo"
+                     class="file-info d-none">
+
+                    <p id="fileName"></p>
+
+                    <p>
+                        Total Pages:
+                        <strong id="totalPages">0</strong>
+                    </p>
+
+                    <p>
+                        File Size:
+                        <strong id="fileSize"></strong>
+                    </p>
+
+                </div>
+
+
+                <!-- SPLIT SETTINGS -->
+                <div class="settings-box">
+
+                    <h2>Split Settings</h2>
+
+                    <div class="mb-3">
+
+                        <label for="splitMode"
+                               class="form-label">
+                            Split Mode
+                        </label>
+
+                        <select id="splitMode"
+                                class="form-select">
+
+                            <option value="extract">
+                                Extract Selected Pages
+                            </option>
+
+                            <option value="separate">
+                                Separate Every Page
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- PAGE RANGE -->
+                    <div id="rangeBox"
+                         class="mb-3">
+
+                        <label for="pageRange"
+                               class="form-label">
+                            Pages to Extract
+                        </label>
+
+                        <input type="text"
+                               id="pageRange"
+                               class="form-control"
+                               value="1"
+                               placeholder="1,3,5-7">
+
+                        <small class="text-muted">
+                            Example: 1,3,5-7
+                            extracts pages 1, 3,
+                            5, 6 and 7.
+                        </small>
+
+                    </div>
+
+
+                    <!-- OUTPUT NAME -->
+                    <div class="mb-4">
+
+                        <label for="outputName"
+                               class="form-label">
+                            Output File Name
+                        </label>
+
+                        <input type="text"
+                               id="outputName"
+                               class="form-control"
+                               value="ToolHisabHub-Split"
+                               maxlength="80">
+
+                    </div>
+
+
+                    <!-- SPLIT BUTTON -->
+                    <button
+                        type="button"
+                        id="splitBtn"
+                        class="btn btn-primary w-100"
+                        disabled>
+
+                        Split PDF
+
+                    </button>
+
+                </div>
+
+
+                <!-- PROGRESS -->
+                <p id="splitStatus"
+                   class="split-status"
+                   role="status"
+                   aria-live="polite"></p>
+
+
+                <!-- EXTRACT RESULT -->
+                <section id="extractResult"
+                         class="result-box d-none"
+                         aria-live="polite">
+
+                    <h2>Extracted PDF Ready</h2>
+
+                    <p>
+                        Pages Extracted:
+                        <strong id="extractedPages"></strong>
+                    </p>
+
+                    <p>
+                        PDF Size:
+                        <strong id="resultSize"></strong>
+                    </p>
+
+
+                    <!-- PDF PREVIEW -->
+                    <iframe
+                        id="pdfPreview"
+                        title="Extracted PDF preview">
+                    </iframe>
+
+
+                    <!-- DOWNLOAD -->
+                    <a id="downloadBtn"
+                       class="btn btn-success w-100 mt-3"
+                       download>
+
+                        Download Extracted PDF
+
+                    </a>
+
+                </section>
+
+
+                <!-- SEPARATE PAGES RESULT -->
+                <section id="separateResult"
+                         class="result-box d-none"
+                         aria-live="polite">
+
+                    <h2>Separate PDF Pages</h2>
+
+                    <p id="separateSummary"></p>
+
+                    <div id="separateFiles"
+                         class="separate-files">
+                    </div>
+
+                </section>
+
+
+                <!-- ERRORS -->
+                <p id="splitError"
+                   class="text-danger mt-3"
+                   role="alert"></p>
+
+
+                <!-- PRIVACY NOTICE -->
+                <p class="privacy-note">
+                    Your PDF is processed locally
+                    inside your browser. The tool
+                    does not upload the file to
+                    our server.
+                </p>
+
+                <p class="privacy-note">
+                    Password-protected or encrypted
+                    PDFs may not be supported.
+                    Check extracted pages before
+                    sharing or submitting.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- pdf-lib Library -->
+    <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+
+    <!-- Our JavaScript -->
+    <script src="../js/split-pdf.js"></script>
+
+</body>
+</html>

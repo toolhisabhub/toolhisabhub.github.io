@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Merge PDF Online - ToolHisabHub</title>
+
+    <meta name="description"
+          content="Merge multiple PDF files online.
+          Reorder PDF documents and download one
+          combined PDF directly in your browser.">
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Tool CSS -->
+    <link rel="stylesheet" href="../css/merge-pdf.css">
+<link rel="canonical" href="https://toolhisabhub.github.io/tools/merge-pdf.html">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-711713FMJL');
+</script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar bg-white shadow-sm">
+            <div class="container">
+
+                <a href="../index.html"
+                   class="navbar-brand fw-bold">
+                    ToolHisabHub
+                </a>
+
+                <a href="../index.html"
+                   class="btn btn-outline-primary">
+                    Back to Home
+                </a>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- MAIN -->
+    <main class="merge-section">
+        <div class="container">
+
+            <div class="merge-box mx-auto">
+
+                <h1>Merge PDF Files Online</h1>
+
+                <p class="intro-text">
+                    Upload multiple PDF files,
+                    arrange their order and
+                    merge them into one PDF.
+                </p>
+
+
+                <!-- FILE UPLOAD -->
+                <div class="mb-4">
+
+                    <label for="pdfInput"
+                           class="form-label">
+                        Select PDF Files
+                    </label>
+
+                    <input
+                        type="file"
+                        id="pdfInput"
+                        class="form-control"
+                        accept=".pdf,application/pdf"
+                        multiple>
+
+                    <small class="text-muted">
+                        Select 2 to 15 PDFs.
+                        Maximum 20 MB per file,
+                        60 MB combined.
+                    </small>
+                </div>
+
+
+                <!-- FILE COUNT -->
+                <div class="d-flex justify-content-between
+                            align-items-center mb-3">
+
+                    <h2 class="section-heading mb-0">
+                        Selected PDF Files
+                    </h2>
+
+                    <span id="fileCount"
+                          class="badge bg-primary">
+                        0 Files
+                    </span>
+                </div>
+
+
+                <!-- FILE LIST -->
+                <div id="filesContainer"
+                     class="files-container">
+
+                    <p class="text-muted">
+                        No PDF files selected.
+                    </p>
+                </div>
+
+
+                <!-- CLEAR ALL -->
+                <button type="button"
+                        id="clearBtn"
+                        class="btn btn-outline-danger mb-4"
+                        disabled>
+                    Clear All Files
+                </button>
+
+
+                <!-- MERGE SETTINGS -->
+                <div class="settings-box">
+
+                    <h2>Merge Settings</h2>
+
+                    <div class="mb-3">
+
+                        <label for="outputName"
+                               class="form-label">
+                            Output PDF Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="outputName"
+                            class="form-control"
+                            value="ToolHisabHub-Merged"
+                            maxlength="80">
+                    </div>
+
+
+                    <!-- TOTAL PAGES -->
+                    <p class="mb-3">
+                        Total Pages:
+                        <strong id="totalPages">0</strong>
+                    </p>
+
+
+                    <!-- MERGE BUTTON -->
+                    <button type="button"
+                            id="mergeBtn"
+                            class="btn btn-primary w-100"
+                            disabled>
+                        Merge PDFs
+                    </button>
+
+                </div>
+
+
+                <!-- PROCESSING -->
+                <p id="mergeStatus"
+                   class="merge-status"
+                   role="status"
+                   aria-live="polite"></p>
+
+
+                <!-- RESULT -->
+                <section id="resultBox"
+                         class="result-box d-none"
+                         aria-live="polite">
+
+                    <h2>Merged PDF Ready</h2>
+
+                    <div class="result-row">
+                        <span>Files Merged</span>
+                        <strong id="resultFiles"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Total Pages</span>
+                        <strong id="resultPages"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>PDF Size</span>
+                        <strong id="resultSize"></strong>
+                    </div>
+
+
+                    <!-- PDF PREVIEW -->
+                    <iframe id="pdfPreview"
+                            title="Merged PDF preview">
+                    </iframe>
+
+
+                    <!-- DOWNLOAD -->
+                    <a id="downloadBtn"
+                       class="btn btn-success w-100 mt-3"
+                       download>
+                        Download Merged PDF
+                    </a>
+
+                </section>
+
+
+                <!-- ERROR MESSAGE -->
+                <p id="mergeError"
+                   class="text-danger mt-3"
+                   role="alert"></p>
+
+
+                <!-- PRIVACY -->
+                <p class="privacy-note">
+                    Your PDFs are processed locally
+                    inside your browser. This tool
+                    does not upload your files to
+                    our server.
+                </p>
+
+                <p class="privacy-note">
+                    Encrypted or password-protected
+                    PDFs may not be supported.
+                    Review the merged document
+                    before submitting or sharing.
+                </p>
+
+            </div>
+        </div>
+    </main>
+
+
+    <!-- pdf-lib Library -->
+    <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+
+    <!-- Our JavaScript -->
+    <script src="../js/merge-pdf.js"></script>
+
+</body>
+</html>

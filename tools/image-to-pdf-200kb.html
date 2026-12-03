@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Image to PDF Under 200 KB - ToolHisabHub</title>
+
+    <meta name="description"
+          content="Convert JPG, PNG or WebP images to a
+          single-page PDF and try to compress it
+          under 200 KB directly in your browser.">
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+
+    <!-- Website CSS -->
+    <link rel="stylesheet"
+          href="../css/style.css">
+
+    <!-- Tool CSS -->
+    <link rel="stylesheet"
+          href="../css/image-to-pdf-200kb.css">
+
+<link rel="canonical" href="https://toolhisabhub.github.io/tools/image-to-pdf-200kb.html">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-711713FMJL');
+</script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar bg-white shadow-sm">
+            <div class="container">
+
+                <a href="../index.html"
+                   class="navbar-brand fw-bold">
+                    ToolHisabHub
+                </a>
+
+                <a href="../index.html"
+                   class="btn btn-outline-primary">
+                    Back to Home
+                </a>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- MAIN TOOL -->
+    <main class="pdf-converter-section">
+
+        <div class="container">
+
+            <div class="pdf-converter-box mx-auto">
+
+                <h1>Image to PDF Under 200 KB</h1>
+
+                <p class="intro-text">
+                    Convert your image to PDF and
+                    automatically try to reduce
+                    the PDF size below 200 KB.
+                </p>
+
+
+                <!-- UPLOAD -->
+                <div class="mb-4">
+
+                    <label for="imageInput"
+                           class="form-label">
+                        Upload Your Image
+                    </label>
+
+                    <input
+                        type="file"
+                        id="imageInput"
+                        class="form-control"
+                        accept="image/jpeg,image/png,image/webp">
+
+                    <small class="text-muted">
+                        Supports JPG, PNG and WebP.
+                        Maximum upload: 15 MB.
+                    </small>
+
+                </div>
+
+
+                <!-- ORIGINAL PREVIEW -->
+                <div id="originalBox"
+                     class="image-preview-box d-none">
+
+                    <h2>Original Image</h2>
+
+                    <img id="originalPreview"
+                         alt="Original uploaded image">
+
+                    <p id="originalInfo"></p>
+
+                </div>
+
+
+                <!-- PDF SETTINGS -->
+                <div class="settings-box">
+
+                    <h2>PDF Settings</h2>
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+
+                            <label for="targetKB"
+                                   class="form-label">
+                                Maximum PDF Size (KB)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="targetKB"
+                                class="form-control"
+                                value="200"
+                                min="10"
+                                max="200"
+                                step="1">
+
+                        </div>
+
+
+                        <div class="col-md-6 mb-3">
+
+                            <label class="form-label">
+                                Page Size
+                            </label>
+
+                            <input
+                                type="text"
+                                class="form-control"
+                                value="A4 - Auto Orientation"
+                                disabled>
+
+                        </div>
+
+                    </div>
+
+                    <p class="setting-note">
+                        The tool tests different JPEG
+                        quality levels and image
+                        dimensions to reach the
+                        selected file-size limit.
+                    </p>
+
+
+                    <!-- CONVERT BUTTON -->
+                    <button
+                        type="button"
+                        id="convertBtn"
+                        class="btn btn-primary w-100"
+                        disabled>
+
+                        Convert to PDF
+
+                    </button>
+
+                </div>
+
+
+                <!-- PROCESSING STATUS -->
+                <p id="processingStatus"
+                   class="processing-status"
+                   role="status"
+                   aria-live="polite"></p>
+
+
+                <!-- RESULT -->
+                <div id="resultBox"
+                     class="pdf-result d-none">
+
+                    <h2>Your PDF is Ready</h2>
+
+                    <div class="result-row">
+                        <span>Original Image Size</span>
+                        <strong id="resultOriginal"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Final PDF Size</span>
+                        <strong id="resultPDFSize"></strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>PDF Pages</span>
+                        <strong>1 Page (A4)</strong>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Size Limit Status</span>
+                        <strong id="limitStatus"></strong>
+                    </div>
+
+
+                    <!-- PDF PREVIEW -->
+                    <iframe
+                        id="pdfPreview"
+                        title="Generated PDF preview">
+                    </iframe>
+
+
+                    <p id="sizeWarning"
+                       class="size-warning"></p>
+
+
+                    <!-- DOWNLOAD -->
+                    <a
+                        id="downloadBtn"
+                        class="btn btn-success w-100 mt-3"
+                        download>
+
+                        Download PDF
+
+                    </a>
+
+                </div>
+
+
+                <!-- ERROR -->
+                <p id="converterError"
+                   class="text-danger mt-3"
+                   role="alert"></p>
+
+
+                <!-- INFORMATION -->
+                <p class="privacy-note">
+                    Privacy: Your image is processed
+                    in your browser. This tool does
+                    not upload your image to our server.
+                </p>
+
+                <p class="privacy-note">
+                    Check image clarity, PDF size and
+                    the exact requirements of your
+                    application form before submission.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- jsPDF Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/4.2.1/jspdf.umd.min.js"></script>
+
+    <!-- Tool JavaScript -->
+    <script src="../js/image-to-pdf-200kb.js"></script>
+
+</body>
+</html>
