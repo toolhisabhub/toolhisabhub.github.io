@@ -3,36 +3,73 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>GST Calculator - ToolHisabHub</title>
+    <!-- SEO Title -->
+    <title>GST Calculator Online India | Inclusive &amp; Exclusive GST - ToolHisabHub</title>
 
-    <!-- GST Calculator Canonical URL -->
-<link rel="canonical"
-      href="https://toolhisabhub.github.io/tools/gst-calculator.html">
-
+    <!-- SEO Description -->
     <meta name="description"
-          content="Free GST Calculator to calculate inclusive and exclusive GST amounts.">
+          content="Free online GST calculator for India. Calculate inclusive and exclusive GST, taxable value and total amount using 5%, 12%, 18% and 28% rates with easy examples.">
+
+    <meta name="robots" content="index, follow">
+
+    <!-- Canonical URL -->
+    <link rel="canonical"
+          href="https://toolhisabhub.github.io/tools/gst-calculator.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title"
+          content="GST Calculator Online India - ToolHisabHub">
+    <meta property="og:description"
+          content="Calculate GST-inclusive and GST-exclusive amounts online with practical examples.">
+    <meta property="og:url"
+          content="https://toolhisabhub.github.io/tools/gst-calculator.html">
 
     <!-- Bootstrap CSS -->
     <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet">
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
 
     <!-- Website CSS -->
     <link rel="stylesheet" href="../css/style.css">
 
     <!-- GST Calculator CSS -->
     <link rel="stylesheet" href="../css/gst-calculator.css">
-<!-- Google Analytics 4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-711713FMJL');
-</script>
+
+    <!-- Google Analytics 4 -->
+    <script async
+        src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL">
+    </script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
+        gtag('js', new Date());
+        gtag('config', 'G-711713FMJL');
+    </script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "GST Calculator - ToolHisabHub",
+      "url": "https://toolhisabhub.github.io/tools/gst-calculator.html",
+      "description": "Free GST calculator for inclusive and exclusive GST calculations in India.",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any modern web browser",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      }
+    }
+    </script>
 </head>
 
 <body>
@@ -56,136 +93,377 @@
         </nav>
     </header>
 
-    <!-- Calculator -->
-    <main class="gst-section">
-        <div class="container">
+    <main>
 
-            <div class="gst-box mx-auto">
+        <!-- GST Calculator -->
+        <section class="gst-section" aria-labelledby="gst-heading">
+            <div class="container">
 
-                <h1>GST Calculator</h1>
+                <div class="gst-box mx-auto">
 
-                <p>
-                    Calculate GST Inclusive and
-                    Exclusive amounts easily.
-                </p>
+                    <h1 id="gst-heading">
+                        Free Online GST Calculator India
+                    </h1>
 
-                <form id="gstForm">
+                    <p>
+                        Calculate GST-inclusive and GST-exclusive
+                        amounts in seconds. Find the taxable value,
+                        GST amount and total price using the
+                        supported GST rates.
+                    </p>
 
-                    <!-- Amount -->
-                    <div class="mb-3">
-                        <label for="amount"
-                               class="form-label">
-                            Enter Amount
-                        </label>
+                    <form id="gstForm">
 
-                        <input
-                            type="number"
-                            id="amount"
-                            class="form-control"
-                            min="0"
-                            step="0.01"
-                            placeholder="Enter amount"
-                            required>
-                    </div>
-
-                    <!-- GST Rate -->
-                    <div class="mb-3">
-                        <label for="gstRate"
-                               class="form-label">
-                            GST Rate
-                        </label>
-
-                        <select id="gstRate"
-                                class="form-select">
-                            <option value="5">5%</option>
-                            <option value="12">12%</option>
-                            <option value="18" selected>18%</option>
-                            <option value="28">28%</option>
-                        </select>
-                    </div>
-
-                    <!-- Calculation Type -->
-                    <fieldset class="mb-3">
-
-                        <legend class="form-label">
-                            Calculation Type
-                        </legend>
-
-                        <div class="form-check">
-                            <input
-                                class="form-check-input"
-                                type="radio"
-                                name="gstType"
-                                id="exclusive"
-                                value="exclusive"
-                                checked>
-
-                            <label class="form-check-label"
-                                   for="exclusive">
-                                GST Exclusive (Add GST)
+                        <!-- Amount -->
+                        <div class="mb-3">
+                            <label for="amount"
+                                   class="form-label">
+                                Enter Amount (₹)
                             </label>
+
+                            <input
+                                type="number"
+                                id="amount"
+                                class="form-control"
+                                min="0"
+                                step="0.01"
+                                placeholder="Enter amount"
+                                required>
                         </div>
 
-                        <div class="form-check">
-                            <input
-                                class="form-check-input"
-                                type="radio"
-                                name="gstType"
-                                id="inclusive"
-                                value="inclusive">
-
-                            <label class="form-check-label"
-                                   for="inclusive">
-                                GST Inclusive (Remove GST)
+                        <!-- GST Rate -->
+                        <div class="mb-3">
+                            <label for="gstRate"
+                                   class="form-label">
+                                GST Rate
                             </label>
+
+                            <select id="gstRate"
+                                    class="form-select">
+                                <option value="5">5%</option>
+                                <option value="12">12%</option>
+                                <option value="18" selected>18%</option>
+                                <option value="28">28%</option>
+                            </select>
                         </div>
 
-                    </fieldset>
+                        <!-- Calculation Type -->
+                        <fieldset class="mb-3">
 
-                    <!-- Button -->
-                    <button type="submit"
-                            class="btn btn-primary w-100">
-                        Calculate GST
-                    </button>
+                            <legend class="form-label">
+                                Calculation Type
+                            </legend>
 
-                </form>
+                            <div class="form-check">
+                                <input
+                                    class="form-check-input"
+                                    type="radio"
+                                    name="gstType"
+                                    id="exclusive"
+                                    value="exclusive"
+                                    checked>
 
-                <!-- Result -->
-                <div id="gstResult"
-                     class="gst-result d-none"
-                     aria-live="polite">
+                                <label class="form-check-label"
+                                       for="exclusive">
+                                    GST Exclusive (Add GST)
+                                </label>
+                            </div>
 
-                    <h2>Calculation Result</h2>
+                            <div class="form-check">
+                                <input
+                                    class="form-check-input"
+                                    type="radio"
+                                    name="gstType"
+                                    id="inclusive"
+                                    value="inclusive">
 
-                    <p>
-                        Base Amount:
-                        <strong id="baseAmount"></strong>
-                    </p>
+                                <label class="form-check-label"
+                                       for="inclusive">
+                                    GST Inclusive (Remove GST)
+                                </label>
+                            </div>
 
-                    <p>
-                        GST Amount:
-                        <strong id="gstAmount"></strong>
-                    </p>
+                        </fieldset>
 
-                    <p>
-                        Total Amount:
-                        <strong id="totalAmount"></strong>
-                    </p>
+                        <!-- Calculate Button -->
+                        <button type="submit"
+                                class="btn btn-primary w-100">
+                            Calculate GST
+                        </button>
+
+                    </form>
+
+                    <!-- Result -->
+                    <div id="gstResult"
+                         class="gst-result d-none"
+                         aria-live="polite">
+
+                        <h2>Calculation Result</h2>
+
+                        <p>
+                            Base Amount:
+                            <strong id="baseAmount"></strong>
+                        </p>
+
+                        <p>
+                            GST Amount:
+                            <strong id="gstAmount"></strong>
+                        </p>
+
+                        <p>
+                            Total Amount:
+                            <strong id="totalAmount"></strong>
+                        </p>
+
+                    </div>
+
+                    <p id="errorText"
+                       class="text-danger mt-3"
+                       role="alert"></p>
 
                 </div>
-
-                <p id="errorText"
-                   class="text-danger mt-3"
-                   role="alert"></p>
-
             </div>
-        </div>
+        </section>
+
+        <!-- Helpful SEO Content -->
+        <section class="container my-5" id="gst-guide">
+
+            <h2>What Is a GST Calculator?</h2>
+
+            <p>
+                A GST calculator is an online tool that helps you
+                calculate the Goods and Services Tax included in,
+                or added to, a price. It can help shoppers,
+                freelancers and small business owners understand
+                the taxable value, tax amount and final price.
+            </p>
+
+            <p>
+                ToolHisabHub provides a free GST calculator with
+                two calculation methods: GST Exclusive and
+                GST Inclusive. Select the applicable rate and
+                calculate the result without manual arithmetic.
+            </p>
+
+            <h2 class="mt-4">How to Use the GST Calculator</h2>
+
+            <ol>
+                <li>
+                    Enter the amount in the calculator.
+                </li>
+                <li>
+                    Select one of the available GST rates.
+                </li>
+                <li>
+                    Choose GST Exclusive if tax must be added
+                    to the original amount.
+                </li>
+                <li>
+                    Choose GST Inclusive if the amount already
+                    includes GST.
+                </li>
+                <li>
+                    Click the Calculate GST button.
+                </li>
+                <li>
+                    Check the base amount, GST amount
+                    and final total.
+                </li>
+            </ol>
+
+            <h2 class="mt-4">
+                GST Inclusive vs GST Exclusive
+            </h2>
+
+            <h3 class="h5 mt-3">GST Exclusive</h3>
+
+            <p>
+                GST Exclusive means the entered amount does not
+                include tax. The GST amount is added to the
+                original taxable value.
+            </p>
+
+            <p>
+                <strong>Formula:</strong>
+                GST Amount = Base Amount × GST Rate ÷ 100
+            </p>
+
+            <p>
+                <strong>Total Amount:</strong>
+                Base Amount + GST Amount
+            </p>
+
+            <h3 class="h5 mt-3">GST Inclusive</h3>
+
+            <p>
+                GST Inclusive means the entered price already
+                contains GST. The calculator separates the
+                taxable value and included tax.
+            </p>
+
+            <p>
+                <strong>Formula:</strong>
+                Base Amount = Inclusive Price ÷
+                (1 + GST Rate ÷ 100)
+            </p>
+
+            <p>
+                <strong>GST Amount:</strong>
+                Inclusive Price - Base Amount
+            </p>
+
+            <h2 class="mt-4">
+                GST Calculation Examples
+            </h2>
+
+            <h3 class="h5 mt-3">
+                Example 1: Adding 18% GST
+            </h3>
+
+            <p>
+                Suppose the original price of a product is
+                ₹1,000 and the applicable GST rate is 18%.
+            </p>
+
+            <ul>
+                <li>Base amount: ₹1,000</li>
+                <li>GST amount: ₹180</li>
+                <li>Final amount: ₹1,180</li>
+            </ul>
+
+            <h3 class="h5 mt-3">
+                Example 2: Removing Included 18% GST
+            </h3>
+
+            <p>
+                Suppose a product costs ₹1,180 including
+                GST at 18%.
+            </p>
+
+            <ul>
+                <li>Price including GST: ₹1,180</li>
+                <li>Taxable value: ₹1,000</li>
+                <li>GST included in price: ₹180</li>
+            </ul>
+
+            <h2 class="mt-4">
+                Who Can Use This GST Calculator?
+            </h2>
+
+            <ul>
+                <li>
+                    Customers comparing tax-inclusive prices
+                </li>
+                <li>
+                    Freelancers preparing quotations
+                </li>
+                <li>
+                    Small businesses estimating invoice totals
+                </li>
+                <li>
+                    Students learning GST calculations
+                </li>
+                <li>
+                    Anyone checking basic GST arithmetic
+                </li>
+            </ul>
+
+            <!-- FAQs -->
+            <h2 class="mt-4">
+                Frequently Asked Questions
+            </h2>
+
+            <h3 class="h5 mt-3">
+                Is ToolHisabHub GST Calculator free?
+            </h3>
+
+            <p>
+                Yes. This GST calculator is free to use.
+                You can calculate the tax amount and final
+                price directly in your browser.
+            </p>
+
+            <h3 class="h5 mt-3">
+                What is the difference between inclusive
+                and exclusive GST?
+            </h3>
+
+            <p>
+                Inclusive GST means the total price already
+                includes tax. Exclusive GST means tax is
+                calculated and added to the base price.
+            </p>
+
+            <h3 class="h5 mt-3">
+                Can I calculate GST on ₹1,000?
+            </h3>
+
+            <p>
+                Yes. For example, at 18% exclusive GST,
+                the tax on ₹1,000 is ₹180 and the total
+                becomes ₹1,180.
+            </p>
+
+            <h3 class="h5 mt-3">
+                Does this calculator automatically identify
+                the correct GST rate?
+            </h3>
+
+            <p>
+                No. You must select the applicable GST rate.
+                This calculator does not determine product
+                classification, exemptions or legal tax treatment.
+            </p>
+
+            <h3 class="h5 mt-3">
+                Can I use this result while creating invoices?
+            </h3>
+
+            <p>
+                You can use the result as a basic calculation
+                reference. For actual invoices, confirm
+                the applicable GST rate, tax treatment and
+                invoicing requirements.
+            </p>
+
+            <!-- Related Tools -->
+            <h2 class="mt-4">
+                Related Free Online Tools
+            </h2>
+
+            <p>
+                <a href="create-invoice.html">
+                    Create Invoice
+                </a>
+                |
+                <a href="visual-invoice.html">
+                    Visual Invoice
+                </a>
+                |
+                <a href="validate-einvoice.html">
+                    Validate E-Invoice
+                </a>
+            </p>
+
+            <p class="small text-muted mt-4">
+                Disclaimer: Calculations are for general
+                information only. GST rates, exemptions and
+                requirements can change. Confirm the applicable
+                rules through official sources or a qualified
+                tax professional before filing returns or
+                issuing tax documents.
+            </p>
+
+        </section>
+
     </main>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Bootstrap JavaScript -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
 
-    <!-- Our GST JavaScript -->
+    <!-- Existing GST JavaScript -->
     <script src="../js/gst-calculator.js"></script>
 
 </body>
