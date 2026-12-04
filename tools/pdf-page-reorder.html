@@ -1,32 +1,21 @@
 
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>PDF Page Reorder - ToolHisabHub</title>
-
-    <meta name="description"
-          content="Rearrange PDF pages with thumbnails
-          and download a reordered PDF.">
-
-    <!-- Bootstrap -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet">
-
-    <!-- Website CSS -->
-    <link rel="stylesheet" href="../css/style.css">
-
-    <!-- Tool CSS -->
-    <link rel="stylesheet"
-          href="../css/pdf-page-reorder.css">
-<link rel="canonical" href="https://toolhisabhub.github.io/tools/pdf-page-reorder.html">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reorder PDF Pages Online - ToolHisabHub</title>
+<meta content="Change the order of PDF pages online. Learn how to arrange pages and export the corrected document." name="description"/>
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<!-- Website CSS -->
+<link href="../css/style.css" rel="stylesheet"/>
+<!-- Tool CSS -->
+<link href="../css/pdf-page-reorder.css" rel="stylesheet"/>
+<link href="https://toolhisabhub.github.io/tools/pdf-page-reorder.html" rel="canonical"/>
 <!-- Google Analytics 4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -34,226 +23,133 @@
   gtag('config', 'G-711713FMJL');
 </script>
 </head>
-
 <body>
-
-    <!-- HEADER -->
-    <header>
-        <nav class="navbar bg-white shadow-sm">
-            <div class="container">
-
-                <a href="../index.html"
-                   class="navbar-brand fw-bold">
+<!-- HEADER -->
+<header>
+<nav class="navbar bg-white shadow-sm">
+<div class="container">
+<a class="navbar-brand fw-bold" href="../index.html">
                     ToolHisabHub
                 </a>
-
-                <a href="../index.html"
-                   class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="../index.html">
                     Back to Home
                 </a>
-
-            </div>
-        </nav>
-    </header>
-
-
-    <!-- MAIN -->
-    <main class="reorder-section">
-        <div class="container">
-
-            <div class="reorder-box mx-auto">
-
-                <h1>PDF Page Reorder</h1>
-
-                <p class="intro-text">
+</div>
+</nav>
+</header>
+<!-- MAIN -->
+<main class="reorder-section">
+<div class="container">
+<div class="reorder-box mx-auto">
+<h1>PDF Page Reorder</h1>
+<p class="intro-text">
                     Upload a PDF, arrange pages
                     using Up and Down buttons,
                     then download the new PDF.
                 </p>
-
-
-                <!-- UPLOAD -->
-                <div class="mb-4">
-
-                    <label for="pdfInput"
-                           class="form-label">
+<!-- UPLOAD -->
+<div class="mb-4">
+<label class="form-label" for="pdfInput">
                         Upload PDF File
                     </label>
-
-                    <input
-                        type="file"
-                        id="pdfInput"
-                        class="form-control"
-                        accept=".pdf,application/pdf">
-
-                    <small class="text-muted">
+<input accept=".pdf,application/pdf" class="form-control" id="pdfInput" type="file"/>
+<small class="text-muted">
                         Maximum 20 MB and 60 pages.
                     </small>
-
-                </div>
-
-
-                <!-- FILE INFORMATION -->
-                <div id="fileInfo"
-                     class="file-info d-none">
-
-                    <p id="fileName"></p>
-
-                    <p>
+</div>
+<!-- FILE INFORMATION -->
+<div class="file-info d-none" id="fileInfo">
+<p id="fileName"></p>
+<p>
                         Total Pages:
                         <strong id="totalPages">0</strong>
-                    </p>
-
-                    <p>
+</p>
+<p>
                         File Size:
                         <strong id="originalSize"></strong>
-                    </p>
-
-                </div>
-
-
-                <!-- PAGE ORDER -->
-                <section id="pagesBox"
-                         class="pages-box d-none">
-
-                    <div class="d-flex
-                                justify-content-between
-                                align-items-center
-                                flex-wrap gap-2 mb-3">
-
-                        <h2 class="mb-0">
+</p>
+</div>
+<!-- PAGE ORDER -->
+<section class="pages-box d-none" id="pagesBox">
+<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+<h2 class="mb-0">
                             Arrange PDF Pages
                         </h2>
-
-                        <button
-                            type="button"
-                            id="resetBtn"
-                            class="btn btn-outline-secondary">
+<button class="btn btn-outline-secondary" id="resetBtn" type="button">
 
                             Reset Order
 
                         </button>
-
-                    </div>
-
-                    <!-- PAGE THUMBNAILS -->
-                    <div id="pagesContainer"
-                         class="pages-grid">
-                    </div>
-
-                </section>
-
-
-                <!-- OUTPUT SETTINGS -->
-                <div id="settingsBox"
-                     class="settings-box d-none">
-
-                    <h2>Output Settings</h2>
-
-                    <div class="mb-3">
-
-                        <label for="outputName"
-                               class="form-label">
+</div>
+<!-- PAGE THUMBNAILS -->
+<div class="pages-grid" id="pagesContainer">
+</div>
+</section>
+<!-- OUTPUT SETTINGS -->
+<div class="settings-box d-none" id="settingsBox">
+<h2>Output Settings</h2>
+<div class="mb-3">
+<label class="form-label" for="outputName">
                             Output File Name
                         </label>
+<input class="form-control" id="outputName" maxlength="80" type="text" value="ToolHisabHub-Reordered"/>
+</div>
+<button class="btn btn-primary w-100" disabled="" id="reorderBtn" type="button">
 
-                        <input
-                            type="text"
-                            id="outputName"
-                            class="form-control"
-                            value="ToolHisabHub-Reordered"
-                            maxlength="80">
-
-                    </div>
-
-
-                    <button
-                        type="button"
-                        id="reorderBtn"
-                        class="btn btn-primary w-100"
-                        disabled>
-
-                        Reorder PDF & Download
+                        Reorder PDF &amp; Download
 
                     </button>
-
-                </div>
-
-
-                <!-- PROGRESS -->
-                <p id="statusMessage"
-                   class="status-message"
-                   role="status"
-                   aria-live="polite"></p>
-
-
-                <!-- RESULT -->
-                <section id="resultBox"
-                         class="result-box d-none"
-                         aria-live="polite">
-
-                    <h2>Reordered PDF Ready</h2>
-
-                    <p>
+</div>
+<!-- PROGRESS -->
+<p aria-live="polite" class="status-message" id="statusMessage" role="status"></p>
+<!-- RESULT -->
+<section aria-live="polite" class="result-box d-none" id="resultBox">
+<h2>Reordered PDF Ready</h2>
+<p>
                         Page Order:
                         <strong id="resultOrder"></strong>
-                    </p>
-
-                    <p>
+</p>
+<p>
                         File Size:
                         <strong id="resultSize"></strong>
-                    </p>
-
-                    <iframe id="pdfPreview"
-                            title="Reordered PDF preview">
-                    </iframe>
-
-                    <a
-                        id="downloadBtn"
-                        class="btn btn-success w-100 mt-3"
-                        download>
+</p>
+<iframe id="pdfPreview" title="Reordered PDF preview">
+</iframe>
+<a class="btn btn-success w-100 mt-3" download="" id="downloadBtn">
 
                         Download Reordered PDF
 
                     </a>
-
-                </section>
-
-
-                <!-- ERROR -->
-                <p id="reorderError"
-                   class="text-danger mt-3"
-                   role="alert"></p>
-
-
-                <!-- PRIVACY -->
-                <p class="privacy-note">
+</section>
+<!-- ERROR -->
+<p class="text-danger mt-3" id="reorderError" role="alert"></p>
+<!-- PRIVACY -->
+<p class="privacy-note">
                     Files are processed in your
                     browser. This tool does not
                     upload your PDF to our server.
                 </p>
-
-                <p class="privacy-note">
+<p class="privacy-note">
                     Password-protected PDFs and some
                     advanced PDF features may not
                     be supported. Always review
                     the output before sharing.
                 </p>
-
-            </div>
-
-        </div>
-    </main>
-
-
-    <!-- PDF.js -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-
-    <!-- pdf-lib -->
-    <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
-
-    <!-- Our JS -->
-    <script src="../js/pdf-page-reorder.js"></script>
-
+</div>
+</div>
+</main>
+<!-- PDF.js -->
+<section aria-label="Pdf Page Reorder help" class="container my-5 tool-seo-guide" data-seo-guide="toolhisabhub-seo-guide-v1">
+<h2>About this Pdf Page Reorder tool</h2>
+<p>Change the order of PDF pages online. Learn how to arrange pages and export the corrected document.</p>
+<h2>How to use this tool</h2><ol><li>Select a PDF</li><li>Move pages into the required order</li><li>Preview the sequence</li><li>Export and download</li></ol>
+<h2>Practical example</h2><p>Move an accidentally misplaced cover page to the beginning of a PDF.</p>
+<h2>Frequently asked questions</h2><h3>Does reordering change page content?</h3><p>It changes page sequence rather than rewriting the page text.</p><h3>Should I keep a backup?</h3><p>Yes, keep the source file until you verify the exported PDF.</p>
+<p class="small text-muted">This is a general-use tool. Review your results and confirm any applicable legal, tax, financial or application-specific requirements.</p>
+<p><a href="/">Explore all free online tools</a></p></section><script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<!-- pdf-lib -->
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<!-- Our JS -->
+<script src="../js/pdf-page-reorder.js"></script>
 </body>
 </html>

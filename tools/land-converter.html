@@ -1,31 +1,21 @@
 
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Land Area Converter - ToolHisabHub</title>
-
-    <meta name="description"
-          content="Convert land area between square feet,
-          gaj, square meter, acre, katha and bigha.">
-
-    <!-- Bootstrap CSS -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet">
-
-    <!-- Main Website CSS -->
-    <link rel="stylesheet" href="../css/style.css">
-
-    <!-- Land Converter CSS -->
-    <link rel="stylesheet" href="../css/land-converter.css">
-<link rel="canonical" href="https://toolhisabhub.github.io/tools/land-converter.html">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Land Area Converter India - Sq Ft, Sq Yd and More - ToolHisabHub</title>
+<meta content="Convert land area units commonly used in India, including square feet and square yards. Verify local unit definitions." name="description"/>
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<!-- Main Website CSS -->
+<link href="../css/style.css" rel="stylesheet"/>
+<!-- Land Converter CSS -->
+<link href="../css/land-converter.css" rel="stylesheet"/>
+<link href="https://toolhisabhub.github.io/tools/land-converter.html" rel="canonical"/>
 <!-- Google Analytics 4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -33,243 +23,140 @@
   gtag('config', 'G-711713FMJL');
 </script>
 </head>
-
 <body>
-
-    <!-- HEADER -->
-    <header>
-        <nav class="navbar bg-white shadow-sm">
-            <div class="container">
-
-                <a href="../index.html"
-                   class="navbar-brand fw-bold">
+<!-- HEADER -->
+<header>
+<nav class="navbar bg-white shadow-sm">
+<div class="container">
+<a class="navbar-brand fw-bold" href="../index.html">
                     ToolHisabHub
                 </a>
-
-                <a href="../index.html"
-                   class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="../index.html">
                     Back to Home
                 </a>
-
-            </div>
-        </nav>
-    </header>
-
-
-    <!-- MAIN CALCULATOR -->
-    <main class="land-section">
-
-        <div class="container">
-
-            <div class="land-box mx-auto">
-
-                <h1>Land Area Converter</h1>
-
-                <p class="intro-text">
+</div>
+</nav>
+</header>
+<!-- MAIN CALCULATOR -->
+<main class="land-section">
+<div class="container">
+<div class="land-box mx-auto">
+<h1>Land Area Converter</h1>
+<p class="intro-text">
                     Convert Gaj, Square Feet,
                     Square Meter, Acre,
                     Katha and Bigha easily.
                 </p>
-
-                <!-- FORM -->
-                <form id="landForm">
-
-                    <!-- AREA INPUT -->
-                    <div class="mb-3">
-
-                        <label for="landArea"
-                               class="form-label">
+<!-- FORM -->
+<form id="landForm">
+<!-- AREA INPUT -->
+<div class="mb-3">
+<label class="form-label" for="landArea">
                             Enter Land Area
                         </label>
-
-                        <input
-                            type="number"
-                            id="landArea"
-                            class="form-control"
-                            placeholder="Enter area"
-                            value="100"
-                            min="0"
-                            step="any"
-                            required>
-
-                    </div>
-
-
-                    <div class="row">
-
-                        <!-- FROM UNIT -->
-                        <div class="col-md-6 mb-3">
-
-                            <label for="fromUnit"
-                                   class="form-label">
+<input class="form-control" id="landArea" min="0" placeholder="Enter area" required="" step="any" type="number" value="100"/>
+</div>
+<div class="row">
+<!-- FROM UNIT -->
+<div class="col-md-6 mb-3">
+<label class="form-label" for="fromUnit">
                                 From Unit
                             </label>
-
-                            <select id="fromUnit"
-                                    class="form-select">
-
-                                <option value="sqft">
+<select class="form-select" id="fromUnit">
+<option value="sqft">
                                     Square Feet
                                 </option>
-
-                                <option value="gaj" selected>
+<option selected="" value="gaj">
                                     Gaj / Square Yard
                                 </option>
-
-                                <option value="sqm">
+<option value="sqm">
                                     Square Meter
                                 </option>
-
-                                <option value="acre">
+<option value="acre">
                                     Acre
                                 </option>
-
-                                <option value="katha">
+<option value="katha">
                                     Katha
                                 </option>
-
-                                <option value="bigha">
+<option value="bigha">
                                     Bigha
                                 </option>
-
-                            </select>
-
-                        </div>
-
-
-                        <!-- TO UNIT -->
-                        <div class="col-md-6 mb-3">
-
-                            <label for="toUnit"
-                                   class="form-label">
+</select>
+</div>
+<!-- TO UNIT -->
+<div class="col-md-6 mb-3">
+<label class="form-label" for="toUnit">
                                 To Unit
                             </label>
-
-                            <select id="toUnit"
-                                    class="form-select">
-
-                                <option value="sqft" selected>
+<select class="form-select" id="toUnit">
+<option selected="" value="sqft">
                                     Square Feet
                                 </option>
-
-                                <option value="gaj">
+<option value="gaj">
                                     Gaj / Square Yard
                                 </option>
-
-                                <option value="sqm">
+<option value="sqm">
                                     Square Meter
                                 </option>
-
-                                <option value="acre">
+<option value="acre">
                                     Acre
                                 </option>
-
-                                <option value="katha">
+<option value="katha">
                                     Katha
                                 </option>
-
-                                <option value="bigha">
+<option value="bigha">
                                     Bigha
                                 </option>
-
-                            </select>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- REGIONAL SETTINGS -->
-                    <div id="regionalSettings"
-                         class="regional-settings d-none">
-
-                        <h2>Regional Measurements</h2>
-
-                        <p>
+</select>
+</div>
+</div>
+<!-- REGIONAL SETTINGS -->
+<div class="regional-settings d-none" id="regionalSettings">
+<h2>Regional Measurements</h2>
+<p>
                             Katha and Bigha vary by
                             location. Enter your local
                             square feet values.
                         </p>
-
-                        <div id="kathaGroup"
-                             class="mb-3 d-none">
-
-                            <label for="kathaSqft"
-                                   class="form-label">
+<div class="mb-3 d-none" id="kathaGroup">
+<label class="form-label" for="kathaSqft">
                                 1 Katha = Square Feet
                             </label>
-
-                            <input
-                                type="number"
-                                id="kathaSqft"
-                                class="form-control"
-                                placeholder="Local Katha value"
-                                min="0"
-                                step="any">
-
-                        </div>
-
-                        <div id="bighaGroup"
-                             class="mb-3 d-none">
-
-                            <label for="bighaSqft"
-                                   class="form-label">
+<input class="form-control" id="kathaSqft" min="0" placeholder="Local Katha value" step="any" type="number"/>
+</div>
+<div class="mb-3 d-none" id="bighaGroup">
+<label class="form-label" for="bighaSqft">
                                 1 Bigha = Square Feet
                             </label>
-
-                            <input
-                                type="number"
-                                id="bighaSqft"
-                                class="form-control"
-                                placeholder="Local Bigha value"
-                                min="0"
-                                step="any">
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- BUTTON -->
-                    <button type="submit"
-                            class="btn btn-primary w-100">
+<input class="form-control" id="bighaSqft" min="0" placeholder="Local Bigha value" step="any" type="number"/>
+</div>
+</div>
+<!-- BUTTON -->
+<button class="btn btn-primary w-100" type="submit">
                         Convert Area
                     </button>
-
-                </form>
-
-
-                <!-- OUTPUT -->
-                <div id="landResult"
-                     class="land-result d-none"
-                     aria-live="polite">
-
-                    <h2>Converted Area</h2>
-
-                    <p id="convertedValue"></p>
-
-                    <small id="conversionDetail"></small>
-
-                </div>
-
-
-                <!-- ERROR -->
-                <p id="landError"
-                   class="text-danger mt-3"
-                   role="alert"></p>
-
-            </div>
-
-        </div>
-
-    </main>
-
-
-    <!-- Bootstrap JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Our JavaScript -->
-    <script src="../js/land-converter.js"></script>
-
+</form>
+<!-- OUTPUT -->
+<div aria-live="polite" class="land-result d-none" id="landResult">
+<h2>Converted Area</h2>
+<p id="convertedValue"></p>
+<small id="conversionDetail"></small>
+</div>
+<!-- ERROR -->
+<p class="text-danger mt-3" id="landError" role="alert"></p>
+</div>
+</div>
+</main>
+<!-- Bootstrap JavaScript -->
+<section aria-label="Land Converter help" class="container my-5 tool-seo-guide" data-seo-guide="toolhisabhub-seo-guide-v1">
+<h2>About this Land Converter tool</h2>
+<p>Convert land area units commonly used in India, including square feet and square yards. Verify local unit definitions.</p>
+<h2>How to use this tool</h2><ol><li>Enter area value</li><li>Choose source unit</li><li>Choose destination unit</li><li>Review the converted value</li></ol>
+<h2>Practical example</h2><p>A plot of 100 square yards equals 900 square feet.</p>
+<h2>Frequently asked questions</h2><h3>Is one bigha the same everywhere?</h3><p>No. Bigha and other regional units vary by state and locality.</p><h3>Is this a survey measurement?</h3><p>No. Use official survey records for legal boundaries.</p>
+<p class="small text-muted">This is a general-use tool. Review your results and confirm any applicable legal, tax, financial or application-specific requirements.</p>
+<p><a href="/">Explore all free online tools</a></p></section><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Our JavaScript -->
+<script src="../js/land-converter.js"></script>
 </body>
 </html>

@@ -1,34 +1,21 @@
 
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>PDF Watermark Tool - ToolHisabHub</title>
-
-    <meta name="description"
-          content="Add a custom text watermark to PDF
-          files. Customize opacity, size and rotation.">
-
-    <!-- Bootstrap -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet">
-
-    <!-- Main Website CSS -->
-    <link rel="stylesheet" href="../css/style.css">
-
-    <!-- Watermark CSS -->
-    <link rel="stylesheet"
-          href="../css/pdf-watermark.css">
-
-<link rel="canonical" href="https://toolhisabhub.github.io/tools/pdf-watermark.html">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Add Watermark to PDF Online - ToolHisabHub</title>
+<meta content="Add a visible watermark to a PDF document. Follow steps to label copies for review or internal use." name="description"/>
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<!-- Main Website CSS -->
+<link href="../css/style.css" rel="stylesheet"/>
+<!-- Watermark CSS -->
+<link href="../css/pdf-watermark.css" rel="stylesheet"/>
+<link href="https://toolhisabhub.github.io/tools/pdf-watermark.html" rel="canonical"/>
 <!-- Google Analytics 4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -36,329 +23,190 @@
   gtag('config', 'G-711713FMJL');
 </script>
 </head>
-
 <body>
-
-    <!-- HEADER -->
-    <header>
-
-        <nav class="navbar bg-white shadow-sm">
-
-            <div class="container">
-
-                <a href="../index.html"
-                   class="navbar-brand fw-bold">
+<!-- HEADER -->
+<header>
+<nav class="navbar bg-white shadow-sm">
+<div class="container">
+<a class="navbar-brand fw-bold" href="../index.html">
                     ToolHisabHub
                 </a>
-
-                <a href="../index.html"
-                   class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="../index.html">
                     Back to Home
                 </a>
-
-            </div>
-
-        </nav>
-
-    </header>
-
-
-    <!-- MAIN CONTENT -->
-    <main class="watermark-section">
-
-        <div class="container">
-
-            <div class="watermark-box mx-auto">
-
-                <h1>PDF Watermark Tool</h1>
-
-                <p class="intro-text">
+</div>
+</nav>
+</header>
+<!-- MAIN CONTENT -->
+<main class="watermark-section">
+<div class="container">
+<div class="watermark-box mx-auto">
+<h1>PDF Watermark Tool</h1>
+<p class="intro-text">
                     Add a custom text watermark
                     to every page of your PDF.
                 </p>
-
-
-                <!-- PDF UPLOAD -->
-                <div class="mb-4">
-
-                    <label for="pdfInput"
-                           class="form-label">
+<!-- PDF UPLOAD -->
+<div class="mb-4">
+<label class="form-label" for="pdfInput">
                         Upload PDF File
                     </label>
-
-                    <input
-                        type="file"
-                        id="pdfInput"
-                        class="form-control"
-                        accept=".pdf,application/pdf">
-
-                    <small class="text-muted">
+<input accept=".pdf,application/pdf" class="form-control" id="pdfInput" type="file"/>
+<small class="text-muted">
                         Maximum size 20 MB.
                         Maximum 100 pages.
                     </small>
-
-                </div>
-
-
-                <!-- FILE INFORMATION -->
-                <div id="fileInfo"
-                     class="file-info d-none">
-
-                    <p id="fileName"></p>
-
-                    <p>
+</div>
+<!-- FILE INFORMATION -->
+<div class="file-info d-none" id="fileInfo">
+<p id="fileName"></p>
+<p>
                         Pages:
                         <strong id="pageCount"></strong>
-                    </p>
-
-                    <p>
+</p>
+<p>
                         Size:
                         <strong id="fileSize"></strong>
-                    </p>
-
-                </div>
-
-
-                <!-- WATERMARK SETTINGS -->
-                <div class="settings-box">
-
-                    <h2>Watermark Settings</h2>
-
-
-                    <!-- WATERMARK TEXT -->
-                    <div class="mb-4">
-
-                        <label for="watermarkText"
-                               class="form-label">
+</p>
+</div>
+<!-- WATERMARK SETTINGS -->
+<div class="settings-box">
+<h2>Watermark Settings</h2>
+<!-- WATERMARK TEXT -->
+<div class="mb-4">
+<label class="form-label" for="watermarkText">
                             Watermark Text
                         </label>
-
-                        <input
-                            type="text"
-                            id="watermarkText"
-                            class="form-control"
-                            value="CONFIDENTIAL"
-                            maxlength="50"
-                            required>
-
-                        <small class="text-muted">
+<input class="form-control" id="watermarkText" maxlength="50" required="" type="text" value="CONFIDENTIAL"/>
+<small class="text-muted">
                             Basic English letters,
                             numbers and punctuation.
                         </small>
-
-                    </div>
-
-
-                    <!-- FONT SIZE -->
-                    <div class="mb-4">
-
-                        <label for="fontSize"
-                               class="form-label">
+</div>
+<!-- FONT SIZE -->
+<div class="mb-4">
+<label class="form-label" for="fontSize">
 
                             Font Size:
                             <strong id="fontSizeValue">
                                 42 pt
                             </strong>
-
-                        </label>
-
-                        <input
-                            type="range"
-                            id="fontSize"
-                            class="form-range"
-                            min="16"
-                            max="80"
-                            step="2"
-                            value="42">
-
-                    </div>
-
-
-                    <!-- OPACITY -->
-                    <div class="mb-4">
-
-                        <label for="opacity"
-                               class="form-label">
+</label>
+<input class="form-range" id="fontSize" max="80" min="16" step="2" type="range" value="42"/>
+</div>
+<!-- OPACITY -->
+<div class="mb-4">
+<label class="form-label" for="opacity">
 
                             Opacity:
                             <strong id="opacityValue">
                                 25%
                             </strong>
-
-                        </label>
-
-                        <input
-                            type="range"
-                            id="opacity"
-                            class="form-range"
-                            min="5"
-                            max="80"
-                            step="5"
-                            value="25">
-
-                    </div>
-
-
-                    <!-- ROTATION -->
-                    <div class="mb-4">
-
-                        <label for="rotation"
-                               class="form-label">
+</label>
+<input class="form-range" id="opacity" max="80" min="5" step="5" type="range" value="25"/>
+</div>
+<!-- ROTATION -->
+<div class="mb-4">
+<label class="form-label" for="rotation">
                             Watermark Rotation
                         </label>
-
-                        <select id="rotation"
-                                class="form-select">
-
-                            <option value="0">
+<select class="form-select" id="rotation">
+<option value="0">
                                 Horizontal (0°)
                             </option>
-
-                            <option value="45" selected>
+<option selected="" value="45">
                                 Diagonal (45°)
                             </option>
-
-                            <option value="-45">
+<option value="-45">
                                 Opposite Diagonal (-45°)
                             </option>
-
-                            <option value="90">
+<option value="90">
                                 Vertical (90°)
                             </option>
-
-                        </select>
-
-                    </div>
-
-
-                    <!-- COLOR -->
-                    <div class="mb-4">
-
-                        <label for="watermarkColor"
-                               class="form-label">
+</select>
+</div>
+<!-- COLOR -->
+<div class="mb-4">
+<label class="form-label" for="watermarkColor">
                             Watermark Color
                         </label>
-
-                        <select id="watermarkColor"
-                                class="form-select">
-
-                            <option value="gray" selected>
+<select class="form-select" id="watermarkColor">
+<option selected="" value="gray">
                                 Gray
                             </option>
-
-                            <option value="red">
+<option value="red">
                                 Red
                             </option>
-
-                            <option value="blue">
+<option value="blue">
                                 Blue
                             </option>
-
-                            <option value="black">
+<option value="black">
                                 Black
                             </option>
-
-                        </select>
-
-                    </div>
-
-
-                    <!-- GENERATE BUTTON -->
-                    <button
-                        type="button"
-                        id="watermarkBtn"
-                        class="btn btn-primary w-100"
-                        disabled>
+</select>
+</div>
+<!-- GENERATE BUTTON -->
+<button class="btn btn-primary w-100" disabled="" id="watermarkBtn" type="button">
 
                         Add Watermark to PDF
 
                     </button>
-
-                </div>
-
-
-                <!-- PROCESSING STATUS -->
-                <p id="processingStatus"
-                   class="processing-status"
-                   role="status"
-                   aria-live="polite"></p>
-
-
-                <!-- RESULT -->
-                <section id="resultBox"
-                         class="result-box d-none"
-                         aria-live="polite">
-
-                    <h2>Watermarked PDF Ready</h2>
-
-                    <div class="result-row">
-                        <span>Pages Processed</span>
-                        <strong id="resultPages"></strong>
-                    </div>
-
-                    <div class="result-row">
-                        <span>PDF File Size</span>
-                        <strong id="resultSize"></strong>
-                    </div>
-
-                    <div class="result-row">
-                        <span>Watermark</span>
-                        <strong id="resultWatermark"></strong>
-                    </div>
-
-
-                    <!-- PDF PREVIEW -->
-                    <iframe
-                        id="pdfPreview"
-                        title="Watermarked PDF preview">
-                    </iframe>
-
-
-                    <!-- DOWNLOAD -->
-                    <a id="downloadBtn"
-                       class="btn btn-success w-100 mt-3"
-                       download>
+</div>
+<!-- PROCESSING STATUS -->
+<p aria-live="polite" class="processing-status" id="processingStatus" role="status"></p>
+<!-- RESULT -->
+<section aria-live="polite" class="result-box d-none" id="resultBox">
+<h2>Watermarked PDF Ready</h2>
+<div class="result-row">
+<span>Pages Processed</span>
+<strong id="resultPages"></strong>
+</div>
+<div class="result-row">
+<span>PDF File Size</span>
+<strong id="resultSize"></strong>
+</div>
+<div class="result-row">
+<span>Watermark</span>
+<strong id="resultWatermark"></strong>
+</div>
+<!-- PDF PREVIEW -->
+<iframe id="pdfPreview" title="Watermarked PDF preview">
+</iframe>
+<!-- DOWNLOAD -->
+<a class="btn btn-success w-100 mt-3" download="" id="downloadBtn">
 
                         Download Watermarked PDF
 
                     </a>
-
-                </section>
-
-
-                <!-- ERROR -->
-                <p id="watermarkError"
-                   class="text-danger mt-3"
-                   role="alert"></p>
-
-
-                <!-- PRIVACY -->
-                <p class="privacy-note">
+</section>
+<!-- ERROR -->
+<p class="text-danger mt-3" id="watermarkError" role="alert"></p>
+<!-- PRIVACY -->
+<p class="privacy-note">
                     Your PDF is processed locally
                     inside the browser. This tool
                     does not upload your PDF to
                     our server.
                 </p>
-
-                <p class="privacy-note">
+<p class="privacy-note">
                     Watermarks are visual markings,
                     not security restrictions.
                     Encrypted and password-protected
                     PDFs may not be supported.
                 </p>
-
-            </div>
-
-        </div>
-
-    </main>
-
-
-    <!-- pdf-lib Library -->
-    <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
-
-    <!-- Our JavaScript -->
-    <script src="../js/pdf-watermark.js"></script>
-
+</div>
+</div>
+</main>
+<!-- pdf-lib Library -->
+<section aria-label="Pdf Watermark help" class="container my-5 tool-seo-guide" data-seo-guide="toolhisabhub-seo-guide-v1">
+<h2>About this Pdf Watermark tool</h2>
+<p>Add a visible watermark to a PDF document. Follow steps to label copies for review or internal use.</p>
+<h2>How to use this tool</h2><ol><li>Upload the PDF</li><li>Enter watermark text</li><li>Preview placement and visibility</li><li>Save the watermarked copy</li></ol>
+<h2>Practical example</h2><p>Add DRAFT to an internal proposal before sharing it for feedback.</p>
+<h2>Frequently asked questions</h2><h3>Does a watermark protect a document?</h3><p>A visible watermark is a label, not strong digital rights protection.</p><h3>Can I remove it later?</h3><p>Keep an unwatermarked original so you can create another copy.</p>
+<p class="small text-muted">This is a general-use tool. Review your results and confirm any applicable legal, tax, financial or application-specific requirements.</p>
+<p><a href="/">Explore all free online tools</a></p></section><script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<!-- Our JavaScript -->
+<script src="../js/pdf-watermark.js"></script>
 </body>
 </html>

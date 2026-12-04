@@ -1,33 +1,21 @@
 
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Solar Savings Calculator - ToolHisabHub</title>
-
-    <meta name="description"
-          content="Estimate solar panel electricity generation,
-          monthly savings and simple payback period.">
-
-    <!-- Bootstrap CSS -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet">
-
-    <!-- Main Website CSS -->
-    <link rel="stylesheet" href="../css/style.css">
-
-    <!-- Solar Calculator CSS -->
-    <link rel="stylesheet" href="../css/solar-savings.css">
-
-<link rel="canonical" href="https://toolhisabhub.github.io/tools/solar-savings.html">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Solar Savings Calculator India - ToolHisabHub</title>
+<meta content="Estimate potential rooftop solar electricity savings using production and tariff assumptions." name="description"/>
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<!-- Main Website CSS -->
+<link href="../css/style.css" rel="stylesheet"/>
+<!-- Solar Calculator CSS -->
+<link href="../css/solar-savings.css" rel="stylesheet"/>
+<link href="https://toolhisabhub.github.io/tools/solar-savings.html" rel="canonical"/>
 <!-- Google Analytics 4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -35,280 +23,146 @@
   gtag('config', 'G-711713FMJL');
 </script>
 </head>
-
 <body>
-
-    <!-- HEADER -->
-    <header>
-        <nav class="navbar bg-white shadow-sm">
-            <div class="container">
-
-                <a href="../index.html"
-                   class="navbar-brand fw-bold">
+<!-- HEADER -->
+<header>
+<nav class="navbar bg-white shadow-sm">
+<div class="container">
+<a class="navbar-brand fw-bold" href="../index.html">
                     ToolHisabHub
                 </a>
-
-                <a href="../index.html"
-                   class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="../index.html">
                     Back to Home
                 </a>
-
-            </div>
-        </nav>
-    </header>
-
-
-    <!-- MAIN CALCULATOR -->
-    <main class="solar-section">
-
-        <div class="container">
-
-            <div class="solar-box mx-auto">
-
-                <h1>Solar Savings Calculator</h1>
-
-                <p class="intro-text">
+</div>
+</nav>
+</header>
+<!-- MAIN CALCULATOR -->
+<main class="solar-section">
+<div class="container">
+<div class="solar-box mx-auto">
+<h1>Solar Savings Calculator</h1>
+<p class="intro-text">
                     Estimate electricity generation,
                     monthly savings and solar system
                     payback period.
                 </p>
-
-
-                <!-- FORM -->
-                <form id="solarForm">
-
-                    <div class="row">
-
-                        <!-- SOLAR CAPACITY -->
-                        <div class="col-md-6 mb-3">
-
-                            <label for="solarCapacity"
-                                   class="form-label">
+<!-- FORM -->
+<form id="solarForm">
+<div class="row">
+<!-- SOLAR CAPACITY -->
+<div class="col-md-6 mb-3">
+<label class="form-label" for="solarCapacity">
                                 Solar Capacity (kW)
                             </label>
-
-                            <input
-                                type="number"
-                                id="solarCapacity"
-                                class="form-control"
-                                value="3"
-                                min="0.01"
-                                step="any"
-                                required>
-
-                        </div>
-
-
-                        <!-- SUN HOURS -->
-                        <div class="col-md-6 mb-3">
-
-                            <label for="sunHours"
-                                   class="form-label">
+<input class="form-control" id="solarCapacity" min="0.01" required="" step="any" type="number" value="3"/>
+</div>
+<!-- SUN HOURS -->
+<div class="col-md-6 mb-3">
+<label class="form-label" for="sunHours">
                                 Peak Sun Hours / Day
                             </label>
-
-                            <input
-                                type="number"
-                                id="sunHours"
-                                class="form-control"
-                                value="4.5"
-                                min="0.01"
-                                max="24"
-                                step="any"
-                                required>
-
-                        </div>
-
-
-                        <!-- PERFORMANCE RATIO -->
-                        <div class="col-md-6 mb-3">
-
-                            <label for="performanceRatio"
-                                   class="form-label">
+<input class="form-control" id="sunHours" max="24" min="0.01" required="" step="any" type="number" value="4.5"/>
+</div>
+<!-- PERFORMANCE RATIO -->
+<div class="col-md-6 mb-3">
+<label class="form-label" for="performanceRatio">
                                 Performance Ratio (%)
                             </label>
-
-                            <input
-                                type="number"
-                                id="performanceRatio"
-                                class="form-control"
-                                value="80"
-                                min="0.01"
-                                max="100"
-                                step="any"
-                                required>
-
-                        </div>
-
-
-                        <!-- ELECTRICITY RATE -->
-                        <div class="col-md-6 mb-3">
-
-                            <label for="electricityRate"
-                                   class="form-label">
+<input class="form-control" id="performanceRatio" max="100" min="0.01" required="" step="any" type="number" value="80"/>
+</div>
+<!-- ELECTRICITY RATE -->
+<div class="col-md-6 mb-3">
+<label class="form-label" for="electricityRate">
                                 Electricity Rate (₹/unit)
                             </label>
-
-                            <input
-                                type="number"
-                                id="electricityRate"
-                                class="form-control"
-                                value="8"
-                                min="0"
-                                step="any"
-                                required>
-
-                        </div>
-
-
-                        <!-- INSTALLATION COST -->
-                        <div class="col-md-6 mb-3">
-
-                            <label for="installationCost"
-                                   class="form-label">
+<input class="form-control" id="electricityRate" min="0" required="" step="any" type="number" value="8"/>
+</div>
+<!-- INSTALLATION COST -->
+<div class="col-md-6 mb-3">
+<label class="form-label" for="installationCost">
                                 Installation Cost (₹)
                             </label>
-
-                            <input
-                                type="number"
-                                id="installationCost"
-                                class="form-control"
-                                value="180000"
-                                min="0"
-                                step="any"
-                                required>
-
-                        </div>
-
-
-                        <!-- SUBSIDY -->
-                        <div class="col-md-6 mb-3">
-
-                            <label for="subsidyAmount"
-                                   class="form-label">
+<input class="form-control" id="installationCost" min="0" required="" step="any" type="number" value="180000"/>
+</div>
+<!-- SUBSIDY -->
+<div class="col-md-6 mb-3">
+<label class="form-label" for="subsidyAmount">
                                 Subsidy / Discount (₹)
                             </label>
-
-                            <input
-                                type="number"
-                                id="subsidyAmount"
-                                class="form-control"
-                                value="0"
-                                min="0"
-                                step="any"
-                                required>
-
-                        </div>
-
-
-                        <!-- SELF-USE PERCENTAGE -->
-                        <div class="col-12 mb-4">
-
-                            <label for="selfUse"
-                                   class="form-label">
+<input class="form-control" id="subsidyAmount" min="0" required="" step="any" type="number" value="0"/>
+</div>
+<!-- SELF-USE PERCENTAGE -->
+<div class="col-12 mb-4">
+<label class="form-label" for="selfUse">
                                 Solar Energy Used at Home (%)
                             </label>
-
-                            <input
-                                type="number"
-                                id="selfUse"
-                                class="form-control"
-                                value="100"
-                                min="0"
-                                max="100"
-                                step="any"
-                                required>
-
-                            <small class="text-muted">
+<input class="form-control" id="selfUse" max="100" min="0" required="" step="any" type="number" value="100"/>
+<small class="text-muted">
                                 Enter the percentage of generated
                                 energy that offsets your own
                                 electricity consumption.
                             </small>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- CALCULATE BUTTON -->
-                    <button
-                        type="submit"
-                        class="btn btn-primary w-100">
+</div>
+</div>
+<!-- CALCULATE BUTTON -->
+<button class="btn btn-primary w-100" type="submit">
 
                         Calculate Solar Savings
 
                     </button>
-
-                </form>
-
-
-                <!-- RESULT -->
-                <div id="solarResult"
-                     class="solar-result d-none"
-                     aria-live="polite">
-
-                    <h2>Solar Savings Estimate</h2>
-
-                    <div class="result-row">
-                        <span>Monthly Generation</span>
-                        <strong id="monthlyGeneration"></strong>
-                    </div>
-
-                    <div class="result-row">
-                        <span>Annual Generation</span>
-                        <strong id="annualGeneration"></strong>
-                    </div>
-
-                    <div class="result-row">
-                        <span>Monthly Savings</span>
-                        <strong id="monthlySavings"></strong>
-                    </div>
-
-                    <div class="result-row">
-                        <span>Annual Savings</span>
-                        <strong id="annualSavings"></strong>
-                    </div>
-
-                    <div class="result-row">
-                        <span>Net Installation Cost</span>
-                        <strong id="netCost"></strong>
-                    </div>
-
-                    <div class="result-row total-row">
-                        <span>Simple Payback Period</span>
-                        <strong id="paybackPeriod"></strong>
-                    </div>
-
-                </div>
-
-
-                <!-- ERROR MESSAGE -->
-                <p id="solarError"
-                   class="text-danger mt-3"
-                   role="alert"></p>
-
-
-                <!-- DISCLAIMER -->
-                <p class="solar-note">
+</form>
+<!-- RESULT -->
+<div aria-live="polite" class="solar-result d-none" id="solarResult">
+<h2>Solar Savings Estimate</h2>
+<div class="result-row">
+<span>Monthly Generation</span>
+<strong id="monthlyGeneration"></strong>
+</div>
+<div class="result-row">
+<span>Annual Generation</span>
+<strong id="annualGeneration"></strong>
+</div>
+<div class="result-row">
+<span>Monthly Savings</span>
+<strong id="monthlySavings"></strong>
+</div>
+<div class="result-row">
+<span>Annual Savings</span>
+<strong id="annualSavings"></strong>
+</div>
+<div class="result-row">
+<span>Net Installation Cost</span>
+<strong id="netCost"></strong>
+</div>
+<div class="result-row total-row">
+<span>Simple Payback Period</span>
+<strong id="paybackPeriod"></strong>
+</div>
+</div>
+<!-- ERROR MESSAGE -->
+<p class="text-danger mt-3" id="solarError" role="alert"></p>
+<!-- DISCLAIMER -->
+<p class="solar-note">
                     This is a simplified estimate based
                     on your assumptions. Actual savings
                     depend on sunlight, electricity tariffs,
                     self-consumption, export rules,
                     maintenance and system performance.
                 </p>
-
-            </div>
-
-        </div>
-
-    </main>
-
-
-    <!-- Bootstrap JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Solar Calculator JavaScript -->
-    <script src="../js/solar-savings.js"></script>
-
+</div>
+</div>
+</main>
+<!-- Bootstrap JavaScript -->
+<section aria-label="Solar Savings help" class="container my-5 tool-seo-guide" data-seo-guide="toolhisabhub-seo-guide-v1">
+<h2>About this Solar Savings tool</h2>
+<p>Estimate potential rooftop solar electricity savings using production and tariff assumptions.</p>
+<h2>How to use this tool</h2><ol><li>Enter system size or monthly generation</li><li>Provide electricity tariff</li><li>Estimate self-consumption and costs</li><li>Review possible savings</li></ol>
+<h2>Practical example</h2><p>A system offsetting 200 units at Rs 6 per unit suggests Rs 1,200 gross monthly bill offset before conditions.</p>
+<h2>Frequently asked questions</h2><h3>Does solar produce equal energy daily?</h3><p>No. Weather and season affect generation.</p><h3>Are subsidies included?</h3><p>Only if separately modeled; verify current local eligibility.</p>
+<p class="small text-muted">This is a general-use tool. Review your results and confirm any applicable legal, tax, financial or application-specific requirements.</p>
+<p><a href="/">Explore all free online tools</a></p></section><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Solar Calculator JavaScript -->
+<script src="../js/solar-savings.js"></script>
 </body>
 </html>

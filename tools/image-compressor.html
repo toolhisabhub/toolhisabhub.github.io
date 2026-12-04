@@ -1,34 +1,21 @@
 
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Free Image Compressor - ToolHisabHub</title>
-
-    <meta name="description"
-          content="Free online image compressor.
-          Compress JPG, PNG and WebP images
-          directly in your browser.">
-
-    <!-- Bootstrap CSS -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet">
-
-    <!-- Website CSS -->
-    <link rel="stylesheet" href="../css/style.css">
-
-    <!-- Compressor CSS -->
-    <link rel="stylesheet"
-          href="../css/image-compressor.css">
-<link rel="canonical" href="https://toolhisabhub.github.io/tools/image-compressor.html">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Image Compressor Online - Reduce Image Size - ToolHisabHub</title>
+<meta content="Compress an image for uploading or sharing while checking quality and file size." name="description"/>
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<!-- Website CSS -->
+<link href="../css/style.css" rel="stylesheet"/>
+<!-- Compressor CSS -->
+<link href="../css/image-compressor.css" rel="stylesheet"/>
+<link href="https://toolhisabhub.github.io/tools/image-compressor.html" rel="canonical"/>
 <!-- Google Analytics 4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -36,243 +23,138 @@
   gtag('config', 'G-711713FMJL');
 </script>
 </head>
-
 <body>
-
-    <!-- HEADER -->
-    <header>
-        <nav class="navbar bg-white shadow-sm">
-            <div class="container">
-
-                <a class="navbar-brand fw-bold"
-                   href="../index.html">
+<!-- HEADER -->
+<header>
+<nav class="navbar bg-white shadow-sm">
+<div class="container">
+<a class="navbar-brand fw-bold" href="../index.html">
                     ToolHisabHub
                 </a>
-
-                <a href="../index.html"
-                   class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="../index.html">
                     Back to Home
                 </a>
-
-            </div>
-        </nav>
-    </header>
-
-
-    <!-- MAIN TOOL -->
-    <main class="compressor-section">
-
-        <div class="container">
-
-            <div class="compressor-box mx-auto">
-
-                <h1>Free Image Compressor</h1>
-
-                <p class="intro-text">
+</div>
+</nav>
+</header>
+<!-- MAIN TOOL -->
+<main class="compressor-section">
+<div class="container">
+<div class="compressor-box mx-auto">
+<h1>Free Image Compressor</h1>
+<p class="intro-text">
                     Reduce image file size online.
                     Upload an image, adjust quality
                     and download the result.
                 </p>
-
-
-                <!-- UPLOAD IMAGE -->
-                <div class="mb-4">
-
-                    <label for="imageInput"
-                           class="form-label">
+<!-- UPLOAD IMAGE -->
+<div class="mb-4">
+<label class="form-label" for="imageInput">
                         Upload Image
                     </label>
-
-                    <input
-                        type="file"
-                        id="imageInput"
-                        class="form-control"
-                        accept="image/jpeg,image/png,image/webp">
-
-                    <small class="text-muted">
+<input accept="image/jpeg,image/png,image/webp" class="form-control" id="imageInput" type="file"/>
+<small class="text-muted">
                         JPG, PNG or WebP. Maximum
                         input file size: 15 MB.
                     </small>
-
-                </div>
-
-
-                <!-- IMAGE PREVIEW -->
-                <div id="previewBox"
-                     class="preview-box d-none">
-
-                    <h2>Original Image</h2>
-
-                    <img
-                        id="imagePreview"
-                        alt="Uploaded image preview">
-
-                    <p id="originalSize"
-                       class="mt-3"></p>
-
-                </div>
-
-
-                <!-- COMPRESSION SETTINGS -->
-                <div class="settings-box">
-
-                    <div class="mb-4">
-
-                        <label for="qualityRange"
-                               class="form-label">
+</div>
+<!-- IMAGE PREVIEW -->
+<div class="preview-box d-none" id="previewBox">
+<h2>Original Image</h2>
+<img alt="Uploaded image preview" id="imagePreview"/>
+<p class="mt-3" id="originalSize"></p>
+</div>
+<!-- COMPRESSION SETTINGS -->
+<div class="settings-box">
+<div class="mb-4">
+<label class="form-label" for="qualityRange">
                             Image Quality:
                             <strong id="qualityValue">
                                 70%
                             </strong>
-                        </label>
-
-                        <input
-                            type="range"
-                            id="qualityRange"
-                            class="form-range"
-                            min="10"
-                            max="100"
-                            value="70"
-                            step="5">
-
-                        <small class="text-muted">
+</label>
+<input class="form-range" id="qualityRange" max="100" min="10" step="5" type="range" value="70"/>
+<small class="text-muted">
                             Lower quality usually
                             means a smaller file.
                         </small>
-
-                    </div>
-
-
-                    <!-- OUTPUT FORMAT -->
-                    <div class="mb-3">
-
-                        <label for="outputFormat"
-                               class="form-label">
+</div>
+<!-- OUTPUT FORMAT -->
+<div class="mb-3">
+<label class="form-label" for="outputFormat">
                             Output Format
                         </label>
-
-                        <select id="outputFormat"
-                                class="form-select">
-
-                            <option value="image/jpeg">
+<select class="form-select" id="outputFormat">
+<option value="image/jpeg">
                                 JPEG
                             </option>
-
-                            <option value="image/webp">
+<option value="image/webp">
                                 WebP
                             </option>
-
-                        </select>
-
-                    </div>
-
-
-                    <!-- MAXIMUM WIDTH -->
-                    <div class="mb-4">
-
-                        <label for="maxWidth"
-                               class="form-label">
+</select>
+</div>
+<!-- MAXIMUM WIDTH -->
+<div class="mb-4">
+<label class="form-label" for="maxWidth">
                             Maximum Width (Pixels)
                         </label>
-
-                        <input
-                            type="number"
-                            id="maxWidth"
-                            class="form-control"
-                            value="1920"
-                            min="1"
-                            max="8192"
-                            step="1">
-
-                        <small class="text-muted">
+<input class="form-control" id="maxWidth" max="8192" min="1" step="1" type="number" value="1920"/>
+<small class="text-muted">
                             Smaller images are
                             resized proportionally.
                             Small originals are not enlarged.
                         </small>
-
-                    </div>
-
-
-                    <!-- COMPRESS BUTTON -->
-                    <button
-                        type="button"
-                        id="compressBtn"
-                        class="btn btn-primary w-100"
-                        disabled>
+</div>
+<!-- COMPRESS BUTTON -->
+<button class="btn btn-primary w-100" disabled="" id="compressBtn" type="button">
                         Compress Image
                     </button>
-
-                </div>
-
-
-                <!-- RESULT -->
-                <div id="resultBox"
-                     class="result-box d-none"
-                     aria-live="polite">
-
-                    <h2>Compressed Image</h2>
-
-                    <img
-                        id="compressedPreview"
-                        alt="Compressed image preview">
-
-                    <div class="size-comparison">
-
-                        <div>
-                            <span>Original Size</span>
-                            <strong id="beforeSize"></strong>
-                        </div>
-
-                        <div>
-                            <span>Compressed Size</span>
-                            <strong id="afterSize"></strong>
-                        </div>
-
-                        <div>
-                            <span>Size Change</span>
-                            <strong id="savings"></strong>
-                        </div>
-
-                    </div>
-
-
-                    <!-- DOWNLOAD -->
-                    <a
-                        id="downloadBtn"
-                        class="btn btn-success w-100"
-                        href="#"
-                        download>
+</div>
+<!-- RESULT -->
+<div aria-live="polite" class="result-box d-none" id="resultBox">
+<h2>Compressed Image</h2>
+<img alt="Compressed image preview" id="compressedPreview"/>
+<div class="size-comparison">
+<div>
+<span>Original Size</span>
+<strong id="beforeSize"></strong>
+</div>
+<div>
+<span>Compressed Size</span>
+<strong id="afterSize"></strong>
+</div>
+<div>
+<span>Size Change</span>
+<strong id="savings"></strong>
+</div>
+</div>
+<!-- DOWNLOAD -->
+<a class="btn btn-success w-100" download="" href="#" id="downloadBtn">
                         Download Compressed Image
                     </a>
-
-                </div>
-
-
-                <!-- ERROR MESSAGE -->
-                <p id="compressError"
-                   class="text-danger mt-3"
-                   role="alert"></p>
-
-                <!-- PRIVACY NOTE -->
-                <p class="privacy-note">
+</div>
+<!-- ERROR MESSAGE -->
+<p class="text-danger mt-3" id="compressError" role="alert"></p>
+<!-- PRIVACY NOTE -->
+<p class="privacy-note">
                     Privacy: Your image is processed
                     directly inside your browser.
                     This tool does not upload it
                     to our server.
                 </p>
-
-            </div>
-
-        </div>
-
-    </main>
-
-
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Our JavaScript -->
-    <script src="../js/image-compressor.js"></script>
-
+</div>
+</div>
+</main>
+<!-- Bootstrap JS -->
+<section aria-label="Image Compressor help" class="container my-5 tool-seo-guide" data-seo-guide="toolhisabhub-seo-guide-v1">
+<h2>About this Image Compressor tool</h2>
+<p>Compress an image for uploading or sharing while checking quality and file size.</p>
+<h2>How to use this tool</h2><ol><li>Choose an image</li><li>Set compression or output quality</li><li>Preview if available</li><li>Download and compare sizes</li></ol>
+<h2>Practical example</h2><p>Reduce a large JPG photo before submitting it to a portal.</p>
+<h2>Frequently asked questions</h2><h3>Does compression always preserve quality?</h3><p>Lossy compression can reduce sharpness and details.</p><h3>What file size should I choose?</h3><p>Follow the target application's requirements.</p>
+<p class="small text-muted">This is a general-use tool. Review your results and confirm any applicable legal, tax, financial or application-specific requirements.</p>
+<p><a href="/">Explore all free online tools</a></p></section><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Our JavaScript -->
+<script src="../js/image-compressor.js"></script>
 </body>
 </html>

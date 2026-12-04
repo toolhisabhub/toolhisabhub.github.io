@@ -1,32 +1,21 @@
 
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>JPG to PDF Converter - ToolHisabHub</title>
-
-    <meta name="description"
-          content="Convert multiple JPG images to one PDF.
-          Arrange image order and download online.">
-
-    <!-- Bootstrap CSS -->
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-        rel="stylesheet">
-
-    <!-- Main Website CSS -->
-    <link rel="stylesheet" href="../css/style.css">
-
-    <!-- JPG to PDF CSS -->
-    <link rel="stylesheet" href="../css/jpg-to-pdf.css">
-<link rel="canonical" href="https://toolhisabhub.github.io/tools/jpg-to-pdf.html">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JPG to PDF Converter Online - ToolHisabHub</title>
+<meta content="Turn JPG and JPEG images into a PDF document. Learn how to select photos, adjust their sequence and download a PDF." name="description"/>
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<!-- Main Website CSS -->
+<link href="../css/style.css" rel="stylesheet"/>
+<!-- JPG to PDF CSS -->
+<link href="../css/jpg-to-pdf.css" rel="stylesheet"/>
+<link href="https://toolhisabhub.github.io/tools/jpg-to-pdf.html" rel="canonical"/>
 <!-- Google Analytics 4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -34,241 +23,141 @@
   gtag('config', 'G-711713FMJL');
 </script>
 </head>
-
 <body>
-
-    <!-- HEADER -->
-    <header>
-        <nav class="navbar bg-white shadow-sm">
-            <div class="container">
-
-                <a href="../index.html"
-                   class="navbar-brand fw-bold">
+<!-- HEADER -->
+<header>
+<nav class="navbar bg-white shadow-sm">
+<div class="container">
+<a class="navbar-brand fw-bold" href="../index.html">
                     ToolHisabHub
                 </a>
-
-                <a href="../index.html"
-                   class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="../index.html">
                     Back to Home
                 </a>
-
-            </div>
-        </nav>
-    </header>
-
-
-    <!-- MAIN TOOL -->
-    <main class="jpg-section">
-
-        <div class="container">
-
-            <div class="jpg-box mx-auto">
-
-                <h1>JPG to PDF Converter</h1>
-
-                <p class="intro-text">
+</div>
+</nav>
+</header>
+<!-- MAIN TOOL -->
+<main class="jpg-section">
+<div class="container">
+<div class="jpg-box mx-auto">
+<h1>JPG to PDF Converter</h1>
+<p class="intro-text">
                     Upload multiple JPG images,
                     arrange their order and
                     convert them into one PDF.
                 </p>
-
-
-                <!-- IMAGE UPLOAD -->
-                <div class="mb-4">
-
-                    <label for="jpgInput"
-                           class="form-label">
+<!-- IMAGE UPLOAD -->
+<div class="mb-4">
+<label class="form-label" for="jpgInput">
                         Select JPG Images
                     </label>
-
-                    <input
-                        type="file"
-                        id="jpgInput"
-                        class="form-control"
-                        accept=".jpg,.jpeg,image/jpeg"
-                        multiple>
-
-                    <small class="text-muted">
+<input accept=".jpg,.jpeg,image/jpeg" class="form-control" id="jpgInput" multiple="" type="file"/>
+<small class="text-muted">
                         Up to 15 JPG files.
                         10 MB each, 40 MB total.
                     </small>
-
-                </div>
-
-
-                <!-- SELECTED FILE COUNT -->
-                <div class="d-flex justify-content-between
-                            align-items-center mb-3">
-
-                    <h2 class="section-heading mb-0">
+</div>
+<!-- SELECTED FILE COUNT -->
+<div class="d-flex justify-content-between align-items-center mb-3">
+<h2 class="section-heading mb-0">
                         Selected Images
                     </h2>
-
-                    <span id="imageCount"
-                          class="badge bg-primary">
+<span class="badge bg-primary" id="imageCount">
                         0 Images
                     </span>
-
-                </div>
-
-
-                <!-- IMAGE LIST -->
-                <div id="imagesContainer"
-                     class="images-container">
-
-                    <p class="text-muted">
+</div>
+<!-- IMAGE LIST -->
+<div class="images-container" id="imagesContainer">
+<p class="text-muted">
                         No images selected yet.
                     </p>
-
-                </div>
-
-
-                <!-- CLEAR BUTTON -->
-                <button
-                    type="button"
-                    id="clearImagesBtn"
-                    class="btn btn-outline-danger mb-4"
-                    disabled>
+</div>
+<!-- CLEAR BUTTON -->
+<button class="btn btn-outline-danger mb-4" disabled="" id="clearImagesBtn" type="button">
 
                     Clear All Images
 
                 </button>
-
-
-                <!-- PAGE SETTINGS -->
-                <div class="settings-box">
-
-                    <h2>PDF Settings</h2>
-
-                    <div class="mb-3">
-
-                        <label for="pageOrientation"
-                               class="form-label">
+<!-- PAGE SETTINGS -->
+<div class="settings-box">
+<h2>PDF Settings</h2>
+<div class="mb-3">
+<label class="form-label" for="pageOrientation">
                             Page Orientation
                         </label>
-
-                        <select id="pageOrientation"
-                                class="form-select">
-
-                            <option value="portrait">
+<select class="form-select" id="pageOrientation">
+<option value="portrait">
                                 A4 Portrait
                             </option>
-
-                            <option value="landscape">
+<option value="landscape">
                                 A4 Landscape
                             </option>
-
-                        </select>
-
-                    </div>
-
-                    <div class="mb-4">
-
-                        <label for="pdfFileName"
-                               class="form-label">
+</select>
+</div>
+<div class="mb-4">
+<label class="form-label" for="pdfFileName">
                             PDF File Name
                         </label>
-
-                        <input
-                            type="text"
-                            id="pdfFileName"
-                            class="form-control"
-                            value="ToolHisabHub-Images"
-                            maxlength="80">
-
-                    </div>
-
-
-                    <!-- CONVERT -->
-                    <button
-                        type="button"
-                        id="convertBtn"
-                        class="btn btn-primary w-100"
-                        disabled>
+<input class="form-control" id="pdfFileName" maxlength="80" type="text" value="ToolHisabHub-Images"/>
+</div>
+<!-- CONVERT -->
+<button class="btn btn-primary w-100" disabled="" id="convertBtn" type="button">
 
                         Convert Images to PDF
 
                     </button>
-
-                </div>
-
-
-                <!-- PROCESSING -->
-                <p id="processingStatus"
-                   class="processing-status"
-                   role="status"
-                   aria-live="polite"></p>
-
-
-                <!-- RESULT -->
-                <section id="resultBox"
-                         class="pdf-result d-none"
-                         aria-live="polite">
-
-                    <h2>PDF Generated Successfully</h2>
-
-                    <div class="result-row">
-                        <span>Number of Pages</span>
-                        <strong id="resultPages"></strong>
-                    </div>
-
-                    <div class="result-row">
-                        <span>PDF File Size</span>
-                        <strong id="resultSize"></strong>
-                    </div>
-
-
-                    <!-- PDF PREVIEW -->
-                    <iframe
-                        id="pdfPreview"
-                        title="Generated PDF preview">
-                    </iframe>
-
-
-                    <!-- DOWNLOAD -->
-                    <a id="downloadBtn"
-                       class="btn btn-success w-100 mt-3"
-                       download>
+</div>
+<!-- PROCESSING -->
+<p aria-live="polite" class="processing-status" id="processingStatus" role="status"></p>
+<!-- RESULT -->
+<section aria-live="polite" class="pdf-result d-none" id="resultBox">
+<h2>PDF Generated Successfully</h2>
+<div class="result-row">
+<span>Number of Pages</span>
+<strong id="resultPages"></strong>
+</div>
+<div class="result-row">
+<span>PDF File Size</span>
+<strong id="resultSize"></strong>
+</div>
+<!-- PDF PREVIEW -->
+<iframe id="pdfPreview" title="Generated PDF preview">
+</iframe>
+<!-- DOWNLOAD -->
+<a class="btn btn-success w-100 mt-3" download="" id="downloadBtn">
 
                         Download PDF
 
                     </a>
-
-                </section>
-
-
-                <!-- ERROR -->
-                <p id="jpgError"
-                   class="text-danger mt-3"
-                   role="alert"></p>
-
-
-                <!-- PRIVACY NOTE -->
-                <p class="privacy-note">
+</section>
+<!-- ERROR -->
+<p class="text-danger mt-3" id="jpgError" role="alert"></p>
+<!-- PRIVACY NOTE -->
+<p class="privacy-note">
                     Your images are processed locally
                     inside your browser. This tool does
                     not upload them to our server.
                 </p>
-
-                <p class="privacy-note">
+<p class="privacy-note">
                     PDF file size may be large because
                     original JPEG image data is retained.
                     For a strict KB limit, use a
                     separate PDF compression workflow.
                 </p>
-
-            </div>
-
-        </div>
-
-    </main>
-
-
-    <!-- jsPDF Library -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/4.2.1/jspdf.umd.min.js"></script>
-
-    <!-- OUR JAVASCRIPT -->
-    <script src="../js/jpg-to-pdf.js"></script>
-
+</div>
+</div>
+</main>
+<!-- jsPDF Library -->
+<section aria-label="Jpg To Pdf help" class="container my-5 tool-seo-guide" data-seo-guide="toolhisabhub-seo-guide-v1">
+<h2>About this Jpg To Pdf tool</h2>
+<p>Turn JPG and JPEG images into a PDF document. Learn how to select photos, adjust their sequence and download a PDF.</p>
+<h2>How to use this tool</h2><ol><li>Select one or more JPG images</li><li>Check page order</li><li>Convert images to PDF</li><li>Download the file</li></ol>
+<h2>Practical example</h2><p>Convert scanned receipts stored as JPG images into a single PDF for easy sharing.</p>
+<h2>Frequently asked questions</h2><h3>Can I add multiple photos?</h3><p>Use the multi-image selection option if available in the converter.</p><h3>Why is the PDF large?</h3><p>High resolution images increase PDF size; compress photos if needed.</p>
+<p class="small text-muted">This is a general-use tool. Review your results and confirm any applicable legal, tax, financial or application-specific requirements.</p>
+<p><a href="/">Explore all free online tools</a></p></section><script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/4.2.1/jspdf.umd.min.js"></script>
+<!-- OUR JAVASCRIPT -->
+<script src="../js/jpg-to-pdf.js"></script>
 </body>
 </html>

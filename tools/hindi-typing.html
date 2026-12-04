@@ -1,33 +1,21 @@
 
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Hindi Typing Tools - ToolHisabHub</title>
-
-    <meta name="description"
-          content="Type Hindi using English letters,
-          edit Unicode Hindi text, copy and download.">
-
-    <!-- Bootstrap CSS -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet">
-
-    <!-- Main website CSS -->
-    <link rel="stylesheet" href="../css/style.css">
-
-    <!-- Hindi typing CSS -->
-    <link rel="stylesheet" href="../css/hindi-typing.css">
-
-<link rel="canonical" href="https://toolhisabhub.github.io/tools/hindi-typing.html">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hindi Typing Tool Online - Type in Hindi - ToolHisabHub</title>
+<meta content="Write Hindi text online and copy it for messages, notes or forms." name="description"/>
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<!-- Main website CSS -->
+<link href="../css/style.css" rel="stylesheet"/>
+<!-- Hindi typing CSS -->
+<link href="../css/hindi-typing.css" rel="stylesheet"/>
+<link href="https://toolhisabhub.github.io/tools/hindi-typing.html" rel="canonical"/>
 <!-- Google Analytics 4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -35,276 +23,172 @@
   gtag('config', 'G-711713FMJL');
 </script>
 </head>
-
 <body>
-
-    <!-- HEADER -->
-    <header>
-        <nav class="navbar bg-white shadow-sm">
-
-            <div class="container">
-
-                <a href="../index.html"
-                   class="navbar-brand fw-bold">
+<!-- HEADER -->
+<header>
+<nav class="navbar bg-white shadow-sm">
+<div class="container">
+<a class="navbar-brand fw-bold" href="../index.html">
                     ToolHisabHub
                 </a>
-
-                <a href="../index.html"
-                   class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="../index.html">
                     Back to Home
                 </a>
-
-            </div>
-
-        </nav>
-    </header>
-
-
-    <!-- MAIN -->
-    <main class="hindi-section">
-
-        <div class="container">
-
-            <div class="hindi-box mx-auto">
-
-                <h1>Hindi Typing Tools</h1>
-
-                <p class="intro-text">
+</div>
+</nav>
+</header>
+<!-- MAIN -->
+<main class="hindi-section">
+<div class="container">
+<div class="hindi-box mx-auto">
+<h1>Hindi Typing Tools</h1>
+<p class="intro-text">
                     Type Roman Hindi, convert it
                     into Unicode Devanagari, edit
                     your text, copy or download it.
                 </p>
-
-
-                <!-- TYPING INSTRUCTIONS -->
-                <div class="info-box">
-
-                    <strong>How to Type:</strong>
-
-                    <p>
+<!-- TYPING INSTRUCTIONS -->
+<div class="info-box">
+<strong>How to Type:</strong>
+<p>
                         Example: namaste → नमस्ते
                     </p>
-
-                    <p>
+<p>
                         Type "aa" for आ,
                         "ee" for ई,
                         "sh" for श,
                         and "kh" for ख.
                     </p>
-
-                    <p class="mb-0">
+<p class="mb-0">
                         This is a basic offline
                         transliterator. Always
                         review spellings.
                     </p>
-
-                </div>
-
-
-                <!-- INPUT AND OUTPUT -->
-                <div class="row g-4">
-
-                    <!-- ROMAN HINDI INPUT -->
-                    <div class="col-lg-6">
-
-                        <section class="typing-panel">
-
-                            <h2>1. Type in English Letters</h2>
-
-                            <label for="romanInput"
-                                   class="form-label">
+</div>
+<!-- INPUT AND OUTPUT -->
+<div class="row g-4">
+<!-- ROMAN HINDI INPUT -->
+<div class="col-lg-6">
+<section class="typing-panel">
+<h2>1. Type in English Letters</h2>
+<label class="form-label" for="romanInput">
                                 Roman Hindi Input
                             </label>
-
-                            <textarea
-                                id="romanInput"
-                                class="form-control"
-                                rows="12"
-                                maxlength="10000"
-                                placeholder="Example: namaste, aap kaise hain"></textarea>
-
-                            <small class="text-muted">
+<textarea class="form-control" id="romanInput" maxlength="10000" placeholder="Example: namaste, aap kaise hain" rows="12"></textarea>
+<small class="text-muted">
                                 Hindi output updates
                                 as you type.
                             </small>
-
-                        </section>
-
-                    </div>
-
-
-                    <!-- HINDI OUTPUT -->
-                    <div class="col-lg-6">
-
-                        <section class="typing-panel">
-
-                            <h2>2. Hindi Unicode Output</h2>
-
-                            <label for="hindiOutput"
-                                   class="form-label">
+</section>
+</div>
+<!-- HINDI OUTPUT -->
+<div class="col-lg-6">
+<section class="typing-panel">
+<h2>2. Hindi Unicode Output</h2>
+<label class="form-label" for="hindiOutput">
                                 Hindi Text (Editable)
                             </label>
-
-                            <textarea
-                                id="hindiOutput"
-                                class="form-control hindi-output"
-                                rows="12"
-                                maxlength="20000"
-                                lang="hi"
-                                placeholder="यहाँ हिंदी टेक्स्ट दिखाई देगा"></textarea>
-
-                            <small class="text-muted">
+<textarea class="form-control hindi-output" id="hindiOutput" lang="hi" maxlength="20000" placeholder="यहाँ हिंदी टेक्स्ट दिखाई देगा" rows="12"></textarea>
+<small class="text-muted">
                                 You may edit Hindi text
                                 directly. Changing Roman
                                 input will regenerate output.
                             </small>
-
-                        </section>
-
-                    </div>
-
-                </div>
-
-
-                <!-- HINDI KEYBOARD -->
-                <section class="keyboard-section">
-
-                    <h2>3. Hindi Keyboard</h2>
-
-                    <p class="text-muted">
+</section>
+</div>
+</div>
+<!-- HINDI KEYBOARD -->
+<section class="keyboard-section">
+<h2>3. Hindi Keyboard</h2>
+<p class="text-muted">
                         Tap a character to insert it
                         at the cursor in the Hindi editor.
                     </p>
-
-                    <div id="hindiKeyboard"
-                         class="keyboard-grid">
-                    </div>
-
-                </section>
-
-
-                <!-- COUNTERS -->
-                <section class="counter-section">
-
-                    <div class="counter-card">
-                        <strong id="wordCount">0</strong>
-                        <span>Words</span>
-                    </div>
-
-                    <div class="counter-card">
-                        <strong id="charCount">0</strong>
-                        <span>Characters</span>
-                    </div>
-
-                </section>
-
-
-                <!-- ACTION BUTTONS -->
-                <section class="actions-section">
-
-                    <button
-                        type="button"
-                        id="copyBtn"
-                        class="btn btn-primary">
+<div class="keyboard-grid" id="hindiKeyboard">
+</div>
+</section>
+<!-- COUNTERS -->
+<section class="counter-section">
+<div class="counter-card">
+<strong id="wordCount">0</strong>
+<span>Words</span>
+</div>
+<div class="counter-card">
+<strong id="charCount">0</strong>
+<span>Characters</span>
+</div>
+</section>
+<!-- ACTION BUTTONS -->
+<section class="actions-section">
+<button class="btn btn-primary" id="copyBtn" type="button">
 
                         Copy Hindi Text
 
                     </button>
-
-                    <button
-                        type="button"
-                        id="downloadBtn"
-                        class="btn btn-success">
+<button class="btn btn-success" id="downloadBtn" type="button">
 
                         Download TXT
 
                     </button>
-
-                    <button
-                        type="button"
-                        id="clearBtn"
-                        class="btn btn-outline-danger">
+<button class="btn btn-outline-danger" id="clearBtn" type="button">
 
                         Clear All
 
                     </button>
-
-                </section>
-
-
-                <p id="statusMessage"
-                   class="status-message"
-                   role="status"
-                   aria-live="polite"></p>
-
-
-                <!-- EXAMPLES -->
-                <section class="examples-section">
-
-                    <h2>Typing Examples</h2>
-
-                    <div class="table-responsive">
-
-                        <table class="table table-bordered">
-
-                            <thead>
-                                <tr>
-                                    <th>Roman Hindi</th>
-                                    <th>Hindi Unicode</th>
-                                </tr>
-                            </thead>
-
-                            <tbody>
-
-                                <tr>
-                                    <td>namaste</td>
-                                    <td>नमस्ते</td>
-                                </tr>
-
-                                <tr>
-                                    <td>mera naam</td>
-                                    <td>मेरा नाम</td>
-                                </tr>
-
-                                <tr>
-                                    <td>aap kaise hain</td>
-                                    <td>आप कैसे हैं</td>
-                                </tr>
-
-                                <tr>
-                                    <td>bhaarat</td>
-                                    <td>भारत</td>
-                                </tr>
-
-                                <tr>
-                                    <td>dhanyavaad</td>
-                                    <td>धन्यवाद</td>
-                                </tr>
-
-                            </tbody>
-
-                        </table>
-
-                    </div>
-
-                </section>
-
-
-                <p class="privacy-note">
+</section>
+<p aria-live="polite" class="status-message" id="statusMessage" role="status"></p>
+<!-- EXAMPLES -->
+<section class="examples-section">
+<h2>Typing Examples</h2>
+<div class="table-responsive">
+<table class="table table-bordered">
+<thead>
+<tr>
+<th>Roman Hindi</th>
+<th>Hindi Unicode</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>namaste</td>
+<td>नमस्ते</td>
+</tr>
+<tr>
+<td>mera naam</td>
+<td>मेरा नाम</td>
+</tr>
+<tr>
+<td>aap kaise hain</td>
+<td>आप कैसे हैं</td>
+</tr>
+<tr>
+<td>bhaarat</td>
+<td>भारत</td>
+</tr>
+<tr>
+<td>dhanyavaad</td>
+<td>धन्यवाद</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<p class="privacy-note">
                     Your text is processed locally
                     in your browser and is not sent
                     to our server by this tool.
                 </p>
-
-            </div>
-
-        </div>
-
-    </main>
-
-
-    <!-- Our JavaScript -->
-    <script src="../js/hindi-typing.js"></script>
-
+</div>
+</div>
+</main>
+<!-- Our JavaScript -->
+<section aria-label="Hindi Typing help" class="container my-5 tool-seo-guide" data-seo-guide="toolhisabhub-seo-guide-v1">
+<h2>About this Hindi Typing tool</h2>
+<p>Write Hindi text online and copy it for messages, notes or forms.</p>
+<h2>How to use this tool</h2><ol><li>Open the Hindi typing tool</li><li>Choose supported typing mode</li><li>Type or transliterate your text</li><li>Review and copy the result</li></ol>
+<h2>Practical example</h2><p>Type a short Hindi sentence and paste it into a document.</p>
+<h2>Frequently asked questions</h2><h3>Does typing mode affect output?</h3><p>Yes. Transliteration and keyboard layouts behave differently.</p><h3>Will every font display Hindi correctly?</h3><p>Use a Unicode-compatible font and application.</p>
+<p class="small text-muted">This is a general-use tool. Review your results and confirm any applicable legal, tax, financial or application-specific requirements.</p>
+<p><a href="/">Explore all free online tools</a></p></section><script src="../js/hindi-typing.js"></script>
 </body>
 </html>

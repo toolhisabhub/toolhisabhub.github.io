@@ -1,33 +1,21 @@
 
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Small Shop Profit Calculator - ToolHisabHub</title>
-
-    <meta name="description"
-          content="Estimate your shop's monthly sales,
-          expenses, net profit and profit margin.">
-
-    <!-- Bootstrap CSS -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet">
-
-    <!-- Main Website CSS -->
-    <link rel="stylesheet" href="../css/style.css">
-
-    <!-- Shop Calculator CSS -->
-    <link rel="stylesheet" href="../css/shop-profit.css">
-
-<link rel="canonical" href="https://toolhisabhub.github.io/tools/shop-profit.html">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Small Shop Profit Calculator - ToolHisabHub</title>
+<meta content="Estimate gross margin and net shop profit using sales, product costs and running expenses." name="description"/>
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<!-- Main Website CSS -->
+<link href="../css/style.css" rel="stylesheet"/>
+<!-- Shop Calculator CSS -->
+<link href="../css/shop-profit.css" rel="stylesheet"/>
+<link href="https://toolhisabhub.github.io/tools/shop-profit.html" rel="canonical"/>
 <!-- Google Analytics 4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -35,278 +23,138 @@
   gtag('config', 'G-711713FMJL');
 </script>
 </head>
-
 <body>
-
-    <!-- HEADER -->
-    <header>
-        <nav class="navbar bg-white shadow-sm">
-            <div class="container">
-
-                <a class="navbar-brand fw-bold"
-                   href="../index.html">
+<!-- HEADER -->
+<header>
+<nav class="navbar bg-white shadow-sm">
+<div class="container">
+<a class="navbar-brand fw-bold" href="../index.html">
                     ToolHisabHub
                 </a>
-
-                <a href="../index.html"
-                   class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="../index.html">
                     Back to Home
                 </a>
-
-            </div>
-        </nav>
-    </header>
-
-
-    <!-- MAIN SECTION -->
-    <main class="shop-section">
-
-        <div class="container">
-
-            <div class="shop-box mx-auto">
-
-                <h1>Small Shop Profit Calculator</h1>
-
-                <p class="intro-text">
+</div>
+</nav>
+</header>
+<!-- MAIN SECTION -->
+<main class="shop-section">
+<div class="container">
+<div class="shop-box mx-auto">
+<h1>Small Shop Profit Calculator</h1>
+<p class="intro-text">
                     Calculate estimated monthly sales,
                     expenses, profit or loss.
                 </p>
-
-
-                <!-- FORM -->
-                <form id="shopForm">
-
-                    <h2 class="form-heading">
+<!-- FORM -->
+<form id="shopForm">
+<h2 class="form-heading">
                         Daily Business Details
                     </h2>
-
-                    <div class="row">
-
-                        <!-- DAILY SALES -->
-                        <div class="col-md-6 mb-3">
-
-                            <label for="dailySales"
-                                   class="form-label">
+<div class="row">
+<!-- DAILY SALES -->
+<div class="col-md-6 mb-3">
+<label class="form-label" for="dailySales">
                                 Daily Sales (₹)
                             </label>
-
-                            <input
-                                type="number"
-                                id="dailySales"
-                                class="form-control"
-                                value="10000"
-                                min="0"
-                                step="any"
-                                required>
-
-                        </div>
-
-
-                        <!-- GOODS COST -->
-                        <div class="col-md-6 mb-3">
-
-                            <label for="dailyPurchase"
-                                   class="form-label">
+<input class="form-control" id="dailySales" min="0" required="" step="any" type="number" value="10000"/>
+</div>
+<!-- GOODS COST -->
+<div class="col-md-6 mb-3">
+<label class="form-label" for="dailyPurchase">
                                 Daily Cost of Goods Sold (₹)
                             </label>
-
-                            <input
-                                type="number"
-                                id="dailyPurchase"
-                                class="form-control"
-                                value="6500"
-                                min="0"
-                                step="any"
-                                required>
-
-                        </div>
-
-
-                        <!-- OPERATING DAYS -->
-                        <div class="col-12 mb-4">
-
-                            <label for="workingDays"
-                                   class="form-label">
+<input class="form-control" id="dailyPurchase" min="0" required="" step="any" type="number" value="6500"/>
+</div>
+<!-- OPERATING DAYS -->
+<div class="col-12 mb-4">
+<label class="form-label" for="workingDays">
                                 Operating Days Per Month
                             </label>
-
-                            <input
-                                type="number"
-                                id="workingDays"
-                                class="form-control"
-                                value="30"
-                                min="1"
-                                max="31"
-                                step="1"
-                                required>
-
-                        </div>
-
-                    </div>
-
-
-                    <h2 class="form-heading">
+<input class="form-control" id="workingDays" max="31" min="1" required="" step="1" type="number" value="30"/>
+</div>
+</div>
+<h2 class="form-heading">
                         Monthly Expenses
                     </h2>
-
-                    <div class="row">
-
-                        <!-- SHOP RENT -->
-                        <div class="col-md-6 mb-3">
-
-                            <label for="shopRent"
-                                   class="form-label">
+<div class="row">
+<!-- SHOP RENT -->
+<div class="col-md-6 mb-3">
+<label class="form-label" for="shopRent">
                                 Shop Rent (₹)
                             </label>
-
-                            <input
-                                type="number"
-                                id="shopRent"
-                                class="form-control"
-                                value="10000"
-                                min="0"
-                                step="any"
-                                required>
-
-                        </div>
-
-
-                        <!-- STAFF SALARY -->
-                        <div class="col-md-6 mb-3">
-
-                            <label for="staffSalary"
-                                   class="form-label">
+<input class="form-control" id="shopRent" min="0" required="" step="any" type="number" value="10000"/>
+</div>
+<!-- STAFF SALARY -->
+<div class="col-md-6 mb-3">
+<label class="form-label" for="staffSalary">
                                 Staff Salary (₹)
                             </label>
-
-                            <input
-                                type="number"
-                                id="staffSalary"
-                                class="form-control"
-                                value="12000"
-                                min="0"
-                                step="any"
-                                required>
-
-                        </div>
-
-
-                        <!-- ELECTRICITY -->
-                        <div class="col-md-6 mb-3">
-
-                            <label for="electricityBill"
-                                   class="form-label">
+<input class="form-control" id="staffSalary" min="0" required="" step="any" type="number" value="12000"/>
+</div>
+<!-- ELECTRICITY -->
+<div class="col-md-6 mb-3">
+<label class="form-label" for="electricityBill">
                                 Electricity Bill (₹)
                             </label>
-
-                            <input
-                                type="number"
-                                id="electricityBill"
-                                class="form-control"
-                                value="3000"
-                                min="0"
-                                step="any"
-                                required>
-
-                        </div>
-
-
-                        <!-- OTHER EXPENSES -->
-                        <div class="col-md-6 mb-4">
-
-                            <label for="otherExpenses"
-                                   class="form-label">
+<input class="form-control" id="electricityBill" min="0" required="" step="any" type="number" value="3000"/>
+</div>
+<!-- OTHER EXPENSES -->
+<div class="col-md-6 mb-4">
+<label class="form-label" for="otherExpenses">
                                 Other Expenses (₹)
                             </label>
-
-                            <input
-                                type="number"
-                                id="otherExpenses"
-                                class="form-control"
-                                value="5000"
-                                min="0"
-                                step="any"
-                                required>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- CALCULATE BUTTON -->
-                    <button type="submit"
-                            class="btn btn-primary w-100">
+<input class="form-control" id="otherExpenses" min="0" required="" step="any" type="number" value="5000"/>
+</div>
+</div>
+<!-- CALCULATE BUTTON -->
+<button class="btn btn-primary w-100" type="submit">
 
                         Calculate Shop Profit
 
                     </button>
-
-                </form>
-
-
-                <!-- RESULT -->
-                <div id="shopResult"
-                     class="shop-result d-none"
-                     aria-live="polite">
-
-                    <h2>Monthly Profit Breakdown</h2>
-
-                    <div class="result-row">
-                        <span>Total Sales</span>
-                        <strong id="monthlySales"></strong>
-                    </div>
-
-                    <div class="result-row">
-                        <span>Cost of Goods Sold</span>
-                        <strong id="monthlyPurchase"></strong>
-                    </div>
-
-                    <div class="result-row">
-                        <span>Gross Profit</span>
-                        <strong id="grossProfit"></strong>
-                    </div>
-
-                    <div class="result-row">
-                        <span>Operating Expenses</span>
-                        <strong id="totalExpenses"></strong>
-                    </div>
-
-                    <div class="result-row total-row">
-                        <span id="profitLabel">
+</form>
+<!-- RESULT -->
+<div aria-live="polite" class="shop-result d-none" id="shopResult">
+<h2>Monthly Profit Breakdown</h2>
+<div class="result-row">
+<span>Total Sales</span>
+<strong id="monthlySales"></strong>
+</div>
+<div class="result-row">
+<span>Cost of Goods Sold</span>
+<strong id="monthlyPurchase"></strong>
+</div>
+<div class="result-row">
+<span>Gross Profit</span>
+<strong id="grossProfit"></strong>
+</div>
+<div class="result-row">
+<span>Operating Expenses</span>
+<strong id="totalExpenses"></strong>
+</div>
+<div class="result-row total-row">
+<span id="profitLabel">
                             Net Profit / Loss
                         </span>
-                        <strong id="netProfit"></strong>
-                    </div>
-
-                    <div class="result-row">
-                        <span>Net Profit Margin</span>
-                        <strong id="profitMargin"></strong>
-                    </div>
-
-                    <!-- COPY RESULT -->
-                    <button
-                        type="button"
-                        id="copyShopResult"
-                        class="btn btn-outline-primary w-100 mt-3">
+<strong id="netProfit"></strong>
+</div>
+<div class="result-row">
+<span>Net Profit Margin</span>
+<strong id="profitMargin"></strong>
+</div>
+<!-- COPY RESULT -->
+<button class="btn btn-outline-primary w-100 mt-3" id="copyShopResult" type="button">
 
                         Copy Result
 
                     </button>
-
-                    <p id="copyStatus"
-                       class="text-success mt-2"></p>
-
-                </div>
-
-
-                <!-- ERROR -->
-                <p id="shopError"
-                   class="text-danger mt-3"
-                   role="alert"></p>
-
-
-                <!-- DISCLAIMER -->
-                <p class="shop-note">
+<p class="text-success mt-2" id="copyStatus"></p>
+</div>
+<!-- ERROR -->
+<p class="text-danger mt-3" id="shopError" role="alert"></p>
+<!-- DISCLAIMER -->
+<p class="shop-note">
                     This is a simplified monthly
                     profit estimate. Goods cost means
                     the cost of items sold, not all
@@ -315,19 +163,19 @@
                     other expenses may affect actual
                     business profit.
                 </p>
-
-            </div>
-
-        </div>
-
-    </main>
-
-
-    <!-- Bootstrap JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Shop Profit JavaScript -->
-    <script src="../js/shop-profit.js"></script>
-
+</div>
+</div>
+</main>
+<!-- Bootstrap JavaScript -->
+<section aria-label="Shop Profit help" class="container my-5 tool-seo-guide" data-seo-guide="toolhisabhub-seo-guide-v1">
+<h2>About this Shop Profit tool</h2>
+<p>Estimate gross margin and net shop profit using sales, product costs and running expenses.</p>
+<h2>How to use this tool</h2><ol><li>Enter sales revenue</li><li>Add cost of goods</li><li>Enter rent and operating expenses</li><li>Review profit estimate</li></ol>
+<h2>Practical example</h2><p>Rs 50,000 sales minus Rs 35,000 goods and Rs 8,000 expenses gives Rs 7,000 estimated profit.</p>
+<h2>Frequently asked questions</h2><h3>Is revenue the same as profit?</h3><p>No. Profit is revenue minus relevant costs.</p><h3>Should I include rent and electricity?</h3><p>Yes. Operating expenses affect net profit.</p>
+<p class="small text-muted">This is a general-use tool. Review your results and confirm any applicable legal, tax, financial or application-specific requirements.</p>
+<p><a href="/">Explore all free online tools</a></p></section><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Shop Profit JavaScript -->
+<script src="../js/shop-profit.js"></script>
 </body>
 </html>
