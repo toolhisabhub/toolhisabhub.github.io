@@ -1281,3 +1281,129 @@ a {
     }
 }
 
+
+/* ============================================
+   TOOLHISABHUB PREMIUM DARK NAVBAR
+   Same Design | Navy + Emerald Green + White
+============================================ */
+
+/* Header background */
+.th-site-header,
+.th-navbar,
+header .navbar {
+    background: linear-gradient(
+        110deg,
+        #07182c 0%,
+        #0c2742 55%,
+        #103a46 100%
+    ) !important;
+
+    border-bottom: 1px solid rgba(52, 211, 153, 0.20);
+}
+
+/* Keep brand and icon aligned */
+.th-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+/* Original logo icon */
+.th-brand .th-brand-icon {
+    background-color: #163d5c;
+    color: #ffffff;
+}
+
+/* Tool + Hub = White */
+.th-brand .th-brand-name {
+    color: #ffffff !important;
+    font-weight: 800;
+}
+
+/* Hisab = Green */
+.th-brand .th-brand-green {
+    color: #34d399 !important;
+}
+
+/* Hover brand colors remain same */
+.th-brand:hover .th-brand-name {
+    color: #ffffff !important;
+}
+
+.th-brand:hover .th-brand-green {
+    color: #34d399 !important;
+}
+
+/* Navbar menu links */
+.th-navbar .nav-link,
+header .navbar .nav-link {
+    color: #e5edf5 !important;
+}
+
+/* Hover menu links */
+.th-navbar .nav-link:hover,
+.th-navbar .nav-link:focus,
+header .navbar .nav-link:hover,
+header .navbar .nav-link:focus {
+    color: #34d399 !important;
+}
+
+/* Active Home link */
+.th-navbar .nav-link.active,
+header .navbar .nav-link.active {
+    background: rgba(52, 211, 153, 0.13) !important;
+    color: #6ee7b7 !important;
+    border-radius: 10px;
+}
+
+/* Dropdown menu */
+.th-navbar .dropdown-menu,
+header .navbar .dropdown-menu {
+    background: #0f2940;
+    border: 1px solid rgba(52, 211, 153, 0.2);
+    border-radius: 12px;
+}
+
+/* Dropdown links */
+.th-navbar .dropdown-item,
+header .navbar .dropdown-item {
+    color: #e2e8f0 !important;
+}
+
+/* Dropdown hover */
+.th-navbar .dropdown-item:hover,
+header .navbar .dropdown-item:hover,
+.th-navbar .dropdown-item:focus,
+header .navbar .dropdown-item:focus {
+    background: rgba(52, 211, 153, 0.13);
+    color: #6ee7b7 !important;
+}
+
+/* Mobile navbar button */
+.th-navbar .navbar-toggler,
+header .navbar .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.35);
+}
+
+/* White hamburger icon on dark background */
+.th-navbar .navbar-toggler-icon,
+header .navbar .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+/* Keyboard focus accessibility */
+.th-navbar a:focus-visible,
+header .navbar a:focus-visible {
+    outline: 2px solid #6ee7b7;
+    outline-offset: 3px;
+}
+/* Hero background matching the navbar */
+.hero-section {
+    background: linear-gradient(
+        115deg,
+        #102c48 0%,
+        #164863 55%,
+        #126c62 100%
+    );
+}
