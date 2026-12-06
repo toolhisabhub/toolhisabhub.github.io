@@ -23,20 +23,35 @@
 const categories = [
 
     // 1. PDF TOOLS
-    {
-        id: "pdf-tools",
-        title: "PDF Tools",
-        tools: [
-            "Merge PDF",
-            "Split PDF",
-            "JPG to PDF",
-            "PDF to JPG",
-            "PDF Watermark",
-            "PDF Page Reorder",
-            "Photo & Signature Resizer",
-            "Image to PDF Under 200 KB"
-        ]
-    },
+    
+{
+    id: "pdf-tools",
+    title: "PDF Tools",
+    tools: [
+
+        // EXISTING PDF TOOLS
+        "Merge PDF",
+        "Split PDF",
+        "JPG to PDF",
+        "PDF to JPG",
+        "PDF Watermark",
+        "PDF Page Reorder",
+        "Photo & Signature Resizer",
+        "Image to PDF Under 200 KB",
+
+        // NEW PDF TOOLS
+        "PDF Compressor",
+        "PDF to Word",
+        "Word to PDF",
+        "PDF to Excel",
+        "Excel to PDF",
+        "PDF Password Remover",
+        "PDF Password Protector",
+        "PDF Page Numbering"
+
+    ]
+},
+
 
     // 2. INVOICE AND GST TOOLS
     {
@@ -53,6 +68,7 @@ const categories = [
         ]
     },
 
+   
     // 3. SALARY AND CAREER TOOLS
     {
         id: "salary-tools",
@@ -60,9 +76,11 @@ const categories = [
         tools: [
             "Salary Calculator",
             "Resignation Settlement Calculator",
-            "Job Offer Comparison"
+            "Job Offer Comparison",
+            "Resume / CV Builder"
         ]
     },
+
 
     // 4. PROPERTY AND LAND TOOLS
     {
@@ -87,14 +105,24 @@ const categories = [
         ]
     },
 
+   
     // 6. IMAGE TOOLS
     {
         id: "image-tools",
         title: "Image Tools",
         tools: [
-            "Image Compressor"
+            "Image Compressor",
+            "AI Background Remover",
+            "Passport Size Photo Maker",
+            "HEIC to JPG",
+            "WebP to PNG",
+            "AI Image Upscaler",
+            "Image Background Changer",
+            "Duplicate Image Finder",
+            "Bulk Image Renamer"
         ]
     },
+
 
     // 7. BUSINESS TOOLS
     {
@@ -137,7 +165,68 @@ const categories = [
             "Video to GIF",
             "Video Resizer"
         ]
-    }
+    },
+
+
+    // 11. TEXT & AI TOOLS
+    {
+        id: "text-ai-tools",
+        title: "Text & AI Tools",
+        tools: [
+            "Word Counter",
+            "Character Counter",
+            "Plagiarism Checker",
+            "AI Text Humanizer",
+            "Grammar Checker"
+        ]
+    },
+
+
+/* ==========================================
+   NEW CATEGORIES - 8 TOOLS
+========================================== */
+
+// 12. AUDIO TOOLS
+{
+    id: "audio-tools",
+    title: "Audio Tools",
+    tools: [
+        "Text to Speech",
+        "Speech to Text",
+        "Audio Noise Remover"
+    ]
+},
+
+// 13. YOUTUBE TOOLS
+{
+    id: "youtube-tools",
+    title: "YouTube Tools",
+    tools: [
+        "YouTube Thumbnail Downloader",
+        "YouTube Thumbnail Maker"
+    ]
+},
+
+// 14. DEVELOPER TOOLS
+{
+    id: "developer-tools",
+    title: "Developer Tools",
+    tools: [
+        "JSON Formatter & Validator",
+        "Website Screenshot Generator"
+    ]
+},
+
+// 15. UTILITY TOOLS
+{
+    id: "utility-tools",
+    title: "Utility Tools",
+    tools: [
+        "QR Code Generator"
+    ]
+}
+
+
 
 ];
 
@@ -297,6 +386,8 @@ const toolIcons = {
     "Salary Calculator": "💰",
     "Resignation Settlement Calculator": "📋",
     "Job Offer Comparison": "⚖️",
+    "Resume / CV Builder": "📄",
+
 
 
     // PROPERTY AND LAND
@@ -312,8 +403,17 @@ const toolIcons = {
     "Home Loan vs Rent Calculator": "🏦",
 
 
-    // IMAGE TOOLS
-    "Image Compressor": "🗜️",
+   
+    // NEW IMAGE TOOL ICONS
+    "AI Background Remover": "🪄",
+    "Passport Size Photo Maker": "🪪",
+    "HEIC to JPG": "📷",
+    "WebP to PNG": "🖼️",
+    "AI Image Upscaler": "🔍",
+    "Image Background Changer": "🎨",
+    "Duplicate Image Finder": "🔎",
+    "Bulk Image Renamer": "🗂️",
+
 
 
     // BUSINESS TOOLS
@@ -330,13 +430,48 @@ const toolIcons = {
     "Age Calculator": "🎂",
     "Hindi Typing Tools": "🔤",
 
-
+    // VIDEO COMPRESSOR
     "Video Compressor": "🎞️",
     "Video Trimmer": "✂️",
     "Video to MP3": "🎵",
     "Video to GIF": "🎬",
-    "Video Resizer": "📐"
+    "Video Resizer": "📐",
 
+
+    // NEW PDF TOOL ICONS
+    "PDF Compressor": "🗜️",
+    "PDF to Word": "📘",
+    "Word to PDF": "📕",
+    "PDF to Excel": "📊",
+    "Excel to PDF": "📑",
+    "PDF Password Remover": "🔓",
+    "PDF Password Protector": "🔐",
+    "PDF Page Numbering": "🔢",
+
+   
+    // TEXT & AI TOOL ICONS
+    "Word Counter": "📝",
+    "Character Counter": "🔠",
+    "Plagiarism Checker": "🔎",
+    "AI Text Humanizer": "✨",
+    "Grammar Checker": "✅",
+
+
+/* ==========================================
+   AUDIO, YOUTUBE, DEVELOPER & UTILITY ICONS
+========================================== */
+
+"Text to Speech": "🔊",
+"Speech to Text": "🎙️",
+"Audio Noise Remover": "🎧",
+
+"YouTube Thumbnail Downloader": "📥",
+"YouTube Thumbnail Maker": "🎨",
+
+"JSON Formatter & Validator": "🧑‍💻",
+"Website Screenshot Generator": "📸",
+
+"QR Code Generator": "🔳",
 
 };
 
@@ -409,6 +544,10 @@ const toolDescriptions = {
     "Job Offer Comparison":
         "Compare job offers and salary benefits",
 
+    "Resume / CV Builder":
+    "Create professional resumes with free PDF download",
+
+
 
     // PROPERTY AND LAND TOOLS
     "Land Area Converter":
@@ -435,9 +574,32 @@ const toolDescriptions = {
         "Compare home loan and rental costs",
 
 
-    // IMAGE TOOLS
-    "Image Compressor":
-        "Reduce JPG, PNG and WebP file sizes",
+    
+    // NEW IMAGE TOOL DESCRIPTIONS
+
+    "AI Background Remover":
+        "Remove image backgrounds automatically",
+
+    "Passport Size Photo Maker":
+        "Create passport-size photos online",
+
+    "HEIC to JPG":
+        "Convert HEIC photos into JPG images",
+
+    "WebP to PNG":
+        "Convert WebP images into PNG format",
+
+    "AI Image Upscaler":
+        "Enhance and upscale image resolution",
+
+    "Image Background Changer":
+        "Replace photo backgrounds easily",
+
+    "Duplicate Image Finder":
+        "Find similar and duplicate images",
+
+    "Bulk Image Renamer":
+        "Rename multiple image files at once",
 
 
     // BUSINESS TOOLS
@@ -463,13 +625,89 @@ const toolDescriptions = {
     "Hindi Typing Tools":
         "Type Hindi text online easily",
 
-
+     // VIDEO COMPRESSOR
     "Video Compressor": "Reduce video file size online",
     "Video Trimmer": "Trim and cut video clips easily",
     "Video to MP3": "Extract audio from video files",
     "Video to GIF": "Convert video clips into animated GIFs",
-    "Video Resizer": "Resize videos for Reels, Shorts and more"
+    "Video Resizer": "Resize videos for Reels, Shorts and more",
 
+
+    // NEW PDF TOOL DESCRIPTIONS
+    "PDF Compressor":
+        "Reduce PDF file size easily",
+
+    "PDF to Word":
+        "Convert PDF files into editable Word documents",
+
+    "Word to PDF":
+        "Convert Word documents into PDF files",
+
+    "PDF to Excel":
+        "Extract PDF tables into Excel spreadsheets",
+
+    "Excel to PDF":
+        "Convert Excel spreadsheets into PDF",
+
+    "PDF Password Remover":
+        "Unlock PDFs using a known password",
+
+    "PDF Password Protector":
+        "Protect PDF files with a password",
+
+    "PDF Page Numbering":
+        "Add page numbers to PDF documents",
+
+
+    // TEXT & AI TOOL DESCRIPTIONS
+
+    "Word Counter":
+        "Count words, sentences and paragraphs",
+
+    "Character Counter":
+        "Count characters with or without spaces",
+
+    "Plagiarism Checker":
+        "Check text for potential similarities",
+
+    "AI Text Humanizer":
+        "Improve tone, clarity and readability",
+
+    "Grammar Checker":
+        "Find spelling and grammar mistakes",
+
+
+/* ==========================================
+   8 NEW TOOL DESCRIPTIONS
+========================================== */
+
+// AUDIO TOOLS
+"Text to Speech":
+    "Convert written text into spoken audio",
+
+"Speech to Text":
+    "Convert spoken words into editable text",
+
+"Audio Noise Remover":
+    "Reduce unwanted background noise from audio",
+
+// YOUTUBE TOOLS
+"YouTube Thumbnail Downloader":
+    "View and save available YouTube thumbnails",
+
+"YouTube Thumbnail Maker":
+    "Design professional YouTube thumbnails online",
+
+// DEVELOPER TOOLS
+"JSON Formatter & Validator":
+    "Format, beautify and validate JSON data",
+
+"Website Screenshot Generator":
+    "Capture website screenshots online",
+
+// UTILITY TOOLS
+"QR Code Generator":
+    "Generate QR codes for links, text and more",
 
 };
 
