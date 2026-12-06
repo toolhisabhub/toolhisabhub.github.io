@@ -1,13 +1,24 @@
 
-/* ==========================================
-   TOOLHISABHUB - MAIN JAVASCRIPT
-   32 Tools + Categories + Search + Icons
-========================================== */
+/* =====================================================
+   WEBSITE NAME : ToolHisabHub
+   WEBSITE URL  : https://toolhisabhub.github.io/
+   DEVELOPER    : Rahul Anand
+
+   MAIN JAVASCRIPT
+   Features:
+   - 32 Online Tools
+   - 9 Tool Categories
+   - Tool Icons
+   - Individual Tool Descriptions
+   - Live Search
+   - Responsive Bootstrap Cards
+   - Automatic Tool Links
+===================================================== */
 
 
-/* ==========================================
-   1. ALL TOOLS DATA
-========================================== */
+/* =====================================================
+   1. ALL 32 TOOLS AND 9 CATEGORIES
+===================================================== */
 
 const categories = [
 
@@ -118,65 +129,20 @@ const categories = [
 ];
 
 
-/* ==========================================
-   2. TOOL PAGE LINKS
-========================================== */
+/* =====================================================
+   2. ALL TOOL PAGE LINKS
+
+   Existing tool URLs have been preserved.
+===================================================== */
 
 const toolLinks = {
 
-    "Age Calculator":
-        "tools/age-calculator.html",
+    // PDF TOOLS
+    "Merge PDF":
+        "tools/merge-pdf.html",
 
-    "GST Calculator":
-        "tools/gst-calculator.html",
-
-    "Salary Calculator":
-        "tools/salary-calculator.html",
-
-    "Land Area Converter":
-        "tools/land-converter.html",
-
-    "Rent Increase Calculator":
-        "tools/rent-increase.html",
-
-    "Image Compressor":
-        "tools/image-compressor.html",
-
-    "Electricity Bill Estimator":
-        "tools/electricity-bill.html",
-
-    "Solar Savings Calculator":
-        "tools/solar-savings.html",
-
-    "Freelancer Pricing Calculator":
-        "tools/freelancer-pricing.html",
-
-    "Small Shop Profit Calculator":
-        "tools/shop-profit.html",
-
-    "Plot Buying Cost Calculator":
-        "tools/plot-buying-cost.html",
-
-    "Home Construction Planner":
-        "tools/home-construction.html",
-
-    "Home Loan vs Rent Calculator":
-        "tools/home-loan-vs-rent.html",
-
-    "Rent Agreement Planner":
-        "tools/rent-agreement.html",
-
-    "Resignation Settlement Calculator":
-        "tools/resignation-settlement.html",
-
-    "Job Offer Comparison":
-        "tools/job-offer.html",
-
-    "Photo & Signature Resizer":
-        "tools/photo-signature-resizer.html",
-
-    "Image to PDF Under 200 KB":
-        "tools/image-to-pdf-200kb.html",
+    "Split PDF":
+        "tools/split-pdf.html",
 
     "JPG to PDF":
         "tools/jpg-to-pdf.html",
@@ -184,18 +150,20 @@ const toolLinks = {
     "PDF to JPG":
         "tools/pdf-to-jpg.html",
 
-    "Merge PDF":
-        "tools/merge-pdf.html",
-
-    "Split PDF":
-        "tools/split-pdf.html",
-
     "PDF Watermark":
         "tools/pdf-watermark.html",
 
     "PDF Page Reorder":
         "tools/pdf-page-reorder.html",
 
+    "Photo & Signature Resizer":
+        "tools/photo-signature-resizer.html",
+
+    "Image to PDF Under 200 KB":
+        "tools/image-to-pdf-200kb.html",
+
+
+    // INVOICE AND GST
     "Create Invoice":
         "tools/create-invoice.html",
 
@@ -214,8 +182,70 @@ const toolLinks = {
     "Validate E-Invoice":
         "tools/validate-einvoice.html",
 
+    "GST Calculator":
+        "tools/gst-calculator.html",
+
+
+    // SALARY AND CAREER
+    "Salary Calculator":
+        "tools/salary-calculator.html",
+
+    "Resignation Settlement Calculator":
+        "tools/resignation-settlement.html",
+
+    "Job Offer Comparison":
+        "tools/job-offer.html",
+
+
+    // PROPERTY AND LAND
+    "Land Area Converter":
+        "tools/land-converter.html",
+
     "Property Fraud Check Assistant":
         "tools/property-fraud-check.html",
+
+    "Plot Buying Cost Calculator":
+        "tools/plot-buying-cost.html",
+
+    "Home Construction Planner":
+        "tools/home-construction.html",
+
+
+    // RENT AND LOAN
+    "Rent Increase Calculator":
+        "tools/rent-increase.html",
+
+    "Rent Agreement Planner":
+        "tools/rent-agreement.html",
+
+    "Home Loan vs Rent Calculator":
+        "tools/home-loan-vs-rent.html",
+
+
+    // IMAGE TOOLS
+    "Image Compressor":
+        "tools/image-compressor.html",
+
+
+    // BUSINESS TOOLS
+    "Freelancer Pricing Calculator":
+        "tools/freelancer-pricing.html",
+
+    "Small Shop Profit Calculator":
+        "tools/shop-profit.html",
+
+
+    // ELECTRICITY AND SOLAR
+    "Electricity Bill Estimator":
+        "tools/electricity-bill.html",
+
+    "Solar Savings Calculator":
+        "tools/solar-savings.html",
+
+
+    // DAILY UTILITY
+    "Age Calculator":
+        "tools/age-calculator.html",
 
     "Hindi Typing Tools":
         "tools/hindi-typing.html"
@@ -223,14 +253,13 @@ const toolLinks = {
 };
 
 
-/* ==========================================
+/* =====================================================
    3. AUTOMATIC ICONS FOR ALL 32 TOOLS
-========================================== */
+===================================================== */
 
 const toolIcons = {
 
     // PDF TOOLS
-
     "Merge PDF": "📎",
     "Split PDF": "✂️",
     "JPG to PDF": "🖼️",
@@ -242,7 +271,6 @@ const toolIcons = {
 
 
     // INVOICE AND GST
-
     "Create Invoice": "🧾",
     "Visual Invoice Creator": "🎨",
     "Create Electronic Invoice": "💻",
@@ -253,14 +281,12 @@ const toolIcons = {
 
 
     // SALARY AND CAREER
-
     "Salary Calculator": "💰",
     "Resignation Settlement Calculator": "📋",
     "Job Offer Comparison": "⚖️",
 
 
     // PROPERTY AND LAND
-
     "Land Area Converter": "📐",
     "Property Fraud Check Assistant": "🛡️",
     "Plot Buying Cost Calculator": "🏡",
@@ -268,40 +294,160 @@ const toolIcons = {
 
 
     // RENT AND LOAN
-
     "Rent Increase Calculator": "📈",
     "Rent Agreement Planner": "📝",
     "Home Loan vs Rent Calculator": "🏦",
 
 
     // IMAGE TOOLS
-
     "Image Compressor": "🗜️",
 
 
     // BUSINESS TOOLS
-
     "Freelancer Pricing Calculator": "💼",
     "Small Shop Profit Calculator": "🏪",
 
 
     // ELECTRICITY AND SOLAR
-
     "Electricity Bill Estimator": "⚡",
     "Solar Savings Calculator": "☀️",
 
 
     // DAILY UTILITY
-
     "Age Calculator": "🎂",
     "Hindi Typing Tools": "🔤"
 
 };
 
 
-/* ==========================================
-   4. SELECT HTML ELEMENTS
-========================================== */
+/* =====================================================
+   4. PROFESSIONAL DESCRIPTIONS FOR ALL 32 TOOLS
+
+   These descriptions replace "Open Tool".
+   Every tool has its own description.
+===================================================== */
+
+const toolDescriptions = {
+
+    // PDF TOOLS
+    "Merge PDF":
+        "Combine multiple PDF files into one",
+
+    "Split PDF":
+        "Extract or separate PDF pages",
+
+    "JPG to PDF":
+        "Convert JPG images into PDF files",
+
+    "PDF to JPG":
+        "Convert PDF pages into JPG images",
+
+    "PDF Watermark":
+        "Add watermarks to PDF documents",
+
+    "PDF Page Reorder":
+        "Rearrange PDF pages easily",
+
+    "Photo & Signature Resizer":
+        "Resize photos and signatures",
+
+    "Image to PDF Under 200 KB":
+        "Create PDF files under 200 KB",
+
+
+    // INVOICE AND GST TOOLS
+    "Create Invoice":
+        "Create professional invoices online",
+
+    "Visual Invoice Creator":
+        "Design and preview invoices visually",
+
+    "Create Electronic Invoice":
+        "Prepare electronic invoice documents",
+
+    "PDF Invoice to E-Invoice":
+        "Convert PDF invoices into e-invoices",
+
+    "XML E-Invoice to PDF":
+        "Convert e-invoice XML into PDF",
+
+    "Validate E-Invoice":
+        "Check e-invoice data and details",
+
+    "GST Calculator":
+        "Calculate inclusive and exclusive GST",
+
+
+    // SALARY AND CAREER TOOLS
+    "Salary Calculator":
+        "Calculate and review salary details",
+
+    "Resignation Settlement Calculator":
+        "Estimate your final salary settlement",
+
+    "Job Offer Comparison":
+        "Compare job offers and salary benefits",
+
+
+    // PROPERTY AND LAND TOOLS
+    "Land Area Converter":
+        "Convert land area into different units",
+
+    "Property Fraud Check Assistant":
+        "Review property buying risk factors",
+
+    "Plot Buying Cost Calculator":
+        "Estimate total plot purchase costs",
+
+    "Home Construction Planner":
+        "Plan your home construction budget",
+
+
+    // RENT AND LOAN TOOLS
+    "Rent Increase Calculator":
+        "Calculate rent increases easily",
+
+    "Rent Agreement Planner":
+        "Plan rental agreement details",
+
+    "Home Loan vs Rent Calculator":
+        "Compare home loan and rental costs",
+
+
+    // IMAGE TOOLS
+    "Image Compressor":
+        "Reduce JPG, PNG and WebP file sizes",
+
+
+    // BUSINESS TOOLS
+    "Freelancer Pricing Calculator":
+        "Estimate your freelance service pricing",
+
+    "Small Shop Profit Calculator":
+        "Calculate small business profit",
+
+
+    // ELECTRICITY AND SOLAR TOOLS
+    "Electricity Bill Estimator":
+        "Estimate your electricity bill",
+
+    "Solar Savings Calculator":
+        "Estimate savings from solar energy",
+
+
+    // DAILY UTILITY TOOLS
+    "Age Calculator":
+        "Calculate age from your date of birth",
+
+    "Hindi Typing Tools":
+        "Type Hindi text online easily"
+
+};
+
+
+/* =====================================================
+   5. SELECT HTML ELEMENTS
+===================================================== */
 
 const toolsContainer =
     document.getElementById("toolsContainer");
@@ -313,33 +459,35 @@ const noResults =
     document.getElementById("noResults");
 
 
-/* ==========================================
-   5. DISPLAY TOOLS FUNCTION
-========================================== */
+/* =====================================================
+   6. DISPLAY ALL TOOLS FUNCTION
+===================================================== */
 
 function displayTools(searchText = "") {
 
-    // Stop if container is missing
+    // Stop if the tools container does not exist
     if (!toolsContainer) {
         return;
     }
 
-    // Clear previous tools
+    // Remove previously displayed tool cards
     toolsContainer.innerHTML = "";
 
     // Count matching tools
     let totalMatches = 0;
 
-    // Convert search text to lowercase
+    // Prepare search text
     const searchQuery =
         searchText.toLowerCase().trim();
 
 
-    /* LOOP THROUGH CATEGORIES */
+    /* -----------------------------------------
+       LOOP THROUGH ALL CATEGORIES
+    ----------------------------------------- */
 
     categories.forEach(function(category) {
 
-        // Filter matching tools
+        // Filter tools according to search text
         const filteredTools =
             category.tools.filter(function(tool) {
 
@@ -350,15 +498,18 @@ function displayTools(searchText = "") {
             });
 
 
-        // Skip empty category
+        // Do not display empty categories
         if (filteredTools.length === 0) {
             return;
         }
 
+        // Update matching tools count
         totalMatches += filteredTools.length;
 
 
-        /* CREATE CATEGORY SECTION */
+        /* -----------------------------------------
+           CREATE CATEGORY SECTION
+        ----------------------------------------- */
 
         const section =
             document.createElement("section");
@@ -368,7 +519,9 @@ function displayTools(searchText = "") {
         section.id = category.id;
 
 
-        /* CREATE CATEGORY HEADING */
+        /* -----------------------------------------
+           CREATE CATEGORY HEADING
+        ----------------------------------------- */
 
         const heading =
             document.createElement("h3");
@@ -380,7 +533,9 @@ function displayTools(searchText = "") {
         section.appendChild(heading);
 
 
-        /* CREATE BOOTSTRAP ROW */
+        /* -----------------------------------------
+           CREATE BOOTSTRAP ROW
+        ----------------------------------------- */
 
         const row =
             document.createElement("div");
@@ -388,11 +543,16 @@ function displayTools(searchText = "") {
         row.className = "row g-4";
 
 
-        /* LOOP THROUGH EACH TOOL */
+        /* -----------------------------------------
+           LOOP THROUGH MATCHING TOOLS
+        ----------------------------------------- */
 
         filteredTools.forEach(function(tool) {
 
-            /* CREATE COLUMN */
+
+            /* -----------------------------------------
+               CREATE RESPONSIVE COLUMN
+            ----------------------------------------- */
 
             const col =
                 document.createElement("div");
@@ -401,7 +561,9 @@ function displayTools(searchText = "") {
                 "col-6 col-md-4 col-lg-3";
 
 
-            /* CREATE TOOL CARD */
+            /* -----------------------------------------
+               CREATE TOOL CARD
+            ----------------------------------------- */
 
             const card =
                 document.createElement("a");
@@ -409,7 +571,9 @@ function displayTools(searchText = "") {
             card.className = "tool-card";
 
 
-            /* ADD TOOL LINK */
+            /* -----------------------------------------
+               ADD TOOL URL
+            ----------------------------------------- */
 
             if (toolLinks[tool]) {
 
@@ -431,14 +595,16 @@ function displayTools(searchText = "") {
             }
 
 
-            /* CREATE TOOL ICON */
+            /* -----------------------------------------
+               CREATE TOOL ICON
+            ----------------------------------------- */
 
             const icon =
                 document.createElement("div");
 
             icon.className = "tool-icon";
 
-            // Automatically choose icon by tool name
+            // Display icon matching the tool name
             icon.textContent =
                 toolIcons[tool] || "🛠️";
 
@@ -448,7 +614,9 @@ function displayTools(searchText = "") {
             );
 
 
-            /* CREATE TOOL NAME */
+            /* -----------------------------------------
+               CREATE TOOL TITLE
+            ----------------------------------------- */
 
             const title =
                 document.createElement("h4");
@@ -456,15 +624,21 @@ function displayTools(searchText = "") {
             title.textContent = tool;
 
 
-            /* CREATE DESCRIPTION */
+            /* -----------------------------------------
+               CREATE TOOL DESCRIPTION
+            ----------------------------------------- */
 
             const description =
                 document.createElement("p");
 
             if (toolLinks[tool]) {
 
+                // Display a unique description
+                // instead of the old "Open Tool" text
+
                 description.textContent =
-                    "Open Tool";
+                    toolDescriptions[tool] ||
+                    "Use this free online tool";
 
             } else {
 
@@ -474,7 +648,9 @@ function displayTools(searchText = "") {
             }
 
 
-            /* ADD CONTENT TO CARD */
+            /* -----------------------------------------
+               ADD ICON, TITLE AND DESCRIPTION
+            ----------------------------------------- */
 
             card.appendChild(icon);
 
@@ -483,31 +659,41 @@ function displayTools(searchText = "") {
             card.appendChild(description);
 
 
-            /* ADD CARD TO COLUMN */
+            /* -----------------------------------------
+               ADD CARD TO COLUMN
+            ----------------------------------------- */
 
             col.appendChild(card);
 
 
-            /* ADD COLUMN TO ROW */
+            /* -----------------------------------------
+               ADD COLUMN TO ROW
+            ----------------------------------------- */
 
             row.appendChild(col);
 
         });
 
 
-        /* ADD ROW TO SECTION */
+        /* -----------------------------------------
+           ADD ROW TO CATEGORY SECTION
+        ----------------------------------------- */
 
         section.appendChild(row);
 
 
-        /* ADD SECTION TO HOMEPAGE */
+        /* -----------------------------------------
+           ADD CATEGORY TO HOMEPAGE
+        ----------------------------------------- */
 
         toolsContainer.appendChild(section);
 
     });
 
 
-    /* SHOW OR HIDE NO RESULTS */
+    /* -----------------------------------------
+       SHOW OR HIDE NO RESULTS MESSAGE
+    ----------------------------------------- */
 
     if (noResults) {
 
@@ -521,9 +707,9 @@ function displayTools(searchText = "") {
 }
 
 
-/* ==========================================
-   6. SEARCH FUNCTIONALITY
-========================================== */
+/* =====================================================
+   7. LIVE SEARCH FUNCTIONALITY
+===================================================== */
 
 if (searchInput) {
 
@@ -531,9 +717,11 @@ if (searchInput) {
         "input",
         function() {
 
+            // Read the current search text
             const searchText =
                 searchInput.value;
 
+            // Display matching tools
             displayTools(searchText);
 
         }
@@ -542,8 +730,16 @@ if (searchInput) {
 }
 
 
-/* ==========================================
-   7. INITIAL PAGE LOAD
-========================================== */
+/* =====================================================
+   8. INITIAL PAGE LOAD
+
+   Display all 32 tools when the homepage loads.
+===================================================== */
 
 displayTools();
+
+
+/* =====================================================
+   END OF MAIN JAVASCRIPT
+   TOOLHISABHUB - 2026
+===================================================== */
