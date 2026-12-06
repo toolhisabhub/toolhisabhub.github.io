@@ -28,6 +28,8 @@
 <head>
 
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 
 <!-- Google Analytics 4 -->
@@ -64,7 +66,8 @@
       href="assets/toolhisabhub-green-icon.webp">
 
 
-    <!-- Google Fonts -->
+    <!-- Google Fonts: connect early to reduce connection delay -->
+
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
       rel="stylesheet">
@@ -571,8 +574,278 @@
 
             </div>
 
-            <!-- Existing main.js creates tools here -->
-            <div id="toolsContainer"></div>
+            <!-- Static tool cards: immediately readable; main.js handles search and future additions. -->
+            <div id="toolsContainer">
+                <section class="tool-category" id="pdf-tools">
+                    <h3 class="category-title">PDF Tools</h3>
+                    <div class="row g-4">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/merge-pdf.html">
+                                <div class="tool-icon" aria-hidden="true">📎</div>
+                                <h4>Merge PDF</h4>
+                                <p>Combine multiple PDF files into one</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/split-pdf.html">
+                                <div class="tool-icon" aria-hidden="true">✂️</div>
+                                <h4>Split PDF</h4>
+                                <p>Extract or separate PDF pages</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/jpg-to-pdf.html">
+                                <div class="tool-icon" aria-hidden="true">🖼️</div>
+                                <h4>JPG to PDF</h4>
+                                <p>Convert JPG images into PDF files</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/pdf-to-jpg.html">
+                                <div class="tool-icon" aria-hidden="true">📸</div>
+                                <h4>PDF to JPG</h4>
+                                <p>Convert PDF pages into JPG images</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/pdf-watermark.html">
+                                <div class="tool-icon" aria-hidden="true">💧</div>
+                                <h4>PDF Watermark</h4>
+                                <p>Add watermarks to PDF documents</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/pdf-page-reorder.html">
+                                <div class="tool-icon" aria-hidden="true">🔀</div>
+                                <h4>PDF Page Reorder</h4>
+                                <p>Rearrange PDF pages easily</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/photo-signature-resizer.html">
+                                <div class="tool-icon" aria-hidden="true">📏</div>
+                                <h4>Photo &amp; Signature Resizer</h4>
+                                <p>Resize photos and signatures</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/image-to-pdf-200kb.html">
+                                <div class="tool-icon" aria-hidden="true">🗜️</div>
+                                <h4>Image to PDF Under 200 KB</h4>
+                                <p>Create PDF files under 200 KB</p>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+                <section class="tool-category" id="invoice-tools">
+                    <h3 class="category-title">Invoice &amp; GST Tools</h3>
+                    <div class="row g-4">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/create-invoice.html">
+                                <div class="tool-icon" aria-hidden="true">🧾</div>
+                                <h4>Create Invoice</h4>
+                                <p>Create professional invoices online</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/visual-invoice.html">
+                                <div class="tool-icon" aria-hidden="true">🎨</div>
+                                <h4>Visual Invoice Creator</h4>
+                                <p>Design and preview invoices visually</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/electronic-invoice.html">
+                                <div class="tool-icon" aria-hidden="true">💻</div>
+                                <h4>Create Electronic Invoice</h4>
+                                <p>Prepare electronic invoice documents</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/pdf-invoice-to-einvoice.html">
+                                <div class="tool-icon" aria-hidden="true">📑</div>
+                                <h4>PDF Invoice to E-Invoice</h4>
+                                <p>Convert PDF invoices into e-invoices</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/xml-invoice-to-pdf.html">
+                                <div class="tool-icon" aria-hidden="true">📄</div>
+                                <h4>XML E-Invoice to PDF</h4>
+                                <p>Convert e-invoice XML into PDF</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/validate-einvoice.html">
+                                <div class="tool-icon" aria-hidden="true">✅</div>
+                                <h4>Validate E-Invoice</h4>
+                                <p>Check e-invoice data and details</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/gst-calculator.html">
+                                <div class="tool-icon" aria-hidden="true">🧮</div>
+                                <h4>GST Calculator</h4>
+                                <p>Calculate inclusive and exclusive GST</p>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+                <section class="tool-category" id="salary-tools">
+                    <h3 class="category-title">Salary &amp; Career Tools</h3>
+                    <div class="row g-4">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/salary-calculator.html">
+                                <div class="tool-icon" aria-hidden="true">💰</div>
+                                <h4>Salary Calculator</h4>
+                                <p>Calculate and review salary details</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/resignation-settlement.html">
+                                <div class="tool-icon" aria-hidden="true">📋</div>
+                                <h4>Resignation Settlement Calculator</h4>
+                                <p>Estimate your final salary settlement</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/job-offer.html">
+                                <div class="tool-icon" aria-hidden="true">⚖️</div>
+                                <h4>Job Offer Comparison</h4>
+                                <p>Compare job offers and salary benefits</p>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+                <section class="tool-category" id="property-tools">
+                    <h3 class="category-title">Property &amp; Land Tools</h3>
+                    <div class="row g-4">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/land-converter.html">
+                                <div class="tool-icon" aria-hidden="true">📐</div>
+                                <h4>Land Area Converter</h4>
+                                <p>Convert land area into different units</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/property-fraud-check.html">
+                                <div class="tool-icon" aria-hidden="true">🛡️</div>
+                                <h4>Property Fraud Check Assistant</h4>
+                                <p>Review property buying risk factors</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/plot-buying-cost.html">
+                                <div class="tool-icon" aria-hidden="true">🏡</div>
+                                <h4>Plot Buying Cost Calculator</h4>
+                                <p>Estimate total plot purchase costs</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/home-construction.html">
+                                <div class="tool-icon" aria-hidden="true">🏗️</div>
+                                <h4>Home Construction Planner</h4>
+                                <p>Plan your home construction budget</p>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+                <section class="tool-category" id="rent-tools">
+                    <h3 class="category-title">Rent &amp; Loan Tools</h3>
+                    <div class="row g-4">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/rent-increase.html">
+                                <div class="tool-icon" aria-hidden="true">📈</div>
+                                <h4>Rent Increase Calculator</h4>
+                                <p>Calculate rent increases easily</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/rent-agreement.html">
+                                <div class="tool-icon" aria-hidden="true">📝</div>
+                                <h4>Rent Agreement Planner</h4>
+                                <p>Plan rental agreement details</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/home-loan-vs-rent.html">
+                                <div class="tool-icon" aria-hidden="true">🏦</div>
+                                <h4>Home Loan vs Rent Calculator</h4>
+                                <p>Compare home loan and rental costs</p>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+                <section class="tool-category" id="image-tools">
+                    <h3 class="category-title">Image Tools</h3>
+                    <div class="row g-4">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/image-compressor.html">
+                                <div class="tool-icon" aria-hidden="true">🛠️</div>
+                                <h4>Image Compressor</h4>
+                                <p>Use this free online tool</p>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+                <section class="tool-category" id="business-tools">
+                    <h3 class="category-title">Business Tools</h3>
+                    <div class="row g-4">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/freelancer-pricing.html">
+                                <div class="tool-icon" aria-hidden="true">💼</div>
+                                <h4>Freelancer Pricing Calculator</h4>
+                                <p>Estimate your freelance service pricing</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/shop-profit.html">
+                                <div class="tool-icon" aria-hidden="true">🏪</div>
+                                <h4>Small Shop Profit Calculator</h4>
+                                <p>Calculate small business profit</p>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+                <section class="tool-category" id="electricity-tools">
+                    <h3 class="category-title">Electricity &amp; Solar Tools</h3>
+                    <div class="row g-4">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/electricity-bill.html">
+                                <div class="tool-icon" aria-hidden="true">⚡</div>
+                                <h4>Electricity Bill Estimator</h4>
+                                <p>Estimate your electricity bill</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/solar-savings.html">
+                                <div class="tool-icon" aria-hidden="true">☀️</div>
+                                <h4>Solar Savings Calculator</h4>
+                                <p>Estimate savings from solar energy</p>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+                <section class="tool-category" id="daily-tools">
+                    <h3 class="category-title">Daily Utility Tools</h3>
+                    <div class="row g-4">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/age-calculator.html">
+                                <div class="tool-icon" aria-hidden="true">🎂</div>
+                                <h4>Age Calculator</h4>
+                                <p>Calculate age from your date of birth</p>
+                            </a>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <a class="tool-card" href="tools/hindi-typing.html">
+                                <div class="tool-icon" aria-hidden="true">🔤</div>
+                                <h4>Hindi Typing Tools</h4>
+                                <p>Type Hindi text online easily</p>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+            </div>
 
             <p id="noResults"
                class="text-center d-none">
