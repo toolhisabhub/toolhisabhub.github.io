@@ -1537,3 +1537,8 @@ header .navbar a:focus-visible {
         font-size: clamp(18px, 5vw, 23px);
     }
 }
+
+
+/* Homepage layout stability: preserve existing responsive logo sizes. */
+.th-brand .th-brand-icon { aspect-ratio: 1 / 1; }
+#toolsContainer .tool-icon { line-height: 1.5; min-height: 1.5em; }
