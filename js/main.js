@@ -987,35 +987,47 @@ const filteredTools =
    7. LIVE SEARCH FUNCTIONALITY
 ===================================================== */
 
-if (searchInput) {
+// Use static cards when they match the published tool data.
+// If a future tool receives a link, rebuild once from the original data.
+function initializeToolDirectory() {
+    if (!toolsContainer) return;
+    const expected = categories.flatMap(category => category.tools
+        .filter(tool => Boolean(toolLinks[tool]))
+        .map(tool => [category.id, tool, toolLinks[tool],
+            toolIcons[tool] || "🛠️",
+            toolDescriptions[tool] || "Use this free online tool"]));
+    const existing = Array.from(toolsContainer.querySelectorAll(".tool-card"));
+    const matches = existing.length === expected.length && existing.every((card, i) => {
+        const [category, title, url, icon, description] = expected[i];
+        return card.closest(".tool-category")?.id === category &&
+            card.querySelector("h4")?.textContent.trim() === title &&
+            card.getAttribute("href") === url &&
+            card.querySelector(".tool-icon")?.textContent.trim() === icon &&
+            card.querySelector("p")?.textContent.trim() === description;
+    });
+    if (!matches) displayTools();
 
-    searchInput.addEventListener(
-        "input",
-        function() {
+    const sections = Array.from(toolsContainer.querySelectorAll(".tool-category"))
+        .map(section => ({ section, cards: Array.from(section.querySelectorAll(".tool-card"))
+            .map(card => ({ column: card.parentElement,
+                title: card.querySelector("h4").textContent.toLowerCase() })) }));
 
-            // Read the current search text
-            const searchText =
-                searchInput.value;
-
-            // Display matching tools
-            displayTools(searchText);
-
-        }
-    );
-
+    function filterTools() {
+        const query = (searchInput?.value || "").trim().toLowerCase();
+        let totalMatches = 0;
+        sections.forEach(({section, cards}) => {
+            let count = 0;
+            cards.forEach(({column, title}) => {
+                const visible = title.includes(query);
+                column.classList.toggle("d-none", !visible);
+                if (visible) count++;
+            });
+            section.classList.toggle("d-none", count === 0);
+            totalMatches += count;
+        });
+        if (noResults) noResults.classList.toggle("d-none", totalMatches > 0);
+    }
+    if (searchInput) searchInput.addEventListener("input", filterTools);
+    filterTools();
 }
-
-
-/* =====================================================
-   8. INITIAL PAGE LOAD
-
-   Display all 32 tools when the homepage loads.
-===================================================== */
-
-displayTools();
-
-
-/* =====================================================
-   END OF MAIN JAVASCRIPT
-   TOOLHISABHUB - 2026
-===================================================== */
+initializeToolDirectory();
