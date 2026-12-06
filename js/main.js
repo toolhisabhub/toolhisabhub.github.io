@@ -124,6 +124,19 @@ const categories = [
             "Age Calculator",
             "Hindi Typing Tools"
         ]
+    },
+
+      // 10. VIDEO TOOLS
+    {
+        id: "video-tools",
+        title: "Video Tools",
+        tools: [
+            "Video Compressor",
+            "Video Trimmer",
+            "Video to MP3",
+            "Video to GIF",
+            "Video Resizer"
+        ]
     }
 
 ];
@@ -315,7 +328,15 @@ const toolIcons = {
 
     // DAILY UTILITY
     "Age Calculator": "🎂",
-    "Hindi Typing Tools": "🔤"
+    "Hindi Typing Tools": "🔤",
+
+
+    "Video Compressor": "🎞️",
+    "Video Trimmer": "✂️",
+    "Video to MP3": "🎵",
+    "Video to GIF": "🎬",
+    "Video Resizer": "📐"
+
 
 };
 
@@ -440,7 +461,15 @@ const toolDescriptions = {
         "Calculate age from your date of birth",
 
     "Hindi Typing Tools":
-        "Type Hindi text online easily"
+        "Type Hindi text online easily",
+
+
+    "Video Compressor": "Reduce video file size online",
+    "Video Trimmer": "Trim and cut video clips easily",
+    "Video to MP3": "Extract audio from video files",
+    "Video to GIF": "Convert video clips into animated GIFs",
+    "Video Resizer": "Resize videos for Reels, Shorts and more"
+
 
 };
 
