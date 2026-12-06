@@ -6,7 +6,7 @@
 // 1. CONFIGURATION
 // IMPORTANT: Replace with your real support email.
 
-const CONTACT_EMAIL = "RAHULANAND123SSM@GMAIL.COM";
+const CONTACT_EMAIL = "toolhisabhub@gmail.com";
 
 
 // 2. SELECT HTML ELEMENTS
