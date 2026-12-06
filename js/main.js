@@ -754,15 +754,24 @@ function displayTools(searchText = "") {
 
     categories.forEach(function(category) {
 
-        // Filter tools according to search text
-        const filteredTools =
-            category.tools.filter(function(tool) {
+      
+/* SHOW ONLY WORKING TOOLS */
 
-                return tool
-                    .toLowerCase()
-                    .includes(searchQuery);
+const filteredTools =
+    category.tools.filter(function(tool) {
 
-            });
+        // Hide all Coming Soon tools
+        const isWorking = Boolean(toolLinks[tool]);
+
+        // Keep existing search functionality
+        const matchesSearch = tool
+            .toLowerCase()
+            .includes(searchQuery);
+
+        return isWorking && matchesSearch;
+
+    });
+
 
 
         // Do not display empty categories
