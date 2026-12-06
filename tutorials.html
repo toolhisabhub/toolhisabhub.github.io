@@ -1,0 +1,1285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Tool Tutorials & Video Guides | ToolHisabHub</title>
+
+    <meta name="description"
+          content="Learn to use free PDF tools, GST calculators, invoice tools, image compressors and daily calculators with step-by-step ToolHisabHub guides.">
+
+    <link rel="canonical"
+          href="https://toolhisabhub.github.io/tutorials.html">
+
+    <link rel="icon"
+          type="image/png"
+          href="assets/toolhisabhub-logo.png">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+
+    <!-- BOOTSTRAP -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- WEBSITE CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- GOOGLE ANALYTICS -->
+    <script async
+            src="https://www.googletagmanager.com/gtag/js?id=G-711713FMJL">
+    </script>
+
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
+        gtag('js', new Date());
+        gtag('config', 'G-711713FMJL');
+    </script>
+
+    <style>
+        /* ============================================
+           TOOLHISABHUB TUTORIAL PAGE
+           NAVY + EMERALD GREEN + WHITE
+        ============================================ */
+
+        body.tutorial-page {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f4f8fa;
+            color: #173146;
+        }
+
+        /* HEADER */
+
+        .tutorial-page .tutorial-navbar {
+            background: linear-gradient(
+                110deg,
+                #07182c,
+                #0c2742,
+                #103a46
+            ) !important;
+
+            padding: 14px 0;
+            border-bottom: 1px solid rgba(52, 211, 153, .2);
+        }
+
+        .tutorial-page .tutorial-logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 11px;
+            font-size: 25px;
+            font-weight: 800;
+            text-decoration: none;
+            color: white !important;
+            white-space: nowrap;
+        }
+
+        .tutorial-page .tutorial-logo-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            background: #174767;
+            color: white;
+            border-radius: 12px;
+            font-size: 22px;
+            flex-shrink: 0;
+        }
+
+        .tutorial-page .tutorial-logo-green {
+            color: #34d399;
+        }
+
+        .tutorial-page .tutorial-navbar .nav-link {
+            color: #e5edf5 !important;
+            font-weight: 600;
+            font-size: 13px;
+            padding: 11px 14px !important;
+            border-radius: 9px;
+        }
+
+        .tutorial-page .tutorial-navbar .nav-link:hover,
+        .tutorial-page .tutorial-navbar .nav-link.active {
+            color: #6ee7b7 !important;
+            background: rgba(52, 211, 153, .13);
+        }
+
+        .tutorial-page .tutorial-navbar .navbar-toggler {
+            border: 1px solid rgba(255, 255, 255, .4);
+        }
+
+        .tutorial-page .tutorial-navbar .navbar-toggler-icon {
+            filter: brightness(0) invert(1);
+        }
+
+        /* HERO SECTION */
+
+        .tutorial-page .tutorial-hero {
+            background: linear-gradient(
+                115deg,
+                #102c48,
+                #164863,
+                #126c62
+            );
+            text-align: center;
+            padding: 80px 15px 85px;
+            color: white;
+        }
+
+        .tutorial-page .tutorial-eyebrow {
+            display: inline-block;
+            font-size: 12px;
+            letter-spacing: 2px;
+            font-weight: 700;
+            color: #a7f3d0;
+            margin-bottom: 18px;
+        }
+
+        .tutorial-page .tutorial-hero h1 {
+            font-size: clamp(30px, 4vw, 48px);
+            font-weight: 800;
+            line-height: 1.3;
+            margin-bottom: 20px;
+        }
+
+        .tutorial-page .tutorial-hero h1 span {
+            color: #6ee7b7;
+        }
+
+        .tutorial-page .tutorial-hero p {
+            max-width: 750px;
+            font-size: 15px;
+            color: #e0eef1;
+            margin: 0 auto 28px;
+            line-height: 1.85;
+        }
+
+        /* SEARCH BAR */
+
+        .tutorial-page .tutorial-search-box {
+            max-width: 650px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .tutorial-page .tutorial-search-box input {
+            width: 100%;
+            background: #ffffff;
+            color: #183449;
+            border: none;
+            border-radius: 13px;
+            padding: 17px 20px 17px 52px;
+            outline: none;
+            box-shadow: 0 12px 35px rgba(0, 0, 0, .12);
+        }
+
+        .tutorial-page .tutorial-search-box input:focus {
+            box-shadow: 0 0 0 3px #34d399;
+        }
+
+        .tutorial-page .tutorial-search-box i {
+            position: absolute;
+            top: 50%;
+            left: 20px;
+            transform: translateY(-50%);
+            color: #059669;
+        }
+
+        /* STATS */
+
+        .tutorial-page .tutorial-stats {
+            margin-top: -30px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .tutorial-page .tutorial-stats-card {
+            height: 100%;
+            padding: 23px;
+            background: #ffffff;
+            border-radius: 15px;
+            border: 1px solid #e3eeeb;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, .05);
+        }
+
+        .tutorial-page .tutorial-stats-card i {
+            font-size: 24px;
+            color: #059669;
+            margin-bottom: 10px;
+        }
+
+        .tutorial-page .tutorial-stats-card strong {
+            display: block;
+            font-size: 20px;
+            color: #102c48;
+        }
+
+        .tutorial-page .tutorial-stats-card span {
+            color: #607586;
+            font-size: 12px;
+        }
+
+        /* MAIN TUTORIAL SECTION */
+
+        .tutorial-page .tutorial-section {
+            padding: 65px 0 80px;
+        }
+
+        .tutorial-page .tutorial-section-title {
+            font-size: 30px;
+            font-weight: 800;
+            color: #102c48;
+        }
+
+        .tutorial-page .tutorial-section-subtitle {
+            color: #61778a;
+            font-size: 14px;
+            margin: 10px 0 26px;
+        }
+
+        /* FILTER BUTTONS */
+
+        .tutorial-page .tutorial-filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 35px;
+        }
+
+        .tutorial-page .tutorial-filter {
+            background: white;
+            border: 1px solid #d3e4df;
+            color: #29475c;
+            padding: 10px 18px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: .2s;
+        }
+
+        .tutorial-page .tutorial-filter.active,
+        .tutorial-page .tutorial-filter:hover {
+            background: #087f5b;
+            color: #ffffff;
+            border-color: #087f5b;
+        }
+
+        /* TUTORIAL CARDS */
+
+        .tutorial-page .tutorial-card {
+            height: 100%;
+            background: #ffffff;
+            border-radius: 18px;
+            border: 1px solid #e0e9ed;
+            overflow: hidden;
+            box-shadow: 0 7px 22px rgba(10, 40, 60, .05);
+            transition: transform .2s, box-shadow .2s;
+        }
+
+        .tutorial-page .tutorial-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 30px rgba(10, 40, 60, .1);
+        }
+
+        .tutorial-page .tutorial-video {
+            background: linear-gradient(
+                135deg,
+                #0d2c47,
+                #176663
+            );
+            aspect-ratio: 16 / 9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .tutorial-page .tutorial-video iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .tutorial-page .tutorial-video i {
+            font-size: 48px;
+            color: #6ee7b7;
+            display: block;
+            margin-bottom: 12px;
+        }
+
+        .tutorial-page .tutorial-video span {
+            color: #c9e9e3;
+            font-size: 12px;
+        }
+
+        .tutorial-page .tutorial-card-body {
+            padding: 23px;
+        }
+
+        .tutorial-page .tutorial-badge {
+            display: inline-block;
+            background: #e2f7ed;
+            color: #047857;
+            padding: 6px 12px;
+            border-radius: 25px;
+            font-weight: 700;
+            font-size: 11px;
+            margin-bottom: 13px;
+        }
+
+        .tutorial-page .tutorial-card h2 {
+            color: #102c48;
+            font-size: 19px;
+            font-weight: 800;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        .tutorial-page .tutorial-card p {
+            font-size: 13px;
+            line-height: 1.8;
+            color: #607586;
+        }
+
+        .tutorial-page .tutorial-card h3 {
+            color: #18364c;
+            font-size: 13px;
+            font-weight: 700;
+            margin: 18px 0 10px;
+        }
+
+        .tutorial-page .tutorial-card ol {
+            padding-left: 19px;
+            margin-bottom: 23px;
+        }
+
+        .tutorial-page .tutorial-card li {
+            color: #536b7e;
+            font-size: 12px;
+            line-height: 1.9;
+        }
+
+        /* BUTTONS */
+
+        .tutorial-page .tutorial-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tutorial-page .tutorial-actions a {
+            text-decoration: none;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 15px;
+            border-radius: 9px;
+            font-size: 12px;
+            font-weight: 700;
+            transition: .2s;
+        }
+
+        .tutorial-page .tutorial-use-btn {
+            background: #087f5b;
+            color: #ffffff;
+        }
+
+        .tutorial-page .tutorial-use-btn:hover {
+            background: #065f46;
+            color: white;
+        }
+
+        .tutorial-page .tutorial-watch-btn {
+            background: white;
+            border: 1px solid #ccdeda;
+            color: #103a46;
+        }
+
+        .tutorial-page .tutorial-watch-btn:hover {
+            background: #e5f7ed;
+            color: #087f5b;
+        }
+
+        /* YOUTUBE SECTION */
+
+        .tutorial-page .tutorial-youtube {
+            background: linear-gradient(
+                115deg,
+                #07182c,
+                #0e3446
+            );
+            color: white;
+            border-radius: 20px;
+            padding: 45px 25px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .tutorial-page .tutorial-youtube h2 {
+            font-size: 27px;
+            font-weight: 800;
+            margin-top: 15px;
+        }
+
+        .tutorial-page .tutorial-youtube p {
+            color: #c9d9e4;
+            max-width: 620px;
+            margin: 16px auto 25px;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .tutorial-page .tutorial-youtube a {
+            display: inline-flex;
+            gap: 10px;
+            align-items: center;
+            text-decoration: none;
+            border-radius: 10px;
+            padding: 13px 24px;
+            background: #34d399;
+            color: #082a24;
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        .tutorial-page .tutorial-youtube a:hover {
+            background: #6ee7b7;
+        }
+
+        /* FOOTER */
+
+        .tutorial-page .tutorial-footer {
+            background: #081527;
+            color: #c7d6e4;
+            padding: 30px 0;
+            font-size: 12px;
+        }
+
+        .tutorial-page .tutorial-footer a {
+            color: #6ee7b7;
+            text-decoration: none;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 767px) {
+
+            .tutorial-page .tutorial-logo {
+                font-size: 19px;
+                gap: 8px;
+            }
+
+            .tutorial-page .tutorial-logo-icon {
+                width: 40px;
+                height: 40px;
+            }
+
+            .tutorial-page .tutorial-hero {
+                padding: 55px 15px 65px;
+            }
+
+            .tutorial-page .tutorial-stats {
+                margin-top: 20px;
+            }
+
+            .tutorial-page .tutorial-section {
+                padding: 45px 0;
+            }
+
+            .tutorial-page .tutorial-section-title {
+                font-size: 25px;
+            }
+
+            .tutorial-page .tutorial-card-body {
+                padding: 20px;
+            }
+
+            .tutorial-page .tutorial-youtube h2 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body class="tutorial-page">
+
+    <!-- =========================================
+         NAVBAR
+    ========================================= -->
+
+    <header>
+        <nav class="navbar navbar-expand-lg tutorial-navbar">
+            <div class="container">
+
+                <!-- LOGO -->
+                <a href="index.html" class="tutorial-logo">
+
+                    <span class="tutorial-logo-icon">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </span>
+
+                    <span>
+                        Tool<span class="tutorial-logo-green">Hisab</span>Hub
+                    </span>
+
+                </a>
+
+                <!-- MOBILE MENU -->
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#tutorialNavbar"
+                        aria-controls="tutorialNavbar"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- MENU LINKS -->
+                <div class="collapse navbar-collapse"
+                     id="tutorialNavbar">
+
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="index.html">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="index.html#tools">
+                                All Tools
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active"
+                               href="tutorials.html"
+                               aria-current="page">
+                                Tool Tutorials
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="index.html#about">
+                                About
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="contact.html">
+                                Contact
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================= -->
+
+    <main>
+
+        <!-- HERO -->
+        <section class="tutorial-hero">
+
+            <div class="container">
+
+                <span class="tutorial-eyebrow">
+                    FREE LEARNING CENTER
+                </span>
+
+                <h1>
+                    Tool <span>Tutorials</span> & Video Guides
+                </h1>
+
+                <p>
+                    Learn how to use ToolHisabHub's free
+                    online tools with easy step-by-step
+                    instructions and practical examples.
+                    Video tutorials will be added as published.
+                </p>
+
+                <!-- SEARCH -->
+                <div class="tutorial-search-box">
+
+                    <label for="tutorialSearch"
+                           class="visually-hidden">
+                        Search Tutorials
+                    </label>
+
+                    <i class="fa-solid fa-magnifying-glass"
+                       aria-hidden="true"></i>
+
+                    <input type="search"
+                           id="tutorialSearch"
+                           placeholder="Search: Merge PDF, GST, Image..."
+                           autocomplete="off">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="tutorial-stats">
+            <div class="container">
+
+                <div class="row g-3 text-center">
+
+                    <div class="col-md-4">
+                        <div class="tutorial-stats-card">
+                            <i class="fa-solid fa-toolbox"></i>
+                            <strong>32</strong>
+                            <span>Free Online Tools</span>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="tutorial-stats-card">
+                            <i class="fa-solid fa-book-open"></i>
+                            <strong>8</strong>
+                            <span>Step-by-Step Guides</span>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="tutorial-stats-card">
+                            <i class="fa-solid fa-video"></i>
+                            <strong>Coming Soon</strong>
+                            <span>YouTube Video Tutorials</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- TUTORIAL DIRECTORY -->
+        <section class="tutorial-section">
+
+            <div class="container">
+
+                <h2 class="tutorial-section-title">
+                    Explore Tool Tutorials
+                </h2>
+
+                <p class="tutorial-section-subtitle">
+                    Choose a category, learn the steps
+                    and open the tool to practise.
+                </p>
+
+                <!-- FILTER BUTTONS -->
+                <div class="tutorial-filters"
+                     aria-label="Tutorial categories">
+
+                    <button type="button"
+                            class="tutorial-filter active"
+                            data-filter="all"
+                            aria-pressed="true">
+                        All Tutorials
+                    </button>
+
+                    <button type="button"
+                            class="tutorial-filter"
+                            data-filter="pdf"
+                            aria-pressed="false">
+                        PDF Tools
+                    </button>
+
+                    <button type="button"
+                            class="tutorial-filter"
+                            data-filter="gst"
+                            aria-pressed="false">
+                        GST & Invoice
+                    </button>
+
+                    <button type="button"
+                            class="tutorial-filter"
+                            data-filter="image"
+                            aria-pressed="false">
+                        Image Tools
+                    </button>
+
+                    <button type="button"
+                            class="tutorial-filter"
+                            data-filter="calculator"
+                            aria-pressed="false">
+                        Calculators
+                    </button>
+
+                </div>
+
+                <!-- TUTORIAL CARDS -->
+                <div class="row g-4"
+                     id="tutorialGrid"></div>
+
+                <!-- NO SEARCH RESULTS -->
+                <p id="noTutorialResults"
+                   class="text-center text-muted py-4 d-none">
+                    No matching tutorials found.
+                </p>
+
+                <!-- YOUTUBE PROMOTION -->
+                <div class="tutorial-youtube">
+
+                    <i class="fa-brands fa-youtube fa-2x"
+                       aria-hidden="true"></i>
+
+                    <h2>Learn More on YouTube</h2>
+
+                    <p>
+                        Subscribe to ToolHisabHub for
+                        step-by-step video tutorials,
+                        new online tools and helpful digital tips.
+                    </p>
+
+                    <a href="https://www.youtube.com/@Toolhisabhub"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fa-brands fa-youtube"></i>
+                        Visit Our YouTube Channel
+
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================================
+         FOOTER
+    ========================================= -->
+
+    <footer class="tutorial-footer">
+
+        <div class="container">
+
+            <div class="row g-3 align-items-center">
+
+                <div class="col-md-6">
+                    &copy; 2026 ToolHisabHub.
+                    All Rights Reserved.
+                </div>
+
+                <div class="col-md-6 text-md-end">
+
+                    <a href="index.html">Home</a> |
+                    <a href="privacy-policy.html">Privacy Policy</a> |
+                    <a href="terms.html">Terms</a> |
+                    <a href="contact.html">Contact</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- =========================================
+         TUTORIAL DATA + FUNCTIONALITY
+    ========================================= -->
+
+    <script>
+
+        /*
+        HOW TO ADD YOUTUBE VIDEO:
+
+        1. Upload your tutorial on YouTube.
+        2. Copy its video ID.
+        3. Add it in videoId below.
+
+        Example:
+        videoId: "ABCDEFGHIJK"
+
+        Do not use the example ID on the live website.
+        Leave videoId empty until the video is published.
+        */
+
+        const tutorials = [
+
+            {
+                title: "How to Merge PDF Files Online",
+                category: "PDF Tools",
+                type: "pdf",
+
+                description:
+                    "Combine multiple PDF documents into one PDF file.",
+
+                steps: [
+                    "Open the Merge PDF tool.",
+                    "Select the PDF files you want to combine.",
+                    "Merge and download the combined PDF."
+                ],
+
+                url: "tools/merge-pdf.html",
+                videoId: ""
+            },
+
+            {
+                title: "How to Split PDF Files",
+                category: "PDF Tools",
+                type: "pdf",
+
+                description:
+                    "Separate pages from a PDF document.",
+
+                steps: [
+                    "Open the Split PDF tool.",
+                    "Upload a PDF and select the required pages.",
+                    "Split and download the resulting file."
+                ],
+
+                url: "tools/split-pdf.html",
+                videoId: ""
+            },
+
+            {
+                title: "How to Convert JPG to PDF",
+                category: "PDF Tools",
+                type: "pdf",
+
+                description:
+                    "Convert JPG images into PDF documents online.",
+
+                steps: [
+                    "Open the JPG to PDF converter.",
+                    "Choose your image files.",
+                    "Convert and download the PDF."
+                ],
+
+                url: "tools/jpg-to-pdf.html",
+                videoId: ""
+            },
+
+            {
+                title: "How to Calculate GST",
+                category: "GST & Invoice",
+                type: "gst",
+
+                description:
+                    "Calculate GST inclusive and exclusive amounts.",
+
+                steps: [
+                    "Enter the amount in the GST Calculator.",
+                    "Select the applicable GST rate and calculation type.",
+                    "Calculate and check the taxable value, GST and total."
+                ],
+
+                url: "tools/gst-calculator.html",
+                videoId: ""
+            },
+
+            {
+                title: "How to Create an Invoice",
+                category: "GST & Invoice",
+                type: "gst",
+
+                description:
+                    "Learn the basic steps to create an invoice online.",
+
+                steps: [
+                    "Open the Create Invoice tool.",
+                    "Enter the required invoice details.",
+                    "Review the generated invoice before using it."
+                ],
+
+                url: "tools/create-invoice.html",
+                videoId: ""
+            },
+
+            {
+                title: "How to Compress Images",
+                category: "Image Tools",
+                type: "image",
+
+                description:
+                    "Reduce JPG, PNG or WebP image file sizes.",
+
+                steps: [
+                    "Upload a supported image.",
+                    "Choose the available image quality and format.",
+                    "Compress and download the result."
+                ],
+
+                url: "tools/image-compressor.html",
+                videoId: ""
+            },
+
+            {
+                title: "How to Use Salary Calculator",
+                category: "Calculators",
+                type: "calculator",
+
+                description:
+                    "Learn how to calculate and review salary details.",
+
+                steps: [
+                    "Open the Salary Calculator.",
+                    "Enter the required salary information.",
+                    "Calculate and review the results."
+                ],
+
+                url: "tools/salary-calculator.html",
+                videoId: ""
+            },
+
+            {
+                title: "How to Calculate Your Age",
+                category: "Calculators",
+                type: "calculator",
+
+                description:
+                    "Calculate your age using your date of birth.",
+
+                steps: [
+                    "Open the Age Calculator.",
+                    "Enter your date of birth.",
+                    "Calculate and check your age."
+                ],
+
+                url: "tools/age-calculator.html",
+                videoId: ""
+            }
+
+        ];
+
+        /* HTML ELEMENTS */
+
+        const tutorialGrid =
+            document.getElementById("tutorialGrid");
+
+        const tutorialSearch =
+            document.getElementById("tutorialSearch");
+
+        const noTutorialResults =
+            document.getElementById("noTutorialResults");
+
+        const filterButtons =
+            document.querySelectorAll(".tutorial-filter");
+
+        let selectedFilter = "all";
+
+        /* SAFELY CREATE TEXT ELEMENTS */
+
+        function createTextElement(tag, className, text) {
+
+            const element = document.createElement(tag);
+
+            if (className) {
+                element.className = className;
+            }
+
+            element.textContent = text;
+
+            return element;
+        }
+
+        /* CREATE A TUTORIAL CARD */
+
+        function createTutorialCard(tutorial) {
+
+            const col = document.createElement("div");
+
+            col.className = "col-lg-4 col-md-6";
+
+            const card = document.createElement("article");
+
+            card.className = "tutorial-card";
+
+            /* VIDEO SECTION */
+
+            const videoBox = document.createElement("div");
+
+            videoBox.className = "tutorial-video";
+
+            const validVideo =
+                /^[a-zA-Z0-9_-]{11}$/.test(tutorial.videoId);
+
+            if (validVideo) {
+
+                const iframe = document.createElement("iframe");
+
+                iframe.src =
+                    "https://www.youtube-nocookie.com/embed/" +
+                    tutorial.videoId;
+
+                iframe.title = tutorial.title + " tutorial";
+
+                iframe.loading = "lazy";
+
+                iframe.allow =
+                    "accelerometer; autoplay; clipboard-write; " +
+                    "encrypted-media; gyroscope; picture-in-picture; web-share";
+
+                iframe.referrerPolicy =
+                    "strict-origin-when-cross-origin";
+
+                iframe.allowFullscreen = true;
+
+                videoBox.appendChild(iframe);
+
+            } else {
+
+                const placeholder = document.createElement("div");
+
+                const icon = document.createElement("i");
+
+                icon.className = "fa-regular fa-circle-play";
+
+                icon.setAttribute("aria-hidden", "true");
+
+                const label = createTextElement(
+                    "span",
+                    "",
+                    "Video Tutorial Coming Soon"
+                );
+
+                placeholder.appendChild(icon);
+                placeholder.appendChild(label);
+
+                videoBox.appendChild(placeholder);
+            }
+
+            /* CARD BODY */
+
+            const body = document.createElement("div");
+
+            body.className = "tutorial-card-body";
+
+            const badge = createTextElement(
+                "span",
+                "tutorial-badge",
+                tutorial.category
+            );
+
+            const title = createTextElement(
+                "h2",
+                "",
+                tutorial.title
+            );
+
+            const description = createTextElement(
+                "p",
+                "",
+                tutorial.description
+            );
+
+            const stepsHeading = createTextElement(
+                "h3",
+                "",
+                "How to use this tool"
+            );
+
+            const stepsList = document.createElement("ol");
+
+            tutorial.steps.forEach(step => {
+
+                const li = createTextElement(
+                    "li",
+                    "",
+                    step
+                );
+
+                stepsList.appendChild(li);
+
+            });
+
+            /* BUTTONS */
+
+            const actions = document.createElement("div");
+
+            actions.className = "tutorial-actions";
+
+            const useButton = document.createElement("a");
+
+            useButton.className = "tutorial-use-btn";
+
+            useButton.href = tutorial.url;
+
+            useButton.innerHTML =
+                '<i class="fa-solid fa-arrow-up-right-from-square"></i> ' +
+                'Use Tool';
+
+            const watchButton = document.createElement("a");
+
+            watchButton.className = "tutorial-watch-btn";
+
+            watchButton.target = "_blank";
+
+            watchButton.rel = "noopener noreferrer";
+
+            if (validVideo) {
+
+                watchButton.href =
+                    "https://www.youtube.com/watch?v=" +
+                    tutorial.videoId;
+
+                watchButton.innerHTML =
+                    '<i class="fa-brands fa-youtube"></i> Watch Video';
+
+            } else {
+
+                watchButton.href =
+                    "https://www.youtube.com/@Toolhisabhub";
+
+                watchButton.innerHTML =
+                    '<i class="fa-brands fa-youtube"></i> YouTube Channel';
+
+            }
+
+            actions.appendChild(useButton);
+            actions.appendChild(watchButton);
+
+            /* ASSEMBLE CARD */
+
+            body.appendChild(badge);
+            body.appendChild(title);
+            body.appendChild(description);
+            body.appendChild(stepsHeading);
+            body.appendChild(stepsList);
+            body.appendChild(actions);
+
+            card.appendChild(videoBox);
+            card.appendChild(body);
+
+            col.appendChild(card);
+
+            return col;
+        }
+
+        /* RENDER MATCHING TUTORIALS */
+
+        function renderTutorials() {
+
+            const query =
+                tutorialSearch.value.trim().toLowerCase();
+
+            const filteredTutorials = tutorials.filter(tutorial => {
+
+                const categoryMatch =
+                    selectedFilter === "all" ||
+                    tutorial.type === selectedFilter;
+
+                const searchableText = [
+                    tutorial.title,
+                    tutorial.category,
+                    tutorial.description,
+                    ...tutorial.steps
+                ].join(" ").toLowerCase();
+
+                const searchMatch =
+                    searchableText.includes(query);
+
+                return categoryMatch && searchMatch;
+
+            });
+
+            /* REMOVE OLD CARDS */
+
+            tutorialGrid.replaceChildren();
+
+            /* SHOW EMPTY MESSAGE IF NEEDED */
+
+            noTutorialResults.classList.toggle(
+                "d-none",
+                filteredTutorials.length > 0
+            );
+
+            /* CREATE NEW CARDS */
+
+            filteredTutorials.forEach(tutorial => {
+
+                const card = createTutorialCard(tutorial);
+
+                tutorialGrid.appendChild(card);
+
+            });
+
+        }
+
+        /* SEARCH INPUT */
+
+        tutorialSearch.addEventListener(
+            "input",
+            renderTutorials
+        );
+
+        /* FILTER BUTTON EVENTS */
+
+        filterButtons.forEach(button => {
+
+            button.addEventListener("click", function () {
+
+                selectedFilter = this.dataset.filter;
+
+                filterButtons.forEach(btn => {
+
+                    btn.classList.remove("active");
+
+                    btn.setAttribute(
+                        "aria-pressed",
+                        "false"
+                    );
+
+                });
+
+                this.classList.add("active");
+
+                this.setAttribute(
+                    "aria-pressed",
+                    "true"
+                );
+
+                renderTutorials();
+
+            });
+
+        });
+
+        /* INITIAL PAGE LOAD */
+
+        renderTutorials();
+
+    </script>
+
+</body>
+</html>
