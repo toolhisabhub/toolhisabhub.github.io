@@ -1407,3 +1407,133 @@ header .navbar a:focus-visible {
         #126c62 100%
     );
 }
+
+
+/* ===================================
+   TOOLHISABHUB GREEN LAPTOP LOGO
+=================================== */
+
+.th-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+/* Logo Container */
+.th-brand .th-brand-icon {
+    width: 56px;
+    height: 56px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 4px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+/* New Green Logo Image */
+.th-brand .th-brand-logo-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Website Name */
+.th-brand .th-brand-name {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+/* Tool and Hub - White */
+.th-brand .th-brand-white {
+    color: #ffffff !important;
+}
+
+/* Hisab - Green */
+.th-brand .th-brand-green {
+    color: #34d399 !important;
+}
+
+/* Mobile Responsive */
+@media (max-width: 575px) {
+    .th-brand {
+        gap: 8px;
+    }
+
+    .th-brand .th-brand-icon {
+        width: 43px;
+        height: 43px;
+        padding: 3px;
+    }
+
+    .th-brand .th-brand-name {
+        font-size: clamp(18px, 5vw, 23px);
+    }
+}
+
+/* ===================================
+   TOOLHISABHUB FULL LOGO DISPLAY
+=================================== */
+
+.th-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Logo Box */
+.th-brand .th-brand-icon {
+    width: 72px;
+    height: 72px;
+    padding: 0 !important;
+    margin: 0;
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+/* Full Image */
+.th-brand .th-brand-logo-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    max-width: none;
+}
+
+/* Website Name */
+.th-brand .th-brand-name {
+    font-size: 30px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.th-brand .th-brand-white {
+    color: #ffffff !important;
+}
+
+.th-brand .th-brand-green {
+    color: #34d399 !important;
+}
+
+/* Mobile Responsive */
+@media (max-width: 575px) {
+
+    .th-brand .th-brand-icon {
+        width: 52px;
+        height: 52px;
+    }
+
+    .th-brand .th-brand-name {
+        font-size: clamp(18px, 5vw, 23px);
+    }
+}
