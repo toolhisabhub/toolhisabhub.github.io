@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -318,6 +317,24 @@
             width: 100%;
             height: 100%;
             border: 0;
+        }
+
+        /* Vertical YouTube Shorts; direct watch links remain available. */
+        .tutorial-page .tutorial-video.tutorial-short {
+            aspect-ratio: auto;
+            height: clamp(320px, 46vw, 440px);
+            background: #102c48;
+            padding: 12px;
+        }
+        .tutorial-page .tutorial-video.tutorial-short iframe {
+            width: min(100%, 234px);
+            height: 100%;
+            border-radius: 8px;
+        }
+        @media (max-width: 575px) {
+            .tutorial-page .tutorial-video.tutorial-short {
+                height: 440px;
+            }
         }
 
         .tutorial-page .tutorial-video i {
@@ -671,7 +688,7 @@
                     <div class="col-md-4">
                         <div class="tutorial-stats-card">
                             <i class="fa-solid fa-book-open"></i>
-                            <strong>8</strong>
+                            <strong>9</strong>
                             <span>Step-by-Step Guides</span>
                         </div>
                     </div>
@@ -679,8 +696,8 @@
                     <div class="col-md-4">
                         <div class="tutorial-stats-card">
                             <i class="fa-solid fa-video"></i>
-                            <strong id="videoCount">YouTube</strong>
-                            <span>ToolHisabHub channel</span>
+                            <strong id="videoCount">4</strong>
+                            <span>Published Video Tutorials</span>
                         </div>
                     </div>
 
@@ -698,8 +715,8 @@
                 </h2>
 
                 <p class="tutorial-section-subtitle">
-                    Choose a category, learn the steps
-                    and open the tool to practise.
+                    Choose a category, watch the available video tutorials,
+                    read the steps and open the tool to practise.
                 </p>
 
                 <!-- FILTER BUTTONS -->
@@ -745,10 +762,15 @@
 
                 <!-- TUTORIAL CARDS -->
                 <div class="row g-4" id="tutorialGrid">
-                    <div class="col-lg-4 col-md-6" data-type="pdf" data-video-id="" id="tutorial-merge-pdf">
+                    <div class="col-lg-4 col-md-6" data-type="pdf" data-video-id="DqwDo0j5NhU" id="tutorial-merge-pdf">
                         <article class="tutorial-card">
-                            <div class="tutorial-video" hidden>
-                                
+                            <div class="tutorial-video tutorial-short">
+                                <iframe src="https://www.youtube-nocookie.com/embed/DqwDo0j5NhU"
+                                        title="Merge PDF — ToolHisabHub video tutorial"
+                                        loading="lazy"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        allowfullscreen></iframe>
                             </div>
                             <div class="tutorial-card-body">
                                 <span class="tutorial-badge">PDF Tools</span>
@@ -764,15 +786,20 @@
                                 <p>Combine a two-page PDF and a three-page PDF to create a five-page document. Check the final page order before sharing.</p>
                                 <div class="tutorial-actions">
                                     <a class="tutorial-use-btn" href="tools/merge-pdf.html"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Use Tool</a>
-                                    <a class="tutorial-watch-btn" href="https://www.youtube.com/@Toolhisabhub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" aria-hidden="true"></i> YouTube Channel</a>
+                                    <a class="tutorial-watch-btn" href="https://www.youtube.com/shorts/DqwDo0j5NhU" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" aria-hidden="true"></i> Watch on YouTube</a>
                                 </div>
                             </div>
                         </article>
                     </div>
-                    <div class="col-lg-4 col-md-6" data-type="pdf" data-video-id="" id="tutorial-split-pdf">
+                    <div class="col-lg-4 col-md-6" data-type="pdf" data-video-id="yGZBBzXNyu0" id="tutorial-split-pdf">
                         <article class="tutorial-card">
-                            <div class="tutorial-video" hidden>
-                                
+                            <div class="tutorial-video tutorial-short">
+                                <iframe src="https://www.youtube-nocookie.com/embed/yGZBBzXNyu0"
+                                        title="Split PDF — ToolHisabHub video tutorial"
+                                        loading="lazy"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        allowfullscreen></iframe>
                             </div>
                             <div class="tutorial-card-body">
                                 <span class="tutorial-badge">PDF Tools</span>
@@ -788,15 +815,20 @@
                                 <p>Extract pages 2 to 4 from a longer PDF when you only need a selected portion. Check the downloaded pages.</p>
                                 <div class="tutorial-actions">
                                     <a class="tutorial-use-btn" href="tools/split-pdf.html"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Use Tool</a>
-                                    <a class="tutorial-watch-btn" href="https://www.youtube.com/@Toolhisabhub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" aria-hidden="true"></i> YouTube Channel</a>
+                                    <a class="tutorial-watch-btn" href="https://www.youtube.com/shorts/yGZBBzXNyu0" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" aria-hidden="true"></i> Watch on YouTube</a>
                                 </div>
                             </div>
                         </article>
                     </div>
-                    <div class="col-lg-4 col-md-6" data-type="pdf" data-video-id="" id="tutorial-jpg-to-pdf">
+                    <div class="col-lg-4 col-md-6" data-type="pdf" data-video-id="ZI5M7ukyxcw" id="tutorial-jpg-to-pdf">
                         <article class="tutorial-card">
-                            <div class="tutorial-video" hidden>
-                                
+                            <div class="tutorial-video tutorial-short">
+                                <iframe src="https://www.youtube-nocookie.com/embed/ZI5M7ukyxcw"
+                                        title="JPG to PDF — ToolHisabHub video tutorial"
+                                        loading="lazy"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        allowfullscreen></iframe>
                             </div>
                             <div class="tutorial-card-body">
                                 <span class="tutorial-badge">PDF Tools</span>
@@ -812,16 +844,42 @@
                                 <p>Turn photographs of two document pages into a single PDF. Check image orientation and readability.</p>
                                 <div class="tutorial-actions">
                                     <a class="tutorial-use-btn" href="tools/jpg-to-pdf.html"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Use Tool</a>
-                                    <a class="tutorial-watch-btn" href="https://www.youtube.com/@Toolhisabhub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" aria-hidden="true"></i> YouTube Channel</a>
+                                    <a class="tutorial-watch-btn" href="https://www.youtube.com/shorts/ZI5M7ukyxcw" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" aria-hidden="true"></i> Watch on YouTube</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-lg-4 col-md-6" data-type="pdf" data-video-id="J2MCYYm9Glo" id="tutorial-pdf-to-jpg">
+                        <article class="tutorial-card">
+                            <div class="tutorial-video tutorial-short">
+                                <iframe src="https://www.youtube-nocookie.com/embed/J2MCYYm9Glo"
+                                        title="PDF to JPG — ToolHisabHub video tutorial"
+                                        loading="lazy"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        allowfullscreen></iframe>
+                            </div>
+                            <div class="tutorial-card-body">
+                                <span class="tutorial-badge">PDF Tools</span>
+                                <h3>How to Convert PDF to JPG</h3>
+                                <p>Convert PDF pages into JPG images for easy preview and sharing.</p>
+                                <h4>How to use this tool</h4>
+                                <ol>
+                                    <li>Open the PDF to JPG converter.</li>
+                                    <li>Upload a PDF and choose JPG quality and render resolution.</li>
+                                    <li>Select Convert PDF to JPG, then download individual images or the ZIP file.</li>
+                                </ol>
+                                <h4>Practical example</h4>
+                                <p>Convert a three-page practice PDF into three JPG images. Compare the text clarity with the original and download the images you need.</p>
+                                <div class="tutorial-actions">
+                                    <a class="tutorial-use-btn" href="tools/pdf-to-jpg.html"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Use Tool</a>
+                                    <a class="tutorial-watch-btn" href="https://www.youtube.com/shorts/J2MCYYm9Glo" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" aria-hidden="true"></i> Watch on YouTube</a>
                                 </div>
                             </div>
                         </article>
                     </div>
                     <div class="col-lg-4 col-md-6" data-type="gst" data-video-id="" id="tutorial-gst-calculator">
                         <article class="tutorial-card">
-                            <div class="tutorial-video" hidden>
-                                
-                            </div>
                             <div class="tutorial-card-body">
                                 <span class="tutorial-badge">GST &amp; Invoice</span>
                                 <h3>How to Calculate GST</h3>
@@ -836,16 +894,12 @@
                                 <p>For a taxable amount of INR 1,000 at 18% GST, exclusive GST is INR 180 and the total is INR 1,180. Verify the applicable rate.</p>
                                 <div class="tutorial-actions">
                                     <a class="tutorial-use-btn" href="tools/gst-calculator.html"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Use Tool</a>
-                                    <a class="tutorial-watch-btn" href="https://www.youtube.com/@Toolhisabhub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" aria-hidden="true"></i> YouTube Channel</a>
                                 </div>
                             </div>
                         </article>
                     </div>
                     <div class="col-lg-4 col-md-6" data-type="gst" data-video-id="" id="tutorial-create-invoice">
                         <article class="tutorial-card">
-                            <div class="tutorial-video" hidden>
-                                
-                            </div>
                             <div class="tutorial-card-body">
                                 <span class="tutorial-badge">GST &amp; Invoice</span>
                                 <h3>How to Create an Invoice</h3>
@@ -860,16 +914,12 @@
                                 <p>For example, two items priced at INR 500 each produce a subtotal of INR 1,000 before any applicable taxes or discounts. Check invoice requirements.</p>
                                 <div class="tutorial-actions">
                                     <a class="tutorial-use-btn" href="tools/create-invoice.html"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Use Tool</a>
-                                    <a class="tutorial-watch-btn" href="https://www.youtube.com/@Toolhisabhub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" aria-hidden="true"></i> YouTube Channel</a>
                                 </div>
                             </div>
                         </article>
                     </div>
                     <div class="col-lg-4 col-md-6" data-type="image" data-video-id="" id="tutorial-image-compressor">
                         <article class="tutorial-card">
-                            <div class="tutorial-video" hidden>
-                                
-                            </div>
                             <div class="tutorial-card-body">
                                 <span class="tutorial-badge">Image Tools</span>
                                 <h3>How to Compress Images</h3>
@@ -884,16 +934,12 @@
                                 <p>If you need a smaller image for an upload, compare the compressed file size and visual quality with the original.</p>
                                 <div class="tutorial-actions">
                                     <a class="tutorial-use-btn" href="tools/image-compressor.html"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Use Tool</a>
-                                    <a class="tutorial-watch-btn" href="https://www.youtube.com/@Toolhisabhub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" aria-hidden="true"></i> YouTube Channel</a>
                                 </div>
                             </div>
                         </article>
                     </div>
                     <div class="col-lg-4 col-md-6" data-type="calculator" data-video-id="" id="tutorial-salary-calculator">
                         <article class="tutorial-card">
-                            <div class="tutorial-video" hidden>
-                                
-                            </div>
                             <div class="tutorial-card-body">
                                 <span class="tutorial-badge">Calculators</span>
                                 <h3>How to Use Salary Calculator</h3>
@@ -908,16 +954,12 @@
                                 <p>For example, review a monthly salary of INR 30,000 and any applicable deductions using the fields available in the calculator.</p>
                                 <div class="tutorial-actions">
                                     <a class="tutorial-use-btn" href="tools/salary-calculator.html"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Use Tool</a>
-                                    <a class="tutorial-watch-btn" href="https://www.youtube.com/@Toolhisabhub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" aria-hidden="true"></i> YouTube Channel</a>
                                 </div>
                             </div>
                         </article>
                     </div>
                     <div class="col-lg-4 col-md-6" data-type="calculator" data-video-id="" id="tutorial-age-calculator">
                         <article class="tutorial-card">
-                            <div class="tutorial-video" hidden>
-                                
-                            </div>
                             <div class="tutorial-card-body">
                                 <span class="tutorial-badge">Calculators</span>
                                 <h3>How to Calculate Your Age</h3>
@@ -932,7 +974,6 @@
                                 <p>A person born on 1 January 2000 is 26 years old on 1 January 2026. The result depends on the reference date.</p>
                                 <div class="tutorial-actions">
                                     <a class="tutorial-use-btn" href="tools/age-calculator.html"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Use Tool</a>
-                                    <a class="tutorial-watch-btn" href="https://www.youtube.com/@Toolhisabhub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" aria-hidden="true"></i> YouTube Channel</a>
                                 </div>
                             </div>
                         </article>
@@ -1045,27 +1086,7 @@
             });
         });
 
-        // To publish a video, put its real 11-character YouTube ID in
-        // the corresponding card's data-video-id attribute.
-        let videoCount = 0;
-        tutorialCards.forEach(card => {
-            const id = card.dataset.videoId;
-            if (!/^[a-zA-Z0-9_-]{11}$/.test(id)) return;
-            const iframe = document.createElement('iframe');
-            iframe.src = 'https://www.youtube-nocookie.com/embed/' + id;
-            iframe.title = card.querySelector('h3').textContent + ' tutorial';
-            iframe.loading = 'lazy';
-            iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-            iframe.referrerPolicy = 'strict-origin-when-cross-origin';
-            iframe.allowFullscreen = true;
-            card.querySelector('.tutorial-video').replaceChildren(iframe);
-            card.querySelector('.tutorial-video').hidden = false;
-            const link = card.querySelector('.tutorial-watch-btn');
-            link.href = 'https://www.youtube.com/watch?v=' + id;
-            link.innerHTML = '<i class="fa-brands fa-youtube" aria-hidden="true"></i> Watch Video';
-            videoCount++;
-        });
-        if (videoCount) document.getElementById('videoCount').textContent = String(videoCount);
+        // Published video embeds and watch links are present in the static HTML.
     </script>
 
 </body>
