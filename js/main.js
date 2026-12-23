@@ -508,7 +508,7 @@ const toolDescriptions = {
         "Resize photos and signatures",
 
     "Image to PDF Under 200 KB":
-        "Create PDF files under 200 KB",
+        "Create a PDF and target a smaller size",
 
 
     // INVOICE AND GST TOOLS
@@ -522,13 +522,13 @@ const toolDescriptions = {
         "Prepare electronic invoice documents",
 
     "PDF Invoice to E-Invoice":
-        "Convert PDF invoices into e-invoices",
+        "Extract PDF invoice text into draft JSON",
 
     "XML E-Invoice to PDF":
-        "Convert e-invoice XML into PDF",
+        "Convert supported invoice XML into PDF",
 
     "Validate E-Invoice":
-        "Check e-invoice data and details",
+        "Check draft invoice format and arithmetic",
 
     "GST Calculator":
         "Calculate inclusive and exclusive GST",
@@ -576,6 +576,7 @@ const toolDescriptions = {
 
     
     // NEW IMAGE TOOL DESCRIPTIONS
+    "Image Compressor": "Reduce image file size and compare output quality",
 
     "AI Background Remover":
         "Remove image backgrounds automatically",

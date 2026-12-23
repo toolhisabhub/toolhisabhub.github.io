@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ToolHisabHubInvoice>
+  <InvoiceNumber>DEMO-001</InvoiceNumber>
+  <InvoiceDate>2026-01-01</InvoiceDate>
+  <Seller><Name>Example Studio</Name><Address>Fictional address</Address></Seller>
+  <Buyer><Name>Example Customer</Name></Buyer>
+  <Items><Item><Description>Sample service</Description><Quantity>2</Quantity><UnitPrice>500</UnitPrice></Item></Items>
+  <TaxRate>0</TaxRate>
+  <Notes>Practice only - not a real invoice.</Notes>
+</ToolHisabHubInvoice>

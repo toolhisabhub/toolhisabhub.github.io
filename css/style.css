@@ -1542,3 +1542,13 @@ header .navbar a:focus-visible {
 /* Homepage layout stability: preserve existing responsive logo sizes. */
 .th-brand .th-brand-icon { aspect-ratio: 1 / 1; }
 #toolsContainer .tool-icon { line-height: 1.5; min-height: 1.5em; }
+
+/* Worked examples and shared resource navigation */
+.th-worked-guide {max-width: 960px; margin: 1.5rem auto; padding: clamp(1rem, 3vw, 2rem); background:#f7fbf8; border:1px solid #dce8df; border-radius: 12px; color:#173223; line-height:1.75;}
+.th-worked-guide h2 {margin-top: 1rem; font-size:1.45rem;}
+.th-worked-guide h3 {margin-top:1.25rem; font-size:1.15rem;}
+.th-resource-footer {text-align:center; padding:1rem; border-top:1px solid #dce8df; line-height:2;}
+.th-resource-footer a,.th-worked-guide a {color:#166534; text-decoration:underline;}
+.th-practice-list {columns: 2; column-gap:2rem; line-height:2;}
+.tutorial-video[hidden] {display:none !important;}
+@media(max-width:576px){.th-practice-list {columns:1;}.th-worked-guide{margin:1rem .5rem;}}
